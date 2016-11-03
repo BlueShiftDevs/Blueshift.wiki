@@ -6,6 +6,6 @@
 
 **! "Razor" McKenzie**: Neutral Crew - Pilot, Activate - Exploit - Maneuver, power 2, cost 1: You are immune to damage caused by locations.
 
-**Solar Collector**: Neutral Asset - Satellite, Activate, power 1, cost 0, 1 hull: At the start of each turn, place one token on Solar Collector. Activate, all tokens: Gain resources equal to the tokens spent to Activate Solar Collector.
+**Solar Collector**: Neutral Asset - Satellite, Activate, power 1, cost 0, hull 1: At the start of each turn, place one token on Solar Collector. Activate, all tokens: Gain resources equal to the tokens spent to Activate Solar Collector.
 
 **Palladium Rush**: Neutral Event, Activate - Maneuver, power 2, cost 1: Maneuver up to two times. Your final Maneuver must be to an unexplored location. If it is an asteroid location, Exploit.
