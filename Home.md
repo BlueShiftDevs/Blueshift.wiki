@@ -6,7 +6,8 @@ Play rules should go here
 ##Card Types
 * Capital Ships
 * Locations
-* Fleet Cards
+
+Fleet Cards:
 *   Assets
 *   Crew
 *   Events
