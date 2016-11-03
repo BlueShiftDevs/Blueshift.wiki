@@ -12,5 +12,5 @@
 
 **Atmospheric Siphon**: Browncoats Upgrade
 [Activate][Exploit]
->power 0 >cost 2
+[power 0] [cost 2]
 Activate, Destroy: Exploit. Exploit. Only use when at a gas giant location.
