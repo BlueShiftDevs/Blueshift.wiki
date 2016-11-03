@@ -10,10 +10,7 @@
 * TEXT: Mechanics used by this card when it is played paying its COST.
 * HULL: Exists only on Assets. Assets can take this much damage before they are destroyed.
 
-**Atmospheric Siphon**: Browncoats Upgrade
-
-[Activate][Exploit]
-
-[power 0] [cost 2]
-
+**Atmospheric Siphon**: Browncoats Upgrade  
+[Activate][Exploit]  
+[power 0] [cost 2]  
 Activate, Destroy: Exploit. Exploit. Only use when at a gas giant location.
