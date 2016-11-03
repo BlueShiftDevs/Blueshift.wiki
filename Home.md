@@ -13,9 +13,9 @@ Fleet Cards:
 *   Events
 *   Upgrades
 
-##Card Traits
+##Card Subtypes
 
 ##Factions
-Alliance
-Browncoats
-Technozealots
+* Alliance
+* Browncoats
+* Technozealots
