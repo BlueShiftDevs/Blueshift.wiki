@@ -6,8 +6,11 @@
 * SUBTYPES: Hyphen-separated subtype list. Examples: Ship, Pilot, Weapon, Station.
 * ICONS: Hyphen-separated list of 0-3 icons, in order: Activate - Exploit - Maneuver
 * POWER: Numeric value from 0-X. I'm thinking X is 3 for all normal cases. Referenced by card effects.
-* COST: Numeric value from 0-X. I'm thiking X is 3 for all normal cases. Cost to play this card using its text.
+* COST: Numeric value from 0-X. I'm thinking X is 3 for all normal cases. Cost to play this card using its text.
 * TEXT: Mechanics used by this card when it is played paying its COST.
 * HULL: Exists only on Assets. Assets can take this much damage before they are destroyed.
 
-**Atmospheric Siphon**: Browncoats Upgrade, [Activate] - [Exploit], power 0, cost 2: Activate, Destroy: Exploit. Exploit. Only use when at a gas giant location.
+**Atmospheric Siphon**: Browncoats Upgrade
+[Activate][Exploit]
+>power 0 >cost 2
+Activate, Destroy: Exploit. Exploit. Only use when at a gas giant location.
