@@ -5,7 +5,7 @@
  - (A) U.E.A. Thunderbolt
  - (A) U.E.A. Nationalism
  - (B) Bootstrapper
- - (B) John Henry II1
+ - (B) John Henry II
  - (T) Evangelikill
  - (T) Everybody Wants Some
 * Locations
