@@ -19,6 +19,10 @@ Mining station usable on asteroids and rocky planets
 ##CREW
 
 ##EVENTS
+**Human Shield**
+[][]  
+[][]  
+(hide behind enemy station card, no idea how to word this to fit with the Tactical Kinetic Assault card in the Alliance) (note, this shouldn't be a "surprise" card that causes the enemy to accidentally shoot their own station)
 
 ##UPGRADES
 **Atmospheric Siphon**  
