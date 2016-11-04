@@ -30,6 +30,9 @@ Activate, :Look at and reorder the top three cards. (Static 3 or power based?)
 **Rapid Prototyping**
 Activate, :Something that helps a project
 
+**Holodeck Malfunction**
+Activate, :Something that increases productivity
+
 ##UPGRADES
 **Solid State Buffer** (Trek reference)  
 [][][]  
