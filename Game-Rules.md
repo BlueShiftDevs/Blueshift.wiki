@@ -60,11 +60,17 @@ Each player has a deck of play cards. Cards are drawn from this deck and played 
 * Faction: Play cards belong to one of the three main game factions, or are neutral. When building your deck you may only include cards that belong to the faction you chose, or neutral cards. (WE MIGHT FIDDLE WITH THIS, WE MIGHT NOT)
 
 ####Assets
-Assets represent objects of some permanence that occupy space at locations. Examples include space stations, orbital weapons, support ships, fighter wings, and colony habitats. In addition to the features above, Assets have the following feature:
+Assets represent objects of some permanence that occupy space at locations. Examples include space stations, orbital weapons, support ships, fighter wings, and colony habitats. In addition to the Play Card features above, Assets have the following features:
 
 * Hull: The initial hull value of the Asset. This is the amount of damage it can take before it is destroyed. When an Asset is destroyed, it is immediately placed in the discard pile of the player who owns it.
 
+* Infrastructure Icons: The amount of Infrastructure capacity this Asset consumes when it is active. Typically this is 1, but can be as low as 0. There is no upper cap. Effects can never reduce Infrastructure of an asset below 0.
+
 ####Crew
+Crew represent human or human-like entities onboard a capital ship. Examples include space marines, a famous bounty hunter, a decorated captain, a fighter pilot ace, a regiment of robotic workers, or a specialized AI. In addition to the Play Card features above, Crew have the following features:
+
+* 
+
 ####Events
 ####Upgrades
 
