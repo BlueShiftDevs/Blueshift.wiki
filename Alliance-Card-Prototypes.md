@@ -11,6 +11,7 @@
 * HULL: Exists only on Assets. Assets can take this much damage before they are destroyed.
 
 ##ASSETS
+**Skyhook** - Station
 
 ##CREW
 
