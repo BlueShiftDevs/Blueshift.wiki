@@ -37,6 +37,8 @@ Each player has one Fleet card. This card depicts the particular division, outfi
 
 * Reserve: The number of cards this Fleet may keep in hand when discarding each maintenance phase.
 
+* Faction: All fleets belong to one of the three main game factions. When creating a deck, you must choose a fleet from the faction you chose.
+
 ###Play Cards
 Each player has a deck of play cards. Cards are drawn from this deck and played to accomplish numerous tasks. There are four types of play cards, each with many possible subtypes. Play cards have these features:
 
@@ -44,7 +46,7 @@ Each player has a deck of play cards. Cards are drawn from this deck and played 
 
 * Icons: A collection of 0-3 icons representing three of the four actions that can be taken during the Actions phase. A card can be discarded to take any action for which it possesses the corresponding icon.
 
-* Faction: All fleets belong to one of the three main game factions. When creating a deck, you must choose a fleet from the faction you chose.
+* Faction: Play cards belong to one of the three main game factions, or are neutral. When building your deck you may only include cards that belong to the faction you chose, or neutral cards. (WE MIGHT FIDDLE WITH THIS, WE MIGHT NOT)
 
 ####Assets
 ####Crew
