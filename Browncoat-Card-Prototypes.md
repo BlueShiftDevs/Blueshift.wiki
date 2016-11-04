@@ -27,7 +27,7 @@ Gain 1 resource every turn while at a junkyard (if we add this location type) or
 **Human Shield**
 [][]  
 [][]  
-(hide behind enemy station card, no idea how to word this to fit with the Tactical Kinetic Assault card in the Alliance) (note, this shouldn't be a "surprise" card that causes the enemy to accidentally shoot their own station)
+.(hide behind enemy station card, no idea how to word this to fit with the Tactical Kinetic Assault card in the Alliance) (note, this shouldn't be a "surprise" card that causes the enemy to accidentally shoot their own station)
 
 **Salvage**
 [][]  
