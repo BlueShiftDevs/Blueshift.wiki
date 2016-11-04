@@ -11,7 +11,7 @@
 * HULL: Exists only on Assets. Assets can take this much damage before they are destroyed.
 
 ##ASSETS
-**Automated Magnetic Raker** - Station  
+**Magnetic Raker** - Station  
 [][]  
 [][]  
 Mining station usable on asteroids and rocky planets
@@ -23,6 +23,11 @@ Mining station usable on asteroids and rocky planets
 [][]  
 [][]  
 (hide behind enemy station card, no idea how to word this to fit with the Tactical Kinetic Assault card in the Alliance) (note, this shouldn't be a "surprise" card that causes the enemy to accidentally shoot their own station)
+
+**Salvage**
+[][]  
+[][]  
+Take control of a destroyed asset at half damage.
 
 ##UPGRADES
 **Atmospheric Siphon**  
