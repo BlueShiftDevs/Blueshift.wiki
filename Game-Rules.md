@@ -44,6 +44,8 @@ Each player has a deck of play cards. Cards are drawn from this deck and played 
 
 * Icons: A collection of 0-3 icons representing three of the four actions that can be taken during the Actions phase. A card can be discarded to take any action for which it possesses the corresponding icon.
 
+* Faction: All fleets belong to one of the three main game factions. When creating a deck, you must choose a fleet from the faction you chose.
+
 ####Assets
 ####Crew
 ####Events
