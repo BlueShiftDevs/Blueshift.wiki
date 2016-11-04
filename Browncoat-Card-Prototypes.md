@@ -11,9 +11,9 @@
 * HULL: Exists only on Assets. Assets can take this much damage before they are destroyed.
 
 ##ASSETS
-**Automated Magnetic Raker** - Station
-[][]
-[][]
+**Automated Magnetic Raker** - Station  
+[][]  
+[][]  
 Mining station usable on asteroids and rocky planets
 
 ##CREW
