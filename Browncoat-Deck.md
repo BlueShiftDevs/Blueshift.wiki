@@ -10,6 +10,13 @@
 * TEXT: Mechanics used by this card when it is played paying its COST.
 * HULL: Exists only on Assets. Assets can take this much damage before they are destroyed.
 
+##ASSETS
+
+##CREW
+
+##EVENTS
+
+##UPGRADES
 **Atmospheric Siphon**: Browncoats Upgrade  
 [Activate][Exploit]  
 [power 0] [cost 2]  
