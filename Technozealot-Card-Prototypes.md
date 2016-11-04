@@ -13,7 +13,7 @@
 ##ASSETS
 
 ##CREW
-**Old War Reconstruction** - Android
+**Old War Reconstruction** - Android  
 [][][]  
 [][]  
 (https://en.wikipedia.org/wiki/I_Dated_a_Robot but for General Washington or something.) Generic bonus to combat?
@@ -23,7 +23,7 @@
 Activate, :Look at and reorder the top three cards. (Static 3 or power based?)
 
 ##UPGRADES
-**Solid State Buffer**  
+**Solid State Buffer** (Trek reference)  
 [][][]  
 [][]  
 Crew can be brought back.
