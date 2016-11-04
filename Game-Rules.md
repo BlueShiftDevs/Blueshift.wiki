@@ -2,7 +2,7 @@
 
 #Card Types
 ###Locations
-Locations are physical locations in space of strategic importance. Locations can be planets, asteroid belts, abandoned stations, stars, and nebulae.
+Locations are physical locations in space of strategic importance. Locations can be planets, asteroid belts, abandoned stations, stars, and comets.
 
 The game board is composed of ten location cards arranged by the players at the beginning of the game.
 
