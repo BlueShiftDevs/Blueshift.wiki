@@ -13,9 +13,17 @@
 ##ASSETS
 
 ##CREW
+**Old War Reconstruction** - Android
+[][][]  
+[][]  
+(https://en.wikipedia.org/wiki/I_Dated_a_Robot but for General Washington or something.) Generic bonus to combat?
 
 ##EVENTS
 **Predictive Markets**  
 Activate, :Look at and reorder the top three cards. (Static 3 or power based?)
 
 ##UPGRADES
+**Solid State Buffer**  
+[][][]  
+[][]  
+Crew can be brought back.
