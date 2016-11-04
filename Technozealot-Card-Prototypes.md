@@ -21,7 +21,7 @@ Just a reminder to have the zealots use religious ranking.
 **Old War Reconstruction** - Android  
 [][][]  
 [][]  
-(https://en.wikipedia.org/wiki/I_Dated_a_Robot but for General Washington or something.) Generic bonus to combat?
+https://en.wikipedia.org/wiki/I_Dated_a_Robot (but for General Washington or something.) Generic bonus to combat? Sorry I don't know what crew do yet
 
 ##EVENTS
 **Predictive Markets**  
