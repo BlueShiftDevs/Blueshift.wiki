@@ -32,7 +32,12 @@ Gain 1 resource every turn while at a junkyard (if we add this location type) or
 **Salvage**
 [][]  
 [][]  
-Take control of a destroyed asset at half damage.
+Take control of a destroyed asset, give it half damage.
+
+**Hasty Construction**
+[][]  
+[][]  
+Play an asset for -1 cost but at -1 hull.
 
 ##UPGRADES
 **Atmospheric Siphon**  
