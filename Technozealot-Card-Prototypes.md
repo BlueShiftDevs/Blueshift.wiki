@@ -15,7 +15,7 @@
 Place this at an unexplored location, explore it, use a resource from location to pull another probe from the deck for further exploration. (http://futurism.com/von-neumann-probe/)
 
 ##CREW
-! **High Priest Feda**
+! **High Priest Fedafa**
 Just a reminder to have the zealots use religious ranking.
 
 **Old War Reconstruction** - Android  
