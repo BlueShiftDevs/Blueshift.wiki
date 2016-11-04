@@ -6,10 +6,44 @@ Locations are physical locations in space of strategic importance. Locations can
 
 The game board is composed of ten location cards arranged by the players at the beginning of the game.
 
-A location is considered "adjacent" 
-###Ships
+A location is considered "adjacent" to another location when it is the next card to the top, right, bottom, or left of the other card. Diagonal positions are not considered adjacent.
+###Capital Ships
+Each player controls three capital ships. Capital ships have the following features:
+
+* Name: The name of this ship, commonly some combination of prefix, title, make, model, class and nickname. Factions have different naming conventions. Alliance ships typically use military designations, including a make and model code followed by a ship class. ("AT-4500 Light Cruiser" for Archon Technologies model 4500, a light cruiser class ship). Browncoats ships typically use a nickname ("Banshee", "Harbormaster"). Technozealots favor technological, religious or philosophical phrases ("Fear Not The End", "She Who Brings Light").
+
+* Hull: The initial hull value of the ship. This is the amount of damage it can take before it is destroyed. Losing a capital ship is a massive blow to the player's game state. Losing all three capital ships is an automatic game loss.
+
+* Upgrade Capacity (HARDPOINTS?): The total amount of Upgrade cards that can be applied to this ship. Some Upgrade cards consume more than one capacity.
+
+* Crew Capacity (COMMAND?): The total amount of Crew cards that can be aboard this ship. Some Crew cards consume more than one capacity.
+
+* Abilities: Capital ships have one or more special abilities that are always active. These behave just like text on any other card.
+
+* Systems: Capital ships come with an amount of pre-installed and unique systems. Unlike systems on Upgrade cards, these systems cannot ever be "discarded" or "removed" from the ship. They can still be disabled/destroyed via effects that normally target systems. **NOTE:** We need to be careful when writing Upgrade removal effects. They should always be of the form "destroy one system Upgrade" or "destroy one Upgrade," never "destroy one system."
+
+* Faction: Most capital ships belong to one of the three main game factions. When creating a deck, you may only include capital ships from the faction you chose, or neutral capital ships.
+
 ###Fleets
-###Fleet Cards
+Each player has one Fleet card. This card depicts the particular division, outfit, or company that the player is representing, and belongs to one of the three main game factions. Fleets have the following features:
+
+* Name: The name of this fleet. Alliance fleets are typically designated by number and purpose, frequently with an acronym (75th DSE Corps). Browncoat fleets have the largest variety as they represent a loose coalition of concerns ("Shimizu Mineral Concern", "Red Sunrise"). Technozealot fleets are named similarly to their capital ships; after phrases of meaning to the cult ("Words of Our Precursors", "Those Who Took Wing").
+
+* Infrastructure Capacity: The total number of Assets the player may have in play at once. Some Assets cards consume more than one capacity.
+
+* Deck Size: The minium number of cards required in the player's deck to use this Fleet.
+
+* Draw: The number of cards this Fleet draws up to each maintenance phase.
+
+* Reserve: The number of cards this Fleet may keep in hand when discarding each maintenance phase.
+
+###Play Cards
+Each player has a deck of play cards. Cards are drawn from this deck and played to accomplish numerous tasks. There are four types of play cards, each with many possible subtypes. Play cards have these features:
+
+* Power: The power gained when referencing this card for power via another card effect.
+
+* Icons: A collection of 0-3 icons representing three of the four actions that can be taken during the Actions phase. A card can be discarded to take any action for which it possesses the corresponding icon.
+
 ####Assets
 ####Crew
 ####Events
