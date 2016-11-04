@@ -15,5 +15,7 @@
 ##CREW
 
 ##EVENTS
+**Predictive Markets**  
+Activate, :Look at and reorder the top three cards. (Static 3 or power based?)
 
 ##UPGRADES
