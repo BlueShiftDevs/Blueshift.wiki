@@ -27,3 +27,8 @@ Activate, :Look at and reorder the top three cards. (Static 3 or power based?)
 [][][]  
 [][]  
 Crew can be brought back.
+
+**The Cole Protocol** - Project/Superweapon (must be renamed for legal reasons)  
+[][][]
+[][]
+Turn a planet into an asteroid type. http://65.media.tumblr.com/f452fa7c12fcc4b03c688a0d63cbfc8b/tumblr_inline_nlgpkvmZOn1t8dqwe_1280.png
