@@ -13,6 +13,9 @@
 ##ASSETS
 
 ##CREW
+! **High Priest Feda**
+Just a reminder to have the zealots use religious ranking.
+
 **Old War Reconstruction** - Android  
 [][][]  
 [][]  
