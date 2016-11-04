@@ -23,3 +23,5 @@
 
 ##UPGRADES
 **Fusion Manifold**: Neutral Upgrade - Engine, Activate - Exploit, power 0, cost 3: Activate: Maneuver. You may take up to 2 unpreventable damage. If you do, draw cards equal to the damage you took.
+
+**De-Orbiter**: In X turns, a station is destroyed.
