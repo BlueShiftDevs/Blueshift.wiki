@@ -11,6 +11,8 @@
 * HULL: Exists only on Assets. Assets can take this much damage before they are destroyed.
 
 ##ASSETS
+**Von Neumann Probe** - Ship
+Place this at an unexplored location, explore it, use a resource from location to pull another probe from the deck for further exploration. (http://futurism.com/von-neumann-probe/)
 
 ##CREW
 ! **High Priest Feda**
@@ -24,6 +26,9 @@ Just a reminder to have the zealots use religious ranking.
 ##EVENTS
 **Predictive Markets**  
 Activate, :Look at and reorder the top three cards. (Static 3 or power based?)
+
+**Rapid Prototyping**
+Activate, :Something that helps a project
 
 ##UPGRADES
 **Solid State Buffer** (Trek reference)  
