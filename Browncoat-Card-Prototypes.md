@@ -16,6 +16,11 @@
 [][]  
 Mining station usable on asteroids and rocky planets
 
+**Reclaimer** - Mining Ship
+[][]  
+[][]  
+Gain 1 resource every turn while at a junkyard (if we add this location type) or any location with a destroyed asset (discard asset or remove from game or leave?)
+
 ##CREW
 
 ##EVENTS
@@ -34,3 +39,6 @@ Take control of a destroyed asset at half damage.
 [Activate][Exploit]  
 [power 0] [cost 2]  
 Activate, Destroy: Exploit. Exploit. Only use when at a gas giant location.
+
+**Liquefactor Mk III**
+Upgraded laser weapon, good for mining, meh for attacking
