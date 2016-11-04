@@ -98,7 +98,8 @@ Any VP on a card is lost if the card is destroyed or removed from play in any wa
 If at any point all three of a player's capital ships are destroyed, that player loses immediately, and the other player wins.
 
 ##Game Setup
-Follow these steps, in order:
+Follow these steps, in order:  
+
 1. Both players shuffle combine their Location cards into a single deck and shuffle it. ADD MATT'S DRAFT IDEA HERE? NEED SOME WAY TO DEAL WITH UNIQUE LOCATIONS.
 2. Both players shuffle their Play decks.
 3. Both players place their three capital ships and fleet card face up in front of them.
@@ -116,27 +117,27 @@ The game takes place over multiple "turns." Each turn is composed of an ordered 
 ###1. Begin Turn Phase
 Resolve the following, in order:
 
-1.1 Both players discard the top cards of their deck simultaneously. The player who has the highest power on the discarded card chooses one player to be the first player. If both players discard cards with the same power, repeat this step until there is no tie. If this is the first turn, skip this step (it was accomplished during game setup).
-1.2 Starting with the first player, each player resolves all "start of turn" effects on all cards they control in whatever order they desire. Unless optional, all effects must be resolved.
-1.3 Resolve all "start of turn" effects on all uncontrolled cards (this normally will have no effect, as these are unoccupied locations). If there are questions of priority, apply effects to the first player first. Unless optional, all effects must be resolved.
+1. Both players discard the top cards of their deck simultaneously. The player who has the highest power on the discarded card chooses one player to be the first player. If both players discard cards with the same power, repeat this step until there is no tie. If this is the first turn, skip this step (it was accomplished during game setup).
+2. Starting with the first player, each player resolves all "start of turn" effects on all cards they control in whatever order they desire. Unless optional, all effects must be resolved.
+3. Resolve all "start of turn" effects on all uncontrolled cards (this normally will have no effect, as these are unoccupied locations). If there are questions of priority, apply effects to the first player first. Unless optional, all effects must be resolved.
 
 ###2. Actions Phase
 Resolve the following, in order:
 
-2.1 Starting with the first player, each player takes turn choosing one of the four actions (Activate, Exploit, Maneuver, Play), pays the appropriate cost, and fully resolves all associated effects, or chooses to Pass. If a player cannot pay the cost of an action, he cannot take that action. If he cannot pay the cost of any actions, he must Pass.
-2.2 This process continues, switching back and forth between players, until both have Passed.
+1. Starting with the first player, each player takes turn choosing one of the four actions (Activate, Exploit, Maneuver, Play), pays the appropriate cost, and fully resolves all associated effects, or chooses to Pass. If a player cannot pay the cost of an action, he cannot take that action. If he cannot pay the cost of any actions, he must Pass.
+2. This process continues, switching back and forth between players, until both have Passed.
 
 ###3. End Turn Phase
 Resolve the following, in order:
 
-3.1 Starting with the first player, each player resolves all "end of turn" effects on all cards they control in whatever order they desire. Unless optional, all effects must be resolved.
-3.2 Resolve all "end of turn" effects on all uncontrolled cards (this normally will have no effect, as these are unoccupied locations). If there are questions of priority, apply effects to the first player first. Unless optional, all effects must be resolved.
+1. Starting with the first player, each player resolves all "end of turn" effects on all cards they control in whatever order they desire. Unless optional, all effects must be resolved.
+2. Resolve all "end of turn" effects on all uncontrolled cards (this normally will have no effect, as these are unoccupied locations). If there are questions of priority, apply effects to the first player first. Unless optional, all effects must be resolved.
 
 ###4. Maintenance Phase
 Resolve the following, in order:
 
-4.1 Both players discard their remaining cards. Each player may keep up to their Fleet card's reserve value of cards.
-4.2 Both players draw cards up to their draw value on their Fleet card.
+1. Both players discard their remaining cards. Each player may keep up to their Fleet card's reserve value of cards.
+2. Both players draw cards up to their draw value on their Fleet card.
 
 ##Taking Actions
 ###Choose a Ship
