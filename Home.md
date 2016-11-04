@@ -2,6 +2,7 @@
 
 ##Card Types
 * Capital Ships
+ - asdf
 * Locations
 
 Fleet Cards:
