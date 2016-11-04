@@ -11,13 +11,17 @@
 * HULL: Exists only on Assets. Assets can take this much damage before they are destroyed.
 
 ##ASSETS
+**Automated Magnetic Raker** - Station
+[][]
+[][]
+Mining station usable on asteroids and rocky planets
 
 ##CREW
 
 ##EVENTS
 
 ##UPGRADES
-**Atmospheric Siphon**: Browncoats Upgrade  
+**Atmospheric Siphon**  
 [Activate][Exploit]  
 [power 0] [cost 2]  
 Activate, Destroy: Exploit. Exploit. Only use when at a gas giant location.
