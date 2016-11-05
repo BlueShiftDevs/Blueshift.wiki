@@ -160,9 +160,9 @@ You must choose an action from the following list. You cannot choose actions for
 * Exploit. The card must have an Exploit icon. The active location must have at least 1 Exploitation token remaining.
 * Maneuver. The card must have a Maneuver icon.
 * Play. You must have Resources equal to or exceeding the cost of the card. You must fulfill any additional play conditions in the card text. You must also fulfill the following requirements for the following types of Play card:
-** Asset: You must have available Infrastructure capacity on your Fleet card equal to or greater than the Infrastructure cost of the card.
-** Crew: You must have available Crew capacity on the active ship equal to or greater than the Crew cost of the card.
-** Upgrade: You must have available Upgrades capacity on the active ship equal to or greater than the Upgrades cost of the card.
+    * Asset: You must have available Infrastructure capacity on your Fleet card equal to or greater than the Infrastructure cost of the card.
+    * Crew: You must have available Crew capacity on the active ship equal to or greater than the Crew cost of the card.
+    * Upgrade: You must have available Upgrades capacity on the active ship equal to or greater than the Upgrades cost of the card.
 
 ####Activate
 To resolve Activate, follow these steps:
