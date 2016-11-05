@@ -11,6 +11,17 @@ These are gonna look funny...
 6. Exploitation Counters
 
 #Capital Ship
+![](http://i.imgur.com/EBVWbB5.png)
+
+1. Name
+2. Make/Model/Class
+3. Hull
+4. Crew
+5. Upgrades
+6. Native Abilities/Effects
+7. Native Systems
+8. Flavor Text
+9. Art (spans entire card behind everything, flip side is full card art)
 
 #Fleet
 ![](https://i.imgur.com/DUVxnMi.png)
