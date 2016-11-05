@@ -1,4 +1,4 @@
-These are gonna look funny...
+These are gonna look funny... When I am done all images should be here: [IMGUR CAUSE MATT LOVES IT](https://imgur.com/gallery/D1BKd)
 
 #Location
 ![](https://i.imgur.com/sI7jMnI.png)
