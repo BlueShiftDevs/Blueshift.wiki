@@ -41,15 +41,27 @@ These are gonna look funny...
 
 1. Name
 2. Cost
-3. Icons
+3. Action Icons
 4. Power
 5. Hull
 6. Artsy art
 7. Type and Subtypes
 8. Text box
 9. Flavor text
+10. Infrastructure Cost
 
 #Crew
+![](http://imgur.com/gallery/lGHdd)
+
+1. Name
+2. Cost
+3. Action Icons
+4. Power
+5. Artest art.
+6. Type and Subtypes
+7. Text box
+8. Flavor text
+9. Crew Cost
 
 #Event
 
