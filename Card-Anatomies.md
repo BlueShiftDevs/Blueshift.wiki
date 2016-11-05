@@ -36,6 +36,9 @@ These are gonna look funny...
 8. Text box
 9. Flavor text
 
+#Asset
+![](http://i.imgur.com/nG1wV26.png)
+
 1. Name
 2. Subtypes
 3. Art!
@@ -45,9 +48,6 @@ These are gonna look funny...
 7. Reserve
 8. Infrastructure
 9. Deck Limit
-
-#Asset
-![](http://i.imgur.com/nG1wV26.png)
 
 #Crew
 
