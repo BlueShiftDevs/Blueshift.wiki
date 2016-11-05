@@ -37,7 +37,7 @@ These are gonna look funny...
 9. Deck Limit
 
 #Asset
-![](http://i.imgur.com/nG1wV26.png)
+![](http://i.imgur.com/BEeD3rl.png)
 
 1. Name
 2. Cost
@@ -51,7 +51,7 @@ These are gonna look funny...
 10. Infrastructure Cost
 
 #Crew
-![](http://imgur.com/gallery/lGHdd)
+![](http://i.imgur.com/MD0moo8.png)
 
 1. Name
 2. Cost
