@@ -145,8 +145,7 @@ Taking actions only occurs during the Actions phase. To take an action, a player
 
 1. Choose a ship
 2. Choose a card
-3. Choose an Action
-4. Resolve all related effects, including any triggered effects.
+3. Choose and resolve an Action
 
 ###Choose a Ship
 You must choose one of your capital ships. This ship is the active ship for the remainder of the Action resolution. The location occupied by this ship is the active location for the remainder of the Action resolution. Ships not at a location cannot be chosen (they are traveling through hyperspace or are otherwise not on the game board and cannot affect the game state).
@@ -154,8 +153,8 @@ You must choose one of your capital ships. This ship is the active ship for the 
 ###Choose a Card
 You must reveal and place in front of you a card of your choice from your hand. This card is the active card for the remainder of the Action resolution.
 
-###Choose an Action
-You must choose an action from the following list, and pay the appropriate cost. You cannot choose actions for which you cannot pay the entire cost. There is an additional condition required for each action, listed below.
+###Choose and resolve an Action
+You must choose an action from the following list. You cannot choose actions for which you cannot pay the entire cost, or for which you do not meet all the conditions. There are basic conditions required for each action, listed below.
 
 * Activate. The card must have an Activate icon.
 * Exploit. The card must have an Exploit icon. The active location must have at least 1 Exploitation token remaining.
