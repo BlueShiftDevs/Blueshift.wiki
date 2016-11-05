@@ -224,3 +224,4 @@ To resolve Play, follow these steps:
 ###Triggered Effects
 ###Effect Resolution Order and Priority
 ###Capacities (aka do i need to make this any clearer)
+###Card Text and Referring (you == active ship)
