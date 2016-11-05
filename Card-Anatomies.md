@@ -1,4 +1,4 @@
-These are gonna look funny... When I am done all images should be here: [IMGUR CAUSE MATT LOVES IT](https://imgur.com/gallery/D1BKd)
+These are gonna look funny...
 
 #Location
 ![](https://i.imgur.com/sI7jMnI.png)
@@ -13,6 +13,17 @@ These are gonna look funny... When I am done all images should be here: [IMGUR C
 #Capital Ship
 
 #Fleet
+![](https://i.imgur.com/DUVxnMi.png)
+
+1. Name
+2. Subtypes
+3. Art!
+4. Text Box
+5. Flavor Text
+6. Draw
+7. Reserve
+8. Infrastructure
+9. Deck Limit
 
 #Asset
 
