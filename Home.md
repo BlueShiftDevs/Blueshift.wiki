@@ -3,7 +3,7 @@
 ##Card Types
 * Capital Ships
  - (A) U.E.A. Thunderbolt
- - (A) U.E.A. Nationalism
+ - (A) U.E.A. Nationalism (Nationalist?)
  - (B) Bootstrapper
  - (B) John Henry II
  - (T) Evangelikill
