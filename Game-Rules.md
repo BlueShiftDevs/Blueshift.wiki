@@ -220,7 +220,7 @@ To resolve Play, follow these steps:
 ###Occupation and Control
 ###Abilities and Effects (COST:EFFECT vs resolve)
 ###Paying Costs
-###Effects and Targeting
+###Effects and Targeting (what it means to be active)
 ###Triggered Effects
 ###Effect Resolution Order and Priority
 ###Capacities (aka do i need to make this any clearer)
