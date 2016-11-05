@@ -137,19 +137,91 @@ Resolve the following, in order:
 Resolve the following, in order:
 
 1. Both players discard their remaining cards. Each player may keep up to their Fleet card's reserve value of cards.
-2. Both players draw cards up to their draw value on their Fleet card.
+2. Both players draw cards until they reach their draw value on their Fleet card.
 
 ##Taking Actions
+WARNING: THIS SECTION IN HEINOUSLY DETAILED. IN PRINT I WILL TONE IT DOWN, THIS IS FOR US
+Taking actions only occurs during the Actions phase. To take an action, a player follows these steps:
+
+1. Choose a ship
+2. Choose a card
+3. Choose an Action
+4. Resolve all related effects, including any triggered effects.
+
 ###Choose a Ship
-###Choose an Effect
+You must choose one of your capital ships. This ship is the active ship for the remainder of the Action resolution. The location occupied by this ship is the active location for the remainder of the Action resolution. Ships not at a location cannot be chosen (they are traveling through hyperspace or are otherwise not on the game board and cannot affect the game state).
+
+###Choose a Card
+You must reveal and place in front of you a card of your choice from your hand. This card is the active card for the remainder of the Action resolution.
+
+###Choose an Action
+You must choose an action from the following list, and pay the appropriate cost. You cannot choose actions for which you cannot pay the entire cost. There is an additional condition required for each action, listed below.
+
+* Activate. The card must have an Activate icon.
+* Exploit. The card must have an Exploit icon. The active location must have at least 1 Exploitation token remaining.
+* Maneuver. The card must have a Maneuver icon.
+* Play. You must have Resources equal to or exceeding the cost of the card. You must fulfill any additional play conditions in the card text. You must also fulfill the following requirements for the following types of Play card:
+** Asset: You must have available Infrastructure capacity on your Fleet card equal to or greater than the Infrastructure cost of the card.
+** Crew: You must have available Crew capacity on the active ship equal to or greater than the Crew cost of the card.
+** Upgrade: You must have available Upgrades capacity on the active ship equal to or greater than the Upgrades cost of the card.
+
 ####Activate
+To resolve Activate, follow these steps:
+
+1. Choose one Activate ability on any card you control at the active location.
+2. Pay all costs of the ability other than Activate (you will discard the active card to pay the Activate potion of the cost).
+3. Discard the active card. For game state purposes, there is no longer an active card.
+4. Resolve any "before activating" effects, including all triggered effects.
+5. Resolve the ability and its effects, including all triggered effects.
+6. Resolve any "after activating" effects, including all triggered effects. 
+
 ####Exploit
+To resolve Exploit, follow these steps:
+
+1. Choose one Exploit ability on the active location.
+2. Discard the active card. For game state purposes, there is no longer an active card.
+3. Resolve any "before exploiting" effects, including all triggered effects.
+4. Remove an exploitation token from the active location.
+5. Resolve the ability and its effects, including all triggered effects.
+6. If there are no exploitation tokens left on the active location, resolve any "on fully exploited" effects, including all triggered effects.
+7. Resolve any "after exploiting" effects, including all triggered effects. 
+
 ####Maneuver
+To resolve Maneuver, follow these steps:
+
+1. Choose an adjacent location. This location is the destination location.
+2. Discard the active card. For game state purposes, there is no longer an active card.
+3. Resolve any "before maneuvering" effects, including all triggered effects.
+4. Resolve any "on departure" effects, including all triggered effects.
+5. Move the active ship's token from the active location to the destination location.
+6. The destination location is now the active location. There is no longer a destination location.
+7. If the location is unexplored (face down), flip it face up. It is now explored.
+8. Resolve any "on explore" effects, including all triggered effects.
+9. Resolve any "on arrival" effects, including all triggered effects.
+10. Resolve any "after maneuvering" effects, including all triggered effects.
+
+When a ship is not on the game board and is Maneuvering, there is no active location. Skip steps 2 - 4. For step 1, you may choose any explored location that you occupy. If none of your ships are on the game board, you may choose any location. 
+
 ####Play
+To resolve Play, follow these steps:
+
+1. Pay the card's cost in Resources.
+2. Pay any additional costs listed in the card's text box.
+3. If the card is an Asset card, place it on your side of the active location. Resolve all "when played" effects on the card, and all triggered effects.
+4. If the card is a Crew card, place it beneath the active ship. Resolve all "when played effects on the card, and all triggered effects.
+5. If the card is an Event card, resolve its effects and all triggered effects. Discard the card.
+6. If the card is an Upgrade card, place it above the active ship. Resolve all "when played" effects on the card, and all triggered effects.
+7. There is no longer an active card.
+
+###Resolve Effects
 ##Rules Concepts and Clarifications
 ###The Golden Rule
+###Burning Cards
 ###Locations and Adjacency
 ###Ownership and Control
 ###Occupation and Control
+###Abilities and Effects
 ###Effects and Targeting
-###Effect Resolution Order and Triggers
+###Triggered Effects
+###Effect Resolution Order
+###Capacities (aka do i need to make this any clearer)
