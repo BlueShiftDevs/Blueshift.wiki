@@ -218,8 +218,9 @@ To resolve Play, follow these steps:
 ###Locations and Adjacency
 ###Ownership and Control
 ###Occupation and Control
-###Abilities and Effects
+###Abilities and Effects (COST:EFFECT vs resolve)
+###Paying Costs
 ###Effects and Targeting
 ###Triggered Effects
-###Effect Resolution Order
+###Effect Resolution Order and Priority
 ###Capacities (aka do i need to make this any clearer)
