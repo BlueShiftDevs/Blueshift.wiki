@@ -12,7 +12,7 @@ These are gonna look funny...
 
 #Capital Ship
 ![](http://i.imgur.com/EBVWbB5.png)
-
+  
 1. Name
 2. Make/Model/Class
 3. Hull
