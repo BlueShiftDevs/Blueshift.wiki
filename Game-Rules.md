@@ -140,7 +140,7 @@ Resolve the following, in order:
 2. Both players draw cards until they reach their draw value on their Fleet card.
 
 ##Taking Actions
-WARNING: THIS SECTION IN HEINOUSLY DETAILED. IN PRINT I WILL TONE IT DOWN, THIS IS FOR US
+WARNING: THIS SECTION IN HEINOUSLY DETAILED. IN PRINT I WILL TONE IT DOWN, THIS IS FOR US  
 Taking actions only occurs during the Actions phase. To take an action, a player follows these steps:
 
 1. Choose a ship
