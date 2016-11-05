@@ -11,7 +11,7 @@ These are gonna look funny...
 6. Exploitation Counters
 
 #Capital Ship
-![](http://i.imgur.com/EBVWbB5.png)
+![](http://imgur.com/Kn5vZgu.png)
   
 1. Name
 2. Make/Model/Class
