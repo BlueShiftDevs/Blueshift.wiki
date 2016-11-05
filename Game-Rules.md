@@ -194,7 +194,7 @@ To resolve Maneuver, follow these steps:
 4. Resolve any "on departure" effects, including all triggered effects.
 5. Move the active ship's token from the active location to the destination location.
 6. The destination location is now the active location. There is no longer a destination location.
-7. If the location is unexplored (face down), flip it face up. It is now explored.
+7. If the location is unexplored (face down), flip it face up. It is now explored. Place exploitation tokens on it equal to its exploitation value.
 8. Resolve any "on explore" effects, including all triggered effects.
 9. Resolve any "on arrival" effects, including all triggered effects.
 10. Resolve any "after maneuvering" effects, including all triggered effects.
