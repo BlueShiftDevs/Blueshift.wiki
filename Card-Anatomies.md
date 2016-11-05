@@ -53,7 +53,7 @@ These are gonna look funny...
 #Crew
 ![](http://i.imgur.com/MD0moo8.png)
 
-1. Name
+1. Name with Unique symbol
 2. Cost
 3. Action Icons
 4. Power
