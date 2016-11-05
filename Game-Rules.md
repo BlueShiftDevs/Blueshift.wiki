@@ -207,12 +207,11 @@ To resolve Play, follow these steps:
 1. Pay the card's cost in Resources.
 2. Pay any additional costs listed in the card's text box.
 3. If the card is an Asset card, place it on your side of the active location. Resolve all "when played" effects on the card, and all triggered effects.
-4. If the card is a Crew card, place it beneath the active ship. Resolve all "when played effects on the card, and all triggered effects.
+4. If the card is a Crew card, place it beneath the active ship. Resolve all "when played" effects on the card, and all triggered effects.
 5. If the card is an Event card, resolve its effects and all triggered effects. Discard the card.
 6. If the card is an Upgrade card, place it above the active ship. Resolve all "when played" effects on the card, and all triggered effects.
 7. There is no longer an active card.
 
-###Resolve Effects
 ##Rules Concepts and Clarifications
 ###The Golden Rule
 ###Burning Cards
