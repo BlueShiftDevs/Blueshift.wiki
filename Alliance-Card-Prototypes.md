@@ -23,6 +23,9 @@ Expensive to build, good resource collector
 [][cost 3]  
 With a kinetic weapon, and at a location with a station and ship, attack both. (Bad wording, symbols should help.)
 
+**Sleeper Agent**  
+Select a capital ship at your location. Kill one Crew.
+
 **Requisitioning**  
 Take resources from an opponent's station.
 
