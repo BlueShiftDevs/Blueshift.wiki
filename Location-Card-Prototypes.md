@@ -9,9 +9,21 @@ Exploit Effects: Every location has one or more exploit effect. When the Exploit
 Other Effects: Some locations have additional effects with specific triggers listed on the card.
 
 ##Planets
--Terrestrial (99% rocky) or Giant (99% gassy or icey)
+-Terrestrial (99% rocky) or Giant (99% gassy or icy)
 
-##Moons - What makes them different from Planets?
+**Persican**
 
-##Asteroids - Individual asteroids or asteroid families/regions
+**Eleos**
 
+##Moons
+-What makes them different from Planets?
+
+##Asteroids
+-Individual asteroids or asteroid families/regions
+
+**Aergia**
+
+##Derelicts
+-Abandoned stations
+
+**Ancient Orbital**
