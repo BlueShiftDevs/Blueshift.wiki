@@ -13,13 +13,19 @@
 ##ASSETS
 **Magnetic Raker** - Station  
 [][]  
-[][]  
-Mining station usable on asteroids and rocky planets
+[][cost 3][hull 2]  
+Deploy only at a **rocky** or **asteroid** location.
 
-**Reclaimer** - Mining Ship
+At the start of the turn, place 3 Resources on Magnetic Raker.
+
+Activate, Burn: Take PWR Resources from Magnetic Raker. 
+
+**Reclaimer**
+ASSET: Ship - Mining
 [][]  
-[][]  
-Gain 1 resource every turn while at a junkyard (if we add this location type) or any location with a destroyed asset (discard asset or remove from game or leave?)
+[][][hull 5]  
+At the start of the turn, gain 1 Resource if there is a face down card at this location.  
+At the start of the turn, if this location is **space junk**, gain 1 Resource.  
 
 ##CREW
 **! Captain Morris Bridger**
