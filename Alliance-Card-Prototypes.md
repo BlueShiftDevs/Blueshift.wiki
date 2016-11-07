@@ -40,7 +40,7 @@ For the purposes of determining control of this location, ignore one capital shi
 **Tactical Kinetic Assault**    
 [][][]    
 [][cost 3]  
-Choose a kinetic weapon system. Deal 3 damage to a station and 3 damage to a ship. You may not use this system for the rest of the turn. 
+Choose a kinetic weapon system. Deal 3 unpreventable damage to a station and 3 unpreventable damage to a ship. You may not use this system for the rest of the turn. 
 
 **Sleeper Agent**  
 [][][]  
