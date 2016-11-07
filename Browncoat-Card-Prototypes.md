@@ -25,7 +25,7 @@ ASSET: Ship - Mining
 [][]  
 [][][hull 5]  
 At the start of the turn, gain 1 Resource if there is a face down card at this location.  
-At the start of the turn, if this location is **space junk**, gain 1 Resource.  
+At the start of the turn, if this location is **debris**, gain 1 Resource.  
 
 ##CREW
 **! Captain Morris Bridger**
@@ -33,18 +33,19 @@ At the start of the turn, if this location is **space junk**, gain 1 Resource.
 ##EVENTS
 **Human Shield**
 [][]  
-[][]  
-.(hide behind enemy station card, no idea how to word this to fit with the Tactical Kinetic Assault card in the Alliance) (note, this shouldn't be a "surprise" card that causes the enemy to accidentally shoot their own station)
+[][cost 0]  
+Choose a **station**. Until the end of the turn, prevent all damage to this capital ship as long as the chosen **station** is active.
 
 **Salvage**
+(**Restore Power** ?)
 [][]  
-[][]  
-Take control of a destroyed asset, give it half damage.
+[][cost 0]  
+Choose a face down card and flip it over. Place damage on it equal to half its hull value, rounding down. You control this Asset.
 
 **Hasty Construction**
 [][]  
-[][]  
-Play an asset for -1 cost but at -1 hull.
+[][cost 0]  
+Deploy an Asset with a printed hull value of 2 or more, reducing the cost by 2. Place one damage on it.
 
 ##UPGRADES
 **Atmospheric Siphon**  
@@ -52,5 +53,9 @@ Play an asset for -1 cost but at -1 hull.
 [power 0] [cost 2]  
 Activate, Destroy: Exploit. Exploit. Only use when at a gas giant location.
 
-**Liquefactor Mk III**
-Upgraded laser weapon, good for mining, meh for attacking
+**Liquefactor Mk III**  
+UPGRADE: System - Weapon - Energy  
+[][]  
+[][cost 1]  
+Activate: Exploit. Shuffle one card from your discard pile into your deck.  
+Activate, Burn: Deal 2 damage.
