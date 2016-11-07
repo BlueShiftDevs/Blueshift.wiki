@@ -1,6 +1,6 @@
-##Planets
+##Planets - Terrestrial (99% rocky) or Giant (99% gassy or icey)
 
-##Moons
+##Moons - What makes them different from Planets?
 
-##Asteroids
+##Asteroids - Individual asteroids or asteroid families/regions
 
