@@ -23,7 +23,7 @@ When you Exploit, gain 2 resources.
 **Tactical Kinetic Assault**    
 [][][]    
 [][cost 3]  
-Choose a kinetic weapon system. Deal 3 damage to a station and a ship. You may not use this system for the rest of the turn. 
+Choose a kinetic weapon system. Deal 3 damage to a station and 3 damage to a ship. You may not use this system for the rest of the turn. 
 
 **Sleeper Agent**  
 [][][]  
