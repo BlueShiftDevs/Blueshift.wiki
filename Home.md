@@ -3,10 +3,10 @@
 ##Card Types
 * Capital Ships
  - (A) U.E.A. Thunderbolt
- - (A) U.E.A. Nationalism (Nationalist?)
+ - (A) U.E.A. Nationalism (Nationalist?) (Nationalism is a controversial term more likely to be used by military fanboys)
  - (B) Bootstrapper
  - (B) John Henry II
- - (T) Evangelikill
+ - (T) Angel of Entropy
  - (T) Everybody Wants Some
 * Locations
 
