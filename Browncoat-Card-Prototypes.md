@@ -11,7 +11,8 @@
 * HULL: Exists only on Assets. Assets can take this much damage before they are destroyed.
 
 ##ASSETS
-**Magnetic Raker** - Station  
+**Magnetic Raker**  
+ASSET: Station  
 [][]  
 [][cost 3][hull 2]  
 Deploy only at a **rocky** or **asteroid** location.
@@ -20,8 +21,8 @@ At the start of the turn, place 3 Resources on Magnetic Raker.
 
 Activate, Burn: Take PWR Resources from Magnetic Raker. 
 
-**Reclaimer**
-ASSET: Ship - Mining
+**Reclaimer**  
+ASSET: Ship - Mining  
 [][]  
 [][][hull 5]  
 At the start of the turn, gain 1 Resource if there is a face down card at this location.  
@@ -31,26 +32,30 @@ At the start of the turn, if this location is **debris**, gain 1 Resource.
 **! Captain Morris Bridger**
 
 ##EVENTS
-**Human Shield**
+**Human Shield**  
+EVENT: Tactic
 [][]  
 [][cost 0]  
 Choose a **station**. Until the end of the turn, prevent all damage to this capital ship as long as the chosen **station** is active.
 
-**Salvage**
-(**Restore Power** ?)
+**Salvage**  
+(**Restore Power** ?)  
+Event: Job
 [][]  
 [][cost 0]  
 Choose a face down card and flip it over. Place damage on it equal to half its hull value, rounding down. You control this Asset.
 
-**Hasty Construction**
+**Hasty Construction**  
+EVENT: Job  
 [][]  
 [][cost 0]  
 Deploy an Asset with a printed hull value of 2 or more, reducing the cost by 2. Place one damage on it.
 
 ##UPGRADES
 **Atmospheric Siphon**  
+UPGRADE: System - Mining
 [Activate][Exploit]  
-[power 0] [cost 2]  
+[power 0][cost 2][hull 1]  
 Activate, Destroy: Exploit. Exploit. Only use when at a gas giant location.
 
 **Liquefactor Mk III**  
