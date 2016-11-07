@@ -21,6 +21,8 @@
 
 **Palladium Rush**: Neutral Event, Activate - Maneuver, power 2, cost 1: Maneuver up to two times. Your final Maneuver must be to an unexplored location. If it is an asteroid location, Exploit.
 
+**Gravity Assist**: Neutral Event, Activate - Maneuver, power 2, cost 2: Maneuver two times. Your first Maneuver must not be through a location with an enemy ship.
+
 ##UPGRADES
 **Fusion Manifold**: Neutral Upgrade - Engine, Activate - Exploit, power 0, cost 3: Activate: Maneuver. You may take up to 2 unpreventable damage. If you do, draw cards equal to the damage you took.
 
