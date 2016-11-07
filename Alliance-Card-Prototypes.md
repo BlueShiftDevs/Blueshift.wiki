@@ -25,7 +25,7 @@ When you Exploit, gain 2 resources.
 CREW: Admiral  
 You may only have one **admiral** in play at once.  
 
-All your capital ships at this location gain: "The first time you Burn when using an ability on a weapons system each turn, place the burned card in your hand instead of your discard pile."
+All your capital ships at this location gain: "The first time you Burn when using an ability on a **weapons system** each turn, place the burned card in your hand instead of your discard pile."
 
 **!Admiral Chelsie Lockheart**  
 [][][]  
