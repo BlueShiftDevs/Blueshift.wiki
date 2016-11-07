@@ -33,7 +33,7 @@ Activate, :Something that helps a project
 **Holodeck Malfunction**
 Activate, :Something that increases productivity
 
-**Picard Maneuver**  
+**Picard Maneuver**(Trek reference)  
 Activate - Maneuver: Move to an adjacent Location and ignore On Arrival effects from the opponent.
 
 ##UPGRADES
@@ -42,7 +42,7 @@ Activate - Maneuver: Move to an adjacent Location and ignore On Arrival effects 
 [][]  
 Crew can be brought back.
 
-**The Cole Protocol** - Project/Superweapon (must be renamed for legal reasons)  
+**[The Cole Protocol](http://65.media.tumblr.com/f452fa7c12fcc4b03c688a0d63cbfc8b/tumblr_inline_nlgpkvmZOn1t8dqwe_1280.png)** - Project/Superweapon (Halo reference)  
 [][][]
 [][]
-Turn a planet into an asteroid type. http://65.media.tumblr.com/f452fa7c12fcc4b03c688a0d63cbfc8b/tumblr_inline_nlgpkvmZOn1t8dqwe_1280.png
+Turn a planet into an asteroid type.
