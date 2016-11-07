@@ -37,6 +37,13 @@ You may only have one **admiral** in play at once.
 For the purposes of determining control of this location, ignore one capital ship controlled by your opponent.
 
 
+**!Morgana**  
+CREW: Assassin  
+[][][]  
+[][cost 3][crew cost 0]  
+Activate: Move Morgana to an opponent's capital ship.  
+Activate, end your turn: Only use this ability when Morgana is on an opponent's capital ship. Choose a unique crew on that ship. Kill that crew and place 1 VP on Morgana. Move Morgana back to your capital ship.
+
 ##EVENTS
 **Tactical Kinetic Assault**    
 [][][]    
