@@ -25,7 +25,7 @@ https://en.wikipedia.org/wiki/I_Dated_a_Robot (but for General Washington or som
 
 ##EVENTS
 **Predictive Markets**  
-Activate, :Look at and reorder the top three cards. (Static 3 or power based?)
+Activate, :Look at and reorder the top three cards. (Static 3 or power based? Existing mechanics unclear.)
 
 **Rapid Prototyping**
 Activate, :Something that helps a project
