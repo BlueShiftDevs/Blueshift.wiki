@@ -27,6 +27,15 @@ You may only have one **admiral** in play at once.
 
 The first time you Burn when using an ability on a weapons system each turn, place the burned card in your hand instead of your discard pile. This effect applies to all capital ships at this location.
 
+**!Admiral Chelsie Lockheart**
+[][][]  
+[][cost 2]  
+CREW: Admiral  
+You may only have one **admiral** in play at once.
+
+For the purposes of determining control at this location, ignore one capital ship controlled by your opponent.
+
+
 ##EVENTS
 **Tactical Kinetic Assault**    
 [][][]    
