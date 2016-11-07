@@ -16,6 +16,8 @@
 ##CREW
 **! "Razor" McKenzie**: Neutral Crew - Pilot, Activate - Exploit - Maneuver, power 2, cost 1: You are immune to damage caused by locations.
 
+**! Reznus Graves, Bounty Hunter**
+
 ##EVENTS
 **Opportunism**: Neutral Event, Exploit - Maneuver, power 3, cost 1: Choose an Asset you do not own. You gain control of it until the end of the turn. Only use when you control this location.
 
