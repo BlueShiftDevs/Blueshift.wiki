@@ -33,7 +33,7 @@ Take resources from an opponent's station.
 Take control of an opponent's station. (permanently?)
 
 ##UPGRADES
-**H2-G2 Quad Laser Emplacements**
+**H2-G2 Quad Laser Emplacements**  
 [][]  
 [power][cost]  
 Generic weapon upgrade
