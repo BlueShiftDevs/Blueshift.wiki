@@ -14,7 +14,7 @@
 **Skyhook** - Station
 
 ##CREW
-!**General Bob**
+!**Captain William Jakande**
 
 ##EVENTS
 **Tactical Kinetic Assault**  
@@ -23,3 +23,7 @@
 With a kinetic weapon, and at a location with a station and ship, attack both. (Bad wording, symbols should help.)
 
 ##UPGRADES
+**H2-G2 Quad Laser Emplacements**
+[][]  
+[power][cost]  
+Generic weapon upgrade
