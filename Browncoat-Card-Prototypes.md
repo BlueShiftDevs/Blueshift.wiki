@@ -22,6 +22,7 @@ Mining station usable on asteroids and rocky planets
 Gain 1 resource every turn while at a junkyard (if we add this location type) or any location with a destroyed asset (discard asset or remove from game or leave?)
 
 ##CREW
+**! Captain Morris Bridger**
 
 ##EVENTS
 **Human Shield**
