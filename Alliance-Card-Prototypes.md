@@ -12,7 +12,9 @@
 
 ##ASSETS
 **Skyhook** - Station
-Expensive to build, good resource collector
+[][][]
+[][cost 4][hull 4]
+When you Exploit, gain 2 resources.
 
 ##CREW
 !**Captain William Jakande**
@@ -20,20 +22,28 @@ Expensive to build, good resource collector
 ##EVENTS
 **Tactical Kinetic Assault**  
 [][][]  
-[][cost 3]  
-With a kinetic weapon, and at a location with a station and ship, attack both. (Bad wording, symbols should help.)
+[][cost 3]
+Choose a kinetic weapon system. Deal 3 damage to a station and a ship. You may not use this system for the rest of the turn. 
 
 **Sleeper Agent**  
-Select a capital ship at your location. Kill one Crew.
+[][][]
+[][cost 1]
+Play only when your opponent has at least 10 VP. Kill a unique crew. Shuffle Sleeper Agent back into your deck.
 
-**Requisitioning**  
-Take resources from an opponent's station.
+**Requisitioning**
+[][][]
+[][cost 0]  
+Play only when you control this location. Choose a station and remove all resources from it. Gain that many resources.
 
 **Hostile Takeover**  
-Take control of an opponent's station. (permanently?)
+[][][]
+[][cost 1]
+Play only when you control this location. Choose a station. You control this station until you lose control of this location.
 
 ##UPGRADES
 **H2-G2 Quad Laser Emplacements**  
-[][]  
-[power][cost]  
-Generic weapon upgrade
+[][][]  
+[power][cost 2][hull 2]  
+When your turn begins, deal 1 damage to 2 different targets.  
+Activate: Deal 1 damage.
+Activate, Burn: Deal PWR damage.
