@@ -19,6 +19,14 @@ When you Exploit, gain 2 resources.
 ##CREW
 !**Captain William Jakande**
 
+**!Admiral Trenton Blake**  
+[][][]  
+[][cost 3]  
+CREW: Admiral  
+You may only have one **admiral** in play at once.  
+
+The first time you Burn when using an ability on a weapons system each turn, place the burned card in your hand instead of your discard pile. This effect applies to all capital ships at this location.
+
 ##EVENTS
 **Tactical Kinetic Assault**    
 [][][]    
