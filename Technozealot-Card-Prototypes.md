@@ -11,8 +11,11 @@
 * HULL: Exists only on Assets. Assets can take this much damage before they are destroyed.
 
 ##ASSETS
-**[Von Neumann Probe](http://futurism.com/von-neumann-probe/)** - Ship
-Place this at an unexplored location, explore it, use a resource from location to pull another probe from the deck for further exploration. 
+**[Von Neumann Probe](http://futurism.com/von-neumann-probe/)** 
+[][][]  
+[][][hull 1]  
+ASSET: Ship - Drone  
+Activate: Move Von Neumann Probe to an adjacent, unexplored location and explore it. Search your deck for a copy of Von Neumann Probe and place it on top of your deck.
 
 ##CREW
 ! **High Priest Fedafa**
@@ -21,28 +24,46 @@ Just a reminder to have the zealots use religious ranking.
 **Old War Reconstruction** - Android  
 [][][]  
 [][]  
-https://en.wikipedia.org/wiki/I_Dated_a_Robot (but for General Washington or something.) Generic bonus to combat? Sorry I don't know what crew do yet
+https://en.wikipedia.org/wiki/I_Dated_a_Robot (but for General Washington or something.) Generic bonus to combat? Sorry I don't know what crew do yet  
+**I need a bit more context for this card. I'll read the link later.**
 
 ##EVENTS
 **Predictive Markets**  
-Activate, :Look at and reorder the top three cards. (Static 3 or power based? Existing mechanics unclear.)
+[][][]  
+[][cost 0]  
+Look at the bottom five cards of your deck. Put any amount on the top of your deck, in the order you choose. Discard the rest.
 
 **Rapid Prototyping**
-Activate, :Something that helps a project
+[][][]  
+[][cost 3]    
+Choose one: 
+* place one token each on two different **projects**
+* place one token on one **project** and return Rapid Prototyping to your hand.
 
-**Holodeck Malfunction**
-Activate, :Something that increases productivity
+**Holodeck Malfunction**  
+**Routine Holodeck Maintenance**  
+[][][]  
+[][cost 2]  
+Choose one:
+* Activate. Exploit.
+* Play two crew, reducing the cost of each by 2.
 
 **Picard Maneuver**(Trek reference)  
-Activate - Maneuver: Move to an adjacent Location and ignore On Arrival effects from the opponent.
+**Hyperspace Ambush**  
+[][][]  
+[][cost 1]  
+Maneuver. You may ignore any on arrival effects controlled by your opponent. You may immediately take another action.
 
 ##UPGRADES
 **Solid State Buffer** (Trek reference)  
 [][][]  
-[][]  
-Crew can be brought back.
+[][cost 3]    
+When a unique crew you control is killed, you may place it on top of your deck instead of on your dead pile.
 
-**[The Cole Protocol](http://65.media.tumblr.com/f452fa7c12fcc4b03c688a0d63cbfc8b/tumblr_inline_nlgpkvmZOn1t8dqwe_1280.png)** - Project/Superweapon (Halo reference)  
+**[The Cole Protocol](http://65.media.tumblr.com/f452fa7c12fcc4b03c688a0d63cbfc8b/tumblr_inline_nlgpkvmZOn1t8dqwe_1280.png)**  
+UPGRADE: Project - Superweapon (Halo reference)  
 [][][]
-[][]
-Turn a planet into an asteroid type.
+[][cost 3][upgrade cost 1]
+When you Exploit, instead of gaining the effect, you may place 1 token on The Cole Protocol. When you Maneuver, remove all tokens from The Cole Protocol.
+
+Activate, 5 tokens: Choose a location. Flip it over. Deal 4 damage to all targets at the location. Place 3 VP on The Cole Protocol. Flip over The Cole Protocol.
