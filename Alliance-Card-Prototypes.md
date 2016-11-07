@@ -12,6 +12,7 @@
 
 ##ASSETS
 **Skyhook** - Station
+Expensive to build, good resource collector
 
 ##CREW
 !**Captain William Jakande**
@@ -21,6 +22,12 @@
 [][][]  
 [][cost 3]  
 With a kinetic weapon, and at a location with a station and ship, attack both. (Bad wording, symbols should help.)
+
+**Requisitioning**  
+Take resources from an opponent's station.
+
+**Hostile Takeover**  
+Take control of an opponent's station. (permanently?)
 
 ##UPGRADES
 **H2-G2 Quad Laser Emplacements**
