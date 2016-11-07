@@ -33,6 +33,9 @@ Activate, :Something that helps a project
 **Holodeck Malfunction**
 Activate, :Something that increases productivity
 
+**Picard Maneuver**  
+Activate - Maneuver: Move to an adjacent Location and ignore On Arrival effects from the opponent.
+
 ##UPGRADES
 **Solid State Buffer** (Trek reference)  
 [][][]  
