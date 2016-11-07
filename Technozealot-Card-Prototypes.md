@@ -11,8 +11,8 @@
 * HULL: Exists only on Assets. Assets can take this much damage before they are destroyed.
 
 ##ASSETS
-**Von Neumann Probe** - Ship
-Place this at an unexplored location, explore it, use a resource from location to pull another probe from the deck for further exploration. (http://futurism.com/von-neumann-probe/)
+**[Von Neumann Probe](http://futurism.com/von-neumann-probe/)** - Ship
+Place this at an unexplored location, explore it, use a resource from location to pull another probe from the deck for further exploration. 
 
 ##CREW
 ! **High Priest Fedafa**
