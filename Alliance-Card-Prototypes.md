@@ -11,7 +11,8 @@
 * HULL: Exists only on Assets. Assets can take this much damage before they are destroyed.
 
 ##ASSETS
-**Skyhook** - Station  
+**Skyhook**  
+ASSET: Station    
 [][][]  
 [][cost 4][hull 4]  
 When you Exploit, gain 2 resources.
@@ -20,17 +21,17 @@ When you Exploit, gain 2 resources.
 !**Captain William Jakande**
 
 **!Admiral Trenton Blake**  
-[][][]  
-[][cost 3]  
 CREW: Admiral  
+[][][]  
+[][cost 3]    
 You may only have one **admiral** in play at once.  
 
 All your capital ships at this location gain: "The first time you Burn when using an ability on a **weapons system** each turn, place the burned card in your hand instead of your discard pile."
 
 **!Admiral Chelsie Lockheart**  
-[][][]  
-[][cost 2]  
 CREW: Admiral  
+[][][]  
+[][cost 2]   
 You may only have one **admiral** in play at once.
 
 For the purposes of determining control of this location, ignore one capital ship controlled by your opponent.
@@ -50,7 +51,7 @@ Play only when your opponent has at least 10 VP. Kill a unique crew. Shuffle Sle
 **Requisitioning**
 [][][]  
 [][cost 0]    
-Play only when you control this location. Choose a station and remove all resources from it. Gain that many resources.
+Play only when you control this location. Choose a **station** you do not control and remove all resources from it. Gain that many resources.
 
 **Hostile Takeover**  
 [][][]  
