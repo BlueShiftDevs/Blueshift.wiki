@@ -33,7 +33,7 @@ The first time you Burn when using an ability on a weapons system each turn, pla
 CREW: Admiral  
 You may only have one **admiral** in play at once.
 
-For the purposes of determining control at this location, ignore one capital ship controlled by your opponent.
+For the purposes of determining control of this location, ignore one capital ship controlled by your opponent.
 
 
 ##EVENTS
