@@ -11,39 +11,39 @@
 * HULL: Exists only on Assets. Assets can take this much damage before they are destroyed.
 
 ##ASSETS
-**Skyhook** - Station
-[][][]
-[][cost 4][hull 4]
+**Skyhook** - Station  
+[][][]  
+[][cost 4][hull 4]  
 When you Exploit, gain 2 resources.
 
 ##CREW
 !**Captain William Jakande**
 
 ##EVENTS
-**Tactical Kinetic Assault**  
-[][][]  
-[][cost 3]
+**Tactical Kinetic Assault**    
+[][][]    
+[][cost 3]  
 Choose a kinetic weapon system. Deal 3 damage to a station and a ship. You may not use this system for the rest of the turn. 
 
 **Sleeper Agent**  
-[][][]
-[][cost 1]
+[][][]  
+[][cost 1]  
 Play only when your opponent has at least 10 VP. Kill a unique crew. Shuffle Sleeper Agent back into your deck.
 
 **Requisitioning**
-[][][]
-[][cost 0]  
+[][][]  
+[][cost 0]    
 Play only when you control this location. Choose a station and remove all resources from it. Gain that many resources.
 
 **Hostile Takeover**  
-[][][]
-[][cost 1]
+[][][]  
+[][cost 1]  
 Play only when you control this location. Choose a station. You control this station until you lose control of this location.
 
 ##UPGRADES
 **H2-G2 Quad Laser Emplacements**  
 [][][]  
-[power][cost 2][hull 2]  
-When your turn begins, deal 1 damage to 2 different targets.  
-Activate: Deal 1 damage.
-Activate, Burn: Deal PWR damage.
+[power][cost 2][hull 2]   
+When your turn begins, deal 1 damage to 2 different targets.    
+Activate: Deal 1 damage.  
+Activate, Burn: Deal PWR damage.  
