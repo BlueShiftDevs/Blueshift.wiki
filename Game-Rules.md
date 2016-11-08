@@ -59,10 +59,10 @@ Each player has a deck of play cards. Cards are drawn from this deck and played 
 
 * Faction: Play cards belong to one of the three main game factions, or are neutral. When building your deck you may only include cards that belong to the faction you chose, or neutral cards. (WE MIGHT FIDDLE WITH THIS, WE MIGHT NOT)
 
+* Hull: The initial hull value of the card. Any card with a hull value can be targeted by damage effects, unless the damage effect specifically disqualifies it from targeting the card (IE: "deal 2 damage to an Asset" cannot apply its damage to an Upgrade, even if that upgrade has a hull strength). Hull value is the amount of damage the card can take before it is destroyed. When a card is destroyed, it is immediately placed in its owner's discard pile. Cards without hull strengths cannot be targeted by damage effects.
+
 ####Assets
 Assets represent objects of some permanence that occupy space at locations. Examples include space stations, orbital weapons, support ships, fighter wings, and colony habitats. Assets are always played on the location the capital ship performing the Play action occupies. Unless otherwise stated, Assets can not move to different locations. An Asset can only be played if the player has enough Infrastructure capacity remaining to accomodate the Asset's Infrastructure cost. In addition to the Play Card features above, Assets have the following features:
-
-* Hull: The initial hull value of the Asset. This is the amount of damage it can take before it is destroyed. When an Asset is destroyed, it is immediately placed in the discard pile of the player who owns it.
 
 * Infrastructure Icons: The amount of Infrastructure capacity this Asset consumes when it is active. Typically this is 1, but can be as low as 0. There is no upper cap. Effects can never reduce Infrastructure of an asset below 0.
 
@@ -214,14 +214,79 @@ To resolve Play, follow these steps:
 
 ##Rules Concepts and Clarifications
 ###The Golden Rule
+
+If text in the rules conflicts with text on a card, the card's text takes precedence.
+
 ###Burning Cards
-###Locations and Adjacency
-###Ownership and Control
+
+To Burn a card, a player draws the top card from their deck, reveals it, and leaves it on the board until the action that caused the Burn is fully resolved. Whenever Power or PWR is referenced for the rest of that action resolution, the Power values of all currently Burned cards in front of a player are summed to calculate the player's PWR value. After the action is fully resolved, all Burned cards are immediately placed in their owner's discard pile.
+
+###Locations, Adjacency, Maneuvering and Distance, Moving?
+
+Locations are considered adjacent to one another if any edge of one location card is parallel to the closest edge of the other, with no other location cards between them. In other words, a location is adjacent to all the cards directly above, below, and to the left and right of it. 
+
+A location is *not* adjacent to locations diagonally near it; locations that have neighboring corners are not adjacent. 
+Locations in this configuration are, however *diagonally adjacent*. Some effects allow movement based on diagonal adjacency.
+
+Normally, a capital ship can only Maneuver to an adjacent location. Some effects allow ships to Maneuver to a location within a specific distance (IE: "Maneuver within distance 2"). To resolve these effects, Maneuver the ship a number of times equal to the desired distance, but only resolve triggers for the final location entered. The ship is considered to have "skipped over" the intervening locations. 
+
+Distance to a destination location from a starting location is always counted as the shortest possible set of normal Maneuvers to reach the destination location from the starting location. If multiple paths would tie for the shortest possible path, and an actual path must be chosen (for resolution of effects), the owner of the effect causing the movement may choose the path used to reach the destination.
+
+###Ownership, Control, and Contesting
+
+A player *always* owns all cards he brings to the game, with the exception of location cards. When a card is destroyed, it is placed in its owner's discard pile. When a unique card is destroyed, it is placed in its owner's destroyed pile. This happens regardless of which player controls the card.
+
+Whenever a player plays a card, he has control of it. There are many game effects that can alter which player controls a given card. A player may only use abilities and trigger effects on cards that he controls. The exception to this is location cards; their effects may be used by any capital ship that occupies the location.
+
+Locations are never owned. A location is controlled by a player if that player has at least one capital ship at that location, and the opponent has no capital ships at that location. A location occupied by one or more capital ships from both players is considered *contested*; it is owned by neither player. Note that if no capital ships are present, no player controls the location, but all other cards occupying these locations are still under control of their respective players.
+
 ###Occupation and Control
+
+When a card is at a location, whether it is an Asset, Crew, capital ship, or anything else, it is said to "occupy" that location. When a card is hosted by another card, it occupies that card. Control is separate from occupation; one player may control a card hosting a second card. This card occupies the first card, but may be controlled by the other player.
+
 ###Abilities and Effects (COST:EFFECT vs resolve)
+
+An effect is any written text on a card. Resolving and effect means to complete all game actions required by its text from beginning to end in the order they are written. For example, an effect with the text "Maneuver. Activate. Gain 2 R." would be resolved by following these steps, in order:
+
+1. Maneuver the active capital ship, resolving all triggers and effects.
+2. Activate at the current location, choosing from all available Activate abilities, resolving all triggers and effects.
+3. Gain 2 resources.
+
+Effects come in three forms:
+
+####Constant Effects
+
+These effects are always active if their card is active, and imply this via constant text (IE: "Reduce all damage done by **energy** effects by 2"). They do not factor into resolution order; they are either active or inactive. 
+
+Constant effects may be conditional (IE: "If this location is occupied by two or more capital ships, increase all damage dealt by 1"). Whenever this effect might apply, its conditions should be evaluated. If true, the effect applies. 
+
+If multiple effects apply, priority applies. See Effect Resolution Order and Priority.
+
+####Triggered Effects
+
+These effects are resolved whenever their trigger conditions are met, and applicable costs are paid (IE: "At the start of the turn, gain 1 R."). They will always appear with text first describing the triggering condition, optionally followed by a cost, and finally always followed by game rules to apply.
+
+If a triggered effect has an attached cost, the player resolving the effect may choose not to pay the cost. If the cost is not paid, the following rules are not applied (IE: "When you Exploit, you may pay 2 R. If you do, gain 1 VP"). If a triggered effect specifies an effect that occurs when the cost is not paid, resolve it instead (IE: "When your opponent arrives here, he may pay 2 R. If he does not, he takes 1 damage).
+
+If multiple effects apply to the same trigger, priority applies. See Effect Resolution Order and Priority.
+
+####Abilities
+
+These effects can only be resolved by paying the appropriate cost. They follow the format COST: EFFECT (IE: "Activate: Deal 2 damage"). The cost *always* includes Activate. Some costs may include other components (IE: Activate, Burn: Deal PWR damage"). Regardless, everything to the left of the colon is a cost, and must be paid in full to resolve the text to the right.
+
+During the course of an ability resolution, both during the paying of the cost and the resolution of the effect, other effects may be triggered. Resolve these triggers according to priority immediately after the triggering effect, pausing resolution of the ability. Once all triggers resolve, continue resolving the effect. Once the ability's text and all triggered effects are fully resolved, the ability is considered fully resolved.
+
 ###Paying Costs
+###Effects, Types and Subtypes
+
+An effect is considered to have all types and subtypes on the card from which it originated (IE: the effect "Activate: Deal 1 damage" on an UPGRADE: System - Weapon - Kinetic card is considered to be an upgrade, system, weapon, and kinetic effect).
+
 ###Effects and Targeting (what it means to be active)
+###Damage and Targeting
+###Damage, Prevention and Unpreventable
+###Deal Damage vs Take Damage
 ###Triggered Effects
 ###Effect Resolution Order and Priority
 ###Capacities (aka do i need to make this any clearer)
 ###Card Text and Referring (you == active ship)
+###May, Must and Cannot
