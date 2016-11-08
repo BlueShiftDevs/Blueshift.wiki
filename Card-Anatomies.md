@@ -1,7 +1,7 @@
-These are gonna look funny...
+These are gonna look funny... ![Full album here](http://imgur.com/gallery/fRbk5)
 
 #Location
-![](https://i.imgur.com/sI7jMnI.png)
+![](http://i.imgur.com/GufJEPe.png)
   
 1. Name
 2. Subtypes
@@ -11,7 +11,7 @@ These are gonna look funny...
 6. Exploitation Counters
 
 #Capital Ship
-![](http://imgur.com/Kn5vZgu.png)
+![](http://i.imgur.com/vgK0JwQ.png)
   
 1. Name
 2. Make/Model/Class
@@ -24,7 +24,7 @@ These are gonna look funny...
 9. Art (spans entire card behind everything, flip side is full card art)
 
 #Fleet
-![](https://i.imgur.com/DUVxnMi.png)
+![](http://i.imgur.com/Tx7lHxS.png)
 
 1. Name
 2. Subtypes
@@ -37,11 +37,11 @@ These are gonna look funny...
 9. Deck Limit
 
 #Asset
-![](http://i.imgur.com/BEeD3rl.png)
+![](http://i.imgur.com/1La0pjR.png)
 
 1. Name
 2. Cost
-3. Action Icons
+3. Action Icons (Activate)
 4. Power
 5. Hull
 6. Artsy art
@@ -51,18 +51,39 @@ These are gonna look funny...
 10. Infrastructure Cost
 
 #Crew
-![](http://i.imgur.com/MD0moo8.png)
+![](http://i.imgur.com/ObiNsXI.png)
 
 1. Name with Unique symbol
 2. Cost
-3. Action Icons
+3. Action Icons (Activate, Exploit and Maneuver)
 4. Power
-5. Artest art.
+5. Artest art
 6. Type and Subtypes
 7. Text box
 8. Flavor text
 9. Crew Cost
 
 #Event
+![](http://i.imgur.com/czhtVjf.png)
+
+1. Name
+2. Cost
+3. Action Icons (Activate and Maneuver)
+4. Power
+5. Classic Art
+6. Type and Subtypes
+7. Text box
+8. Flavor Text
 
 #Upgrade
+![](http://i.imgur.com/VTO18gT.png)
+
+1. Name
+2. Cost
+3. Action Icons (Activate and Exploit)
+4. Power
+5. Fancy Art
+6. Type and Subtypes
+7. Text box
+8. Flavor Text
+9. Upgrade Cost
