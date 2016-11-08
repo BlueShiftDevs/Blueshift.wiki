@@ -41,8 +41,16 @@ For the purposes of determining control of this location, ignore one capital shi
 CREW: Assassin  
 [][][]  
 [][cost 3][crew cost 0]  
-Activate: Move Morgana to an opponent's capital ship.  
+Activate, 2R: Move Morgana to an opponent's capital ship.  
 Activate, end your turn: Only use this ability when Morgana is on an opponent's capital ship. Choose a unique crew on that ship. Kill that crew and place 1 VP on Morgana. Move Morgana back to your capital ship.
+
+**Loyal Retainer**  
+CREW: Soldier  
+[][][]  
+[][cost 2][crew cost: 1]  
+Activate, Burn: Use only if your opponent has a Crew occupying this capital ship. Your opponent Burns. If your PWR is equal to or greater than your opponent's PWR, kill an opponent's Crew on this capital ship.
+
+When a unique Crew you control would be killed, you may kill Loyal Retainer to prevent the effect.
 
 ##EVENTS
 **Tactical Kinetic Assault**    
@@ -59,6 +67,11 @@ Play only when your opponent has at least 10 VP. Kill a unique crew. Shuffle Sle
 [][][]  
 [][cost 0]    
 Play only when you control this location. Choose a **station** you do not control and remove all resources from it. Gain that many resources.
+
+**Body Double**  
+[][][]  
+[][cost 0]  
+Play only when a unique Crew you controlled was killed this turn. Remove a Crew that was killed this turn from your dead pile and place it in your hand.
 
 **Hostile Takeover**  
 [][][]  
