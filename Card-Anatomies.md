@@ -86,4 +86,4 @@ These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 6. Type and Subtypes
 7. Text box
 8. Flavor Text
-9. Upgrade Cost
+9. Upgrade Cost (this should totally be a hexagon symbol to be consistent with the capital ship example... will fix this later)
