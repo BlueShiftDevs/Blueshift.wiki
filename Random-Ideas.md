@@ -6,4 +6,4 @@ Crew that can be "hosted" on assets or opponent cap ships (boarding crews, etc) 
 
 Card designs: Should faction be shown by an icon/logo + color? Should factions have their own fonts?
 
-Bad publicity on civilian kills
+Bad publicity on civilian kills (-1 VP)
