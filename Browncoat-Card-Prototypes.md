@@ -51,6 +51,12 @@ EVENT: Job
 [][cost 0]  
 Deploy an Asset with a printed hull value of 2 or more, reducing the cost by 2. Place one damage on it.
 
+**Parley**  
+EVENT  
+[][]  
+[][cost 3]  
+Neither player may resolve an effect at this location that would deal any amount of damage for the remainder of this turn.
+
 ##UPGRADES
 **Atmospheric Siphon**  
 UPGRADE: System - Mining
