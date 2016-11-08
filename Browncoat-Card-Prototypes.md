@@ -56,7 +56,7 @@ Deploy an Asset with a printed hull value of 2 or more, reducing the cost by 2. 
 UPGRADE: System - Mining
 [Activate][Exploit]  
 [power 0][cost 2][hull 1]  
-Activate, Destroy: Exploit. Exploit. Only use when at a gas giant location.
+Activate, destroy Atmospheric Siphon: Exploit. Exploit. Only use when at a gas giant location.
 
 **Liquefactor Mk III**  
 UPGRADE: System - Weapon - Energy  
