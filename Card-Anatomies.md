@@ -1,4 +1,4 @@
-These are gonna look funny... ![Full album here](http://imgur.com/gallery/fRbk5)
+These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 
 #Location
 ![](http://i.imgur.com/GufJEPe.png)
