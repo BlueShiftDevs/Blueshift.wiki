@@ -7,3 +7,5 @@ Crew that can be "hosted" on assets or opponent cap ships (boarding crews, etc) 
 Card designs: Should faction be shown by an icon/logo + color? Should factions have their own fonts?
 
 Bad publicity on civilian kills (-1 VP)
+
+Using Arthurian names for Alliance stuff. Currently all military cap ships will be named after knights of the round table (there are a lot) and any special-forces oriented cap ships will be named after bad guys.
