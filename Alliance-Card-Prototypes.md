@@ -11,7 +11,7 @@
 * HULL: Exists only on Assets. Assets can take this much damage before they are destroyed.
 
 ##FLEETS
-**G.R.A.I.L.**  
+**G.R.A.I.L.**  (yes this name is horrible, don't worry I'll change it)  
 [draw 5][reserve 2][infrastructure 5][deck 45]  
 
 *Operational Stipend*
@@ -41,7 +41,52 @@
 >Activate, Burn: Your opponent Burns. Deal damage equal to the highest PWR among both players. You may not use High Orbit Laser for the rest of the turn.
 
 
-**
+**Esclabor**  
+*AM-4500 Light Cruiser*  
+[hull 10][command 4][logistics 3]
+
+*Interdiction*  
+>Your opponent must discard one card as an additional cost to Maneuver while occupying this location.
+
+*Heavy Armor Plating*
+>**Armor**  
+>[hull 5]  
+>When you would take damage, you may prevent the damage and deal that much damage to Heavy Armor Plating.
+>  
+>When your turn begins, you may discard 1 card to remove 1 damage from Heavy Armor Plating.
+
+*Mass Driver*
+>**System - Weapon - Kinetic**  
+>Activate, Burn: Add PWR tokens to Mass Driver  
+>
+>Activate, Burn, 1 token: Deal PWR damage.
+
+*Flak Guns*
+>**System - Weapon - Kinetic**  
+>  
+>Activate, Burn: Deal 1 damage each to up to PWR targets
+
+
+**Gaheris**  
+*AM-3200B Fast Response Carrier*  
+[hull 12][command 3][logistics 3]  
+
+*Rapid Deployment*  
+>Once per turn, when a **squadron** is played, you may play an additional **squadron**, paying all costs.
+
+*Modular Hangar*  
+>**Facility - Hangar**  
+>When you Maneuver, you may move up to three **squadrons** to the destination location.  
+
+*Light Cannon*  
+>**System - Weapon - Kinetic**  
+>[hull 3]  
+>Activate: Deal 2 damage.
+
+*Scatter Cannons*  
+>**System - Weapon - Energy**  
+>Activate, Burn: Deal PWR damage split as you choose among any **ships** or **squadrons**.
+
 
 ##ASSETS
 **Skyhook**  
