@@ -23,7 +23,7 @@
 EVENT  
 [Exploit][Maneuver]  
 [power 3][cost 1]  
-Choose a **station**, **satellite** or **installation** you do not own. You gain control of it until the end of the turn. Only use when you control this location.
+Play only when you control this location. Choose a **station**, **satellite** or **installation** you do not own. You gain control of it until the end of the turn.
 
 **Palladium Rush**   
 EVENT: Job  
