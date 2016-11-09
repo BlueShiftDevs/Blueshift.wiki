@@ -19,15 +19,35 @@
 **! Reznus Graves, Bounty Hunter**
 
 ##EVENTS
-**Opportunism**: Neutral Event, Exploit - Maneuver, power 3, cost 1: Choose an Asset you do not own. You gain control of it until the end of the turn. Only use when you control this location.
+**Opportunism**  
+EVENT  
+[Exploit][Maneuver]  
+[power 3][cost 1]  
+Choose a **station**, **satellite** or **installation** you do not own. You gain control of it until the end of the turn. Only use when you control this location.
 
-**Palladium Rush**: Neutral Event, Activate - Maneuver, power 2, cost 1: Maneuver up to two times. Your final Maneuver must be to an unexplored location. If it is an asteroid location, Exploit.
+**Palladium Rush**   
+EVENT: Job  
+[Activate][Maneuver]  
+[power 2][cost 1]  
+Maneuver up to two times. Your final Maneuver must be to an unexplored location. If it is an **asteroid**, Exploit.
 
-**Gravity Assist**: Neutral Event, Activate - Maneuver, power 2, cost 2: Maneuver two times. Your first Maneuver must not be through a location with an enemy ship. (or must not be controlled by the enemy? or must be unoccupied by the enemy?)
+**Gravity Assist**  
+EVENT: Tactic  
+[Activate][Maneuver]  
+[power 2][cost 2]   
+Maneuver two times. Your first Maneuver must not be to a location occupied by your opponent.
 
-**Engage Warp Drive**: Neutral Event, Activate - Maneuver, power 1, cost 3: Move the ship off the board. On the start of the next (round/turn)? place the ship at any explored location.
+**Engage Warp Drive**  
+EVENT: Order  
+[Activate][Maneuver]  
+[power 1][cost 3]  
+Remove your capital ship from this location. It is considered to be in hyperspace. When your turn begins, Maneuver the ship to any explored location.
 
-**Full Power to Engines!**: Neutral Event, Activate, power 1, cost 1: Activate a weapons system. Increase any damage dealt by 2.
+**Full Power to Weapons!**   
+EVENT: Order  
+[Activate]  
+[cost 1][power 1]  
+Activate a **weapon system**. Increase any damage dealt by 2.
 
 ##UPGRADES
 **Fusion Manifold**: Neutral Upgrade - Engine, Activate - Exploit, power 0, cost 3: Activate: Maneuver. You may take up to 2 unpreventable damage. If you do, draw cards equal to the damage you took.
