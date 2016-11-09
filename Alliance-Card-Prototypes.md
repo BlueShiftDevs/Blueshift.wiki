@@ -10,6 +10,39 @@
 * TEXT: Mechanics used by this card when it is played paying its COST.
 * HULL: Exists only on Assets. Assets can take this much damage before they are destroyed.
 
+##FLEETS
+**G.R.A.I.L.**  
+[draw 5][reserve 2][infrastructure 5][deck 45]  
+
+*Operational Stipend*
+>The first time you Exploit each turn, gain 1R.
+
+*Phase 2*
+>If you control at least 1 exhausted location at the end of your turn, place 1 VP on G.R.A.I.L.
+
+##CAPITAL SHIPS
+**Accalon**  
+*XM-9800 Experimental Surveyor*  
+[hull 8][command 2][logistics 4]  
+
+*Orbital Scanning*  
+>When you explore a location, Exploit.  
+
+*Prototype Jump Drive*
+>**System - Engine**  
+>When the game begins, place 3 tokens on Prototype Jump Drive.
+>
+>Activate, Burn, 1 token: Choose a location PWR distance away and Maneuver to it. If there are no locations to choose, take 1 damage. 
+
+*High Orbit Laser*
+>**System - Weapon - Energy**  
+>Activate: Destroy one **installation**. You may not use High Orbit Laser for the rest of the turn.
+>
+>Activate, Burn: Your opponent Burns. Deal damage equal to the highest PWR among both players. You may not use High Orbit Laser for the rest of the turn.
+
+
+**
+
 ##ASSETS
 **Skyhook**  
 ASSET: Station    
