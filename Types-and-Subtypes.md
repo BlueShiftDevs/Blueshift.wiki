@@ -19,7 +19,7 @@ Tactic
 
 ##Upgrades
 
-System  
+System
 * Weapon  
   * Energy
   * Kinetic
