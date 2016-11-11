@@ -20,7 +20,9 @@ Tactic
 ##Upgrades
 
 System  
-*Weapon
- *fdsf
+* Weapon  
+  * Energy
+  * Kinetic
+
 Armor  
 Facility
