@@ -49,6 +49,12 @@ EVENT: Order
 [cost 1][power 1]  
 Activate a **weapon system**. Increase any damage dealt by 2.
 
+**Coolant Flush**
+EVENT
+[Activate]
+[cost 0][[power ]
+Activate an ability that said it can't be used again this turn, paying all costs.
+
 ##UPGRADES
 **Fusion Manifold**: Neutral Upgrade - Engine, Activate - Exploit, power 0, cost 3: Activate: Maneuver. You may take up to 2 unpreventable damage. If you do, draw cards equal to the damage you took.
 
