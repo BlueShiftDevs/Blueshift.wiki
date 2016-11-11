@@ -49,10 +49,10 @@ EVENT: Order
 [cost 1][power 1]  
 Activate a **weapon system**. Increase any damage dealt by 2.
 
-**Coolant Flush**
-EVENT
-[Activate]
-[cost 0][[power ]
+**Coolant Flush**  
+EVENT  
+[Activate]  
+[cost 0][[power ]  
 Activate an ability that said it can't be used again this turn, paying all costs.
 
 ##UPGRADES
