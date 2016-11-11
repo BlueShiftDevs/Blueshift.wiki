@@ -16,7 +16,8 @@
 ##CREW
 **! "Razor" McKenzie**: Neutral Crew - Pilot, Activate - Exploit - Maneuver, power 2, cost 1: You are immune to damage caused by locations.
 
-**! Reznus Graves, Bounty Hunter**
+**! Reznus Graves, Bounty Hunter**  
+Deactivate an enemy crew until bounty paid
 
 ##EVENTS
 **Opportunism**  
