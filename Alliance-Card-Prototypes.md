@@ -34,7 +34,7 @@
 >
 >Activate, Burn, 1 token: Choose a location PWR distance away and Maneuver to it. If there are no locations to choose, take 1 damage. 
 
-*High Orbit Laser*
+*Low Orbit Plasma Cannon*
 >**System - Weapon - Energy**  
 >Activate: Destroy one **installation**. You may not use High Orbit Laser for the rest of the turn.
 >
