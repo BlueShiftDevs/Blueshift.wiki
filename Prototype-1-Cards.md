@@ -1,57 +1,140 @@
 Matt's right we need basic shit first what am I even thinking
 
+###FLEETS
+
+**Basic Fleet A**  
+[draw 5][reserve 2][infrastructure 4][deck 45]  
+
+*Victory Effect*  
+>When you exhaust a location, place 1 VP on Basic Fleet.
+
+*Resource Effect*  
+>The first time you play an Event each turn, gain $1.  
+
+**Basic Fleet B**  
+[draw 6][reserve 1][infrastructure 3][deck 45]  
+
+*Victory Effect*  
+>At the end of the turn, if you control more locations than your opponent, place 1 VP on Basic Fleet.  
+
+*Resource Effect*  
+>The first time you play an Upgrade each turn, reduce the cost by 1.  
+
+
+###CAPITAL SHIPS  
+
+**Guardian Ship**  
+[hull 12][command 3][logistics 2]  
+
+*Ship Effect*
+>When an Asset you control takes damage, you may prevent that damage. If you do, Guardian Ship takes 1 damage.  
+
+*Repair System*  
+>[hull 4]  
+>Activate, $2: Remove 2 damage from a target you control other than Guardian Ship. You may not use Repair System for the rest of the turn.
+
+*Defense Weapon System*  
+>When an opponent Maneuvers to this location, you may pay $1 to deal 1 damage to the maneuvering capital ship.
+
+**Attacker Ship**  
+[hull 10][command 2][logistics 2]  
+
+*Ship Effect*  
+>When this ship deals damage, you may pay $1 to increase the damage by 1.
+
+*Control Weapon System*  
+>Activate, Burn: Deal PWR damage. You may only use this system when you control this location.
+
+*Offense Weapon System*  
+>Activate, 1 token: Deal 2 damage.  
+>Activate, PWR: Place PWR tokens on Offense Weapon System.
+
+**Explorer Ship**  
+[hull 10][command 2][logistics 1]
+
+*Ship Effect*  
+>When you explore, gain $2.  
+
+*Engine System*  
+>When you Maneuver, you may remove a token from Engine System. If you do, you may increase your maneuver distance by 1.  
+>Activate, Burn: Place PWR tokens on Engine System.  
+
+*Explorer Weapon*  
+[hull 4]
+>When you finish a Maneuver, you may deal 2 damage.
+
+**Construction Ship**  
+[hull 12][crew 3][logistics 3]  
+
+*Ship Effect*  
+>The first time you play an Asset each turn, you may immediately take another action.
+
+*Construction System*  
+>At the start of your turn, place 1 token on Construction System.
+>Activate, Burn, 1 token: Select PWR cards from your discard and shuffle them. Choose 1. If it is an Asset, you may put it into your hand.  
+
+*Upgrade Protection System*  
+>Targets occupying this ship take 1 less damage.
+
+**Mining Ship**
+
+**Control Ship**
+
+*Anti-Upgrade System*  
+>Activate: Deal 2 unpreventable damage to an Upgrade or system.
+
 ###ASSETS
 
-Mining Asset  
+**Mining Asset**  
 [Activate][Exploit]  
 [cost 2][power 2][hull 5]  
 Activate: Exploit. If you were able to Exploit, gain $1.
 
-Collector Asset  
+**Collector Asset**  
 [Activate][Maneuver]  
 [cost 0][power 3][hull 2]  
 At the start of your turn, place $1 on Collector Asset.  
 Activate, Burn: Remove up to PWR $ from Collector Asset. Gain that many $.
 
-Defense Asset  
+**Defense Asset**  
 [Exploit][Maneuver]  
 [cost 1][power 1][hull 3]  
-When an opponent Maneuvers here deal 1 damage to the Maneuvering capital ship.  
+When an opponent Maneuvers here deal 1 damage to the maneuvering capital ship.  
 At the start of your turn, you may deal 1 damage. 
 
-Offense Asset  
+**Offense Asset**  
 [Activate][Exploit][Maneuver]  
 [cost 2][power 0][hull 3]  
 Activate, Burn, $1: Deal PWR damage.
 
-Repair Asset  
+**Repair Asset**  
 [Maneuver][infrastructure 2]  
 [cost 2][power 2][hull 2]  
 Activate, Burn, $2: Remove PWR damage from a target you control.
 
 ###EVENTS
 
-Movement Event  
+**Movement Event**  
 [Activate]  
 [cost 1][power 1]  
 Maneuver to a location up to distance 2. Prevent all effects triggered by your opponent.
 
-Attack Event  
+**Attack Event**  
 [Exploit][Maneuver]  
 [cost 0][power 2]  
 Choose a weapons system and Activate it. Deal 2 damage. You may not use this weapons system for the rest of the turn.  
 
-Construction Event  
+**Construction Event**  
 [Maneuver]  
 [cost 2][power 3]  
 Burn. Play two assets, paying all costs. Gain $PWR.
 
-Victory Event  
+**Victory Event**  
 [Activate][Exploit]  
 [cost 3][power 1]  
 Play only if you destroyed an Asset your opponent controlled this turn. Place 2 VP on your fleet card.  
 
-Exploit Event  
+**Exploit Event**  
 [Activate][Maneuver]  
 [cost 2][power 3]  
 Exploit. If exploiting your location caused it to become exhausted, place 2 VP on your fleet card.  
@@ -59,27 +142,27 @@ Exploit. If exploiting your location caused it to become exhausted, place 2 VP o
 
 ###CREW
 
-! Victory Crew  
+**! Victory Crew**  
 [Exploit][Maneuver]  
 [cost 2][power 0]  
 At the end of your turn, if you exploited this location this turn and you control it, place 1 VP on Victory Crew.  
 
-! Attack Crew  
+**! Attack Crew**  
 [Activate][Exploit]  
 [cost 1][power 2]  
 When you Burn a card, add 1 to all damage you deal until the end of the turn.
 
-! Tactical Crew  
+**! Tactical Crew**  
 [Exploit][Maneuver]  
 [cost 2][power 3]  
 When you Maneuver, you may move one Asset you control to your destination location after you finish your Maneuver.
 
-Exploit Crew  
+**Exploit Crew**  
 [Activate]  
 [cost 1][power 2][command 2]  
 Activate, $2: Exploit twice.  If this location is now exhausted, kill Exploit Crew.
 
-Engineer Crew  
+**Engineer Crew**  
 [Exploit]  
 [cost 0][power 1]  
 Activate, Burn, kill Engineer Crew: Remove PWR damage split among any targets you control.  
@@ -87,29 +170,29 @@ Activate, Burn, kill Engineer Crew: Remove PWR damage split among any targets yo
 
 ###UPGRADES
 
-Multi-attack Weapon Upgrade  
+**Multi-attack Weapon Upgrade**  
 [Activate][Maneuver]  
 [cost 2][power 2][hull 4][logistics 0]  
 At the end of your turn, you may deal 1 damage each to two targets.  
 
-Single-attack Weapon Upgrade  
+**Single-attack Weapon Upgrade**  
 [Exploit][Maneuver]  
 [cost 3][power 0]  
 Activate: Deal 2 damage. You may not use Single-attack Weapon Upgrade for the rest of this turn.  
 
-Charge Weapon Upgrade  
+**Charge Weapon Upgrade**  
 [Activate][Exploit]  
 [cost 2][power 3][hull 6][logistics 2]  
 Activate: Place 1 token on Charge Weapon Upgrade.  
 Activate, Burn: Remove up to PWR tokens from Charge Weapon Upgrade. Deal that much damage.
 
-Armor Upgrade  
+**Armor Upgrade**  
 [Exploit]  
 [cost 3][power 1][hull 3]  
 When this capital ship would take damage, you may assign the damage to Armor Upgrade instead.  
 When Armor Upgrade takes damage, the damage is reduced to 1 and is unpreventable.  
 
-Engine Upgrade  
+**Engine Upgrade**  
 [Activate][Maneuver]  
 [cost 1][power 2][logistics 2]  
 When you Maneuver, you may pay $3 to Maneuver an additional time.
