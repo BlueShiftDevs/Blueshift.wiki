@@ -97,7 +97,7 @@ Matt's right we need basic shit first what am I even thinking
 *Ship Effect*  
 > Your opponent may not Exploit this location if you control it.
 
-*Control System* 
+*Control System*  
 [hull 4]
 > At the start of your turn, deal 1 damage to all non-capital ship targets.  
 
