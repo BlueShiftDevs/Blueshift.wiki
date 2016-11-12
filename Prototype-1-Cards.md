@@ -59,7 +59,7 @@ Matt's right we need basic shit first what am I even thinking
 >When you Maneuver, you may remove a token from Engine System. If you do, you may increase your maneuver distance by 1.  
 >Activate, Burn: Place PWR tokens on Engine System.  
 
-*Explorer Weapon*  
+*Maneuver Weapon*  
 [hull 4]
 >When you finish a Maneuver, you may deal 2 damage.
 
@@ -70,7 +70,7 @@ Matt's right we need basic shit first what am I even thinking
 >The first time you play an Asset each turn, you may immediately take another action.
 
 *Construction System*  
->At the start of your turn, place 1 token on Construction System.
+>At the start of your turn, place 1 token on Construction System.  
 >Activate, Burn, 1 token: Select PWR cards from your discard and shuffle them. Choose 1. If it is an Asset, you may put it into your hand.  
 
 *Upgrade Protection System*  
@@ -88,7 +88,7 @@ Matt's right we need basic shit first what am I even thinking
 
 *Exploit System*  
 [hull 4]  
->When you Exploit, place one token on Exploit System.
+>When you Exploit, place one token on Exploit System.  
 >Activate, Burn, 1 token: Play a card from your hand, reducing the cost by PWR.
 
 **Control Ship**  
@@ -102,7 +102,7 @@ Matt's right we need basic shit first what am I even thinking
 > At the start of your turn, deal 1 damage to all non-capital ship targets.  
 
 *Anti-Upgrade System*  
->When the game begins, place 3 tokens on Anti-Upgrade System.
+>When the game begins, place 3 tokens on Anti-Upgrade System.  
 >Activate: Deal 2 unpreventable damage to an Upgrade or system.  
 >Activate, 1 token: Choose an Upgrade. It's text box is blank for the rest of the turn.
 
