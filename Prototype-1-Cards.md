@@ -1,5 +1,32 @@
 Matt's right we need basic shit first what am I even thinking
 
+###LOCATIONS
+
+**Resource Location**  
+[exploit 5]  
+Exploit: Gain $2.  
+When you exhaust Resource Location, place 1 VP on your fleet card.
+
+**Control Location**  
+[exploit 4]  
+Exploit: Remove 1 damage.  
+At the end of the turn, if you control this location and it is exhausted, place 1 VP on your fleet card.
+
+**Hostile Location**  
+[exploit 3]  
+Exploit: Gain $1. Deal 2 damage.  
+At the start of the turn, if this location is exhausted, it deals 1 damage to all targets.  
+
+**Chokepoint Location**  
+[exploit 4]  
+As an additional cost to Maneuver away from Chokepoint Location, you must discard one card.
+Exploit: You may ignore Chokepoint Location's effects for the rest of the turn.
+
+**Victory Location**  
+[exploit 6]  
+You cannot Exploit Victory Location more than once per turn.  
+Exploit: Gain 1 VP. 
+
 ###FLEETS
 
 **Basic Fleet A**  
