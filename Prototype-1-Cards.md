@@ -47,7 +47,7 @@ Matt's right we need basic shit first what am I even thinking
 
 *Offense Weapon System*  
 >Activate, 1 token: Deal 2 damage.  
->Activate, PWR: Place PWR tokens on Offense Weapon System.
+>Activate, Burn: Place PWR tokens on Offense Weapon System.
 
 **Explorer Ship**  
 [hull 10][command 2][logistics 1]
