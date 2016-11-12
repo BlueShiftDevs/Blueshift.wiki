@@ -89,7 +89,7 @@ Activate, Burn, kill Engineer Crew: Remove PWR damage split among any targets yo
 
 Multi-attack Weapon Upgrade  
 [Activate][Maneuver]  
-[cost 2][power 2][hull 4]  
+[cost 2][power 2][hull 4][logistics 0]  
 At the end of your turn, you may deal 1 damage each to two targets.  
 
 Single-attack Weapon Upgrade  
