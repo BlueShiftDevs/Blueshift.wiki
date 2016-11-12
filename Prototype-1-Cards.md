@@ -76,12 +76,35 @@ Matt's right we need basic shit first what am I even thinking
 *Upgrade Protection System*  
 >Targets occupying this ship take 1 less damage.
 
-**Mining Ship**
+**Mining Ship**  
+[hull 8][crew 2][logistics 4]
 
-**Control Ship**
+*Ship Effect*  
+>At the start of your turn, draw a card. If possible use the drawn card to Exploit, otherwise discard it.
+
+*Mining System*  
+[hull 6]
+>Activate: Deal 1 damage. Gain $1.  
+
+*Exploit System*  
+[hull 4]  
+>When you Exploit, place one token on Exploit System.
+>Activate, Burn, 1 token: Play a card from your hand, reducing the cost by PWR.
+
+**Control Ship**  
+[hull 8][crew 2][logistics 2]  
+
+*Ship Effect*  
+> Your opponent may not Exploit this location if you control it.
+
+*Control System* 
+[hull 4]
+> At the start of your turn, deal 1 damage to all non-capital ship targets.  
 
 *Anti-Upgrade System*  
->Activate: Deal 2 unpreventable damage to an Upgrade or system.
+>When the game begins, place 3 tokens on Anti-Upgrade System.
+>Activate: Deal 2 unpreventable damage to an Upgrade or system.  
+>Activate, 1 token: Choose an Upgrade. It's text box is blank for the rest of the turn.
 
 ###ASSETS
 
@@ -112,34 +135,6 @@ Activate, Burn, $1: Deal PWR damage.
 [cost 2][power 2][hull 2]  
 Activate, Burn, $2: Remove PWR damage from a target you control.
 
-###EVENTS
-
-**Movement Event**  
-[Activate]  
-[cost 1][power 1]  
-Maneuver to a location up to distance 2. Prevent all effects triggered by your opponent.
-
-**Attack Event**  
-[Exploit][Maneuver]  
-[cost 0][power 2]  
-Choose a weapons system and Activate it. Deal 2 damage. You may not use this weapons system for the rest of the turn.  
-
-**Construction Event**  
-[Maneuver]  
-[cost 2][power 3]  
-Burn. Play two assets, paying all costs. Gain $PWR.
-
-**Victory Event**  
-[Activate][Exploit]  
-[cost 3][power 1]  
-Play only if you destroyed an Asset your opponent controlled this turn. Place 2 VP on your fleet card.  
-
-**Exploit Event**  
-[Activate][Maneuver]  
-[cost 2][power 3]  
-Exploit. If exploiting your location caused it to become exhausted, place 2 VP on your fleet card.  
-
-
 ###CREW
 
 **! Victory Crew**  
@@ -167,6 +162,32 @@ Activate, $2: Exploit twice.  If this location is now exhausted, kill Exploit Cr
 [cost 0][power 1]  
 Activate, Burn, kill Engineer Crew: Remove PWR damage split among any targets you control.  
 
+###EVENTS
+
+**Movement Event**  
+[Activate]  
+[cost 1][power 1]  
+Maneuver to a location up to distance 2. Prevent all effects triggered by your opponent.
+
+**Attack Event**  
+[Exploit][Maneuver]  
+[cost 0][power 2]  
+Choose a weapons system and Activate it. Deal 2 damage. You may not use this weapons system for the rest of the turn.  
+
+**Construction Event**  
+[Maneuver]  
+[cost 2][power 3]  
+Burn. Play two assets, paying all costs. Gain $PWR.
+
+**Victory Event**  
+[Activate][Exploit]  
+[cost 3][power 1]  
+Play only if you destroyed an Asset your opponent controlled this turn. Place 2 VP on your fleet card.  
+
+**Exploit Event**  
+[Activate][Maneuver]  
+[cost 2][power 3]  
+Exploit. If exploiting your location caused it to become exhausted, place 2 VP on your fleet card.  
 
 ###UPGRADES
 
