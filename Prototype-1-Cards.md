@@ -33,7 +33,8 @@ Exploit: Gain 1 VP.
 [draw 5][reserve 2][infrastructure 4][deck 45]  
 
 *Victory Effect*  
->When you exhaust a location, place 1 VP on Basic Fleet.
+>When you explore a location, place 1 VP on Basic Fleet.  
+>When you exhaust a location, place 2 VP on Basic Fleet.
 
 *Resource Effect*  
 >The first time you play an Event each turn, gain $1.  
