@@ -10,6 +10,21 @@
 * TEXT: Mechanics used by this card when it is played paying its COST.
 * HULL: Exists only on Assets. Assets can take this much damage before they are destroyed.
 
+##FLEETS  
+**Jim's Planet Cracking Service**  
+*We Grind Your Crust To Make Our Bread*  
+[draw 5][reserve 1][infrastructure 6][deck 45]  
+
+*Core Extraction*  
+>At the end of your turn, if you control an exhausted location and have a capital ship there, flip the location over and place 3 VP on Jim's Planet Cracking Service.
+
+*Repurpose*  
+>At the start of your turn, you may choose an Asset you control and return it to your hand. If you do, you may play an Asset at any location with a capital ship you control, reducing the cost by the cost of the Asset you returned to your hand.  
+
+*Franchising*  
+>For each flipped over location on the board, you gain +1 Infrastructure.
+
+
 ##ASSETS
 **Magnetic Raker**  
 ASSET: Station  
