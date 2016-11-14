@@ -10,4 +10,4 @@ The scientific elite among the Alliance's citizens, now wanting for nothing, pus
 
 While some of these technologies had merit in this new world, the aristocracy of the Alliance disliked what some of the technologies would change about the nature of humanity and their ability to maintain leadership, and especially feared the rise of an unshackled AI. Their response was totalitarian. The Alliance passed the Albion Accords, forever freezing humanity's technological progress it order to preserve the status quo. In outrage, the scientific community rebelled. Those rebels who were not martyred before the unyielding robot police escaped aboard spacecraft, aimed for stars far beyond the reach of the Alliance.
 
-###Avarice among the Elite
+###Avarice among the Elite - 2175
