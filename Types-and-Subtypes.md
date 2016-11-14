@@ -11,13 +11,16 @@ Anomaly - *tons of different effects here; this is a catch-all type, but especia
 ##Asset
 
 Ship  
-Wing  
+Wing - At the end of your turn, you may return [card name] to your hand.
+* Fighter - When played, [effect]  
+* Bomber - At the start of your turn, [effect]  
 Satellite  
 Station  
 Installation
 
 ##Crew
 
+Character? (covers cards that aren't officers but are single entities - see Morgana)
 Officer  
 Squad
 
