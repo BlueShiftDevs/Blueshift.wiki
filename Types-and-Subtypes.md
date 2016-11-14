@@ -14,6 +14,7 @@ Ship
 Wing - At the end of your turn, you may return [card name] to your hand.
 * Fighter - When played, [effect]  
 * Bomber - At the start of your turn, [effect]  
+
 Satellite  
 Station  
 Installation
