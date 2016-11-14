@@ -13,7 +13,7 @@
 ##FLEETS  
 **Jim's Planet Cracking Service**  
 *We Grind Your Crust To Make Our Bread*  
-[draw 5][reserve 1][infrastructure 6][deck 45]  
+[draw 5][reserve 1][infrastructure 3][deck 45]  
 
 *Core Extraction*  
 >At the end of your turn, if you control an exhausted location and have a capital ship there, flip the location over and place 3 VP on Jim's Planet Cracking Service.
