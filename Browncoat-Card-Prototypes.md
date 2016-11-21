@@ -62,7 +62,7 @@ Activate, Burn: Remove PWR resources from any Assets you control at this locatio
 
 
 ##CREW
-**! Commander Morris Bridger**  
+**! Captain Morris Bridger**  
 CREW: Officer - Veteran  
 [][][]  
 [][]  
