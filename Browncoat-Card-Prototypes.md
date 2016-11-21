@@ -56,7 +56,7 @@ ASSET: Ship - Cargo
 [][][]  
 [][hull 4]  
 When your turn begins, you may move Pelican Class Hauler to any location occupied by an installation or station asset you control.  
-When your turn ends, if this location is occupied by a capital ship you control, you may take any number of resources from Pelican Class Hauler.
+When your turn ends, if this location is occupied by a capital ship you control, you may take any number of resources from Pelican Class Hauler.  
 Activate, Burn: Remove PWR resources from any Assets you control at this location and place them on Pelican Class Hauler.  
 
 
