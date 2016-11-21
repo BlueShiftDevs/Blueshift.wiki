@@ -24,7 +24,7 @@ Can always curve problem cards down by adding hull str.
 Should players earn resources each turn automatically? Should all fleet ids have a VP mechanic and a resource mechanic?
 
 ####Trade lane model
-Assets that generate resources and store them, can be picked up and transferred via cargo ships or picked up by capitals. Uneven but steady income stream that can be disrupted by blowing up assets. Moderately action cost.
+Assets that generate resources and store them, can be picked up and transferred via cargo ships or picked up by capitals. Uneven but steady income stream that can be disrupted by blowing up assets. Moderate action cost (loading and unloading can be Activate effects).
 
 ####Mining model
 Enhances EXPLOITS to earn bonus resources; good money on demand but limited by location exploit limits and cards in hand. Hard to disrupt but high action cost.
