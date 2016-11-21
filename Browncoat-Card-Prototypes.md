@@ -66,7 +66,7 @@ Activate, Burn: Remove PWR resources from any Assets you control at this locatio
 CREW: Officer - Veteran  
 [][][]  
 [][]  
-When you play a weapons system upgrade, you may attach it to any unique ship asset you control at this location that has no upgrades.
+When you play a weapons system upgrade, you may attach it to a ship asset you control at this location that has no upgrades.
 
 
 ##EVENTS
