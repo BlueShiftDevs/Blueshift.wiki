@@ -43,8 +43,31 @@ ASSET: Ship - Mining
 At the start of the turn, gain 1 Resource if there is a face down card at this location.  
 At the start of the turn, if this location is **debris**, gain 1 Resource.  
 
+**!Moby Dick**  
+ASSET: Ship - Cargo  
+[][][]  
+[][hull 6]  
+When your turn begins, you may Burn and move Moby Dick up to PWR distance.  
+Activate: Remove any number of resources from an Asset you control at this location and place them on Moby Dick.  
+Activate: Use only when a capital ship you control occupies this location. Take any number of resources from Moby Dick.  
+
+**Pelican Class Hauler**  
+ASSET: Ship - Cargo  
+[][][]  
+[][hull 4]  
+When your turn begins, you may move Pelican Class Hauler to any location occupied by an installation or station asset you control.  
+When your turn ends, if this location is occupied by a capital ship you control, you may take any number of resources from Pelican Class Hauler.
+Activate, Burn: Remove PWR resources from any Assets you control at this location and place them on Pelican Class Hauler.  
+
+
+
 ##CREW
-**! Captain Morris Bridger**
+**! Commander Morris Bridger**  
+CREW: Officer - Veteran  
+[][][]  
+[][]  
+When you play a weapons system upgrade, you may attach it to any unique ship asset you control at this location that has no upgrades.
+
 
 ##EVENTS
 **Human Shield**  
@@ -59,6 +82,12 @@ Event: Job
 [][]  
 [][cost 0]  
 Choose a face down card and flip it over. Place damage on it equal to half its hull value, rounding down. You control this Asset.
+
+**Long Haul**  
+Event: Job  
+[][][]  
+[][]  
+Choose a ship asset you control. Activate the chosen ship. Move the chosen ship to a location you control, or a location occupied by a capital ship you control. Activate the chosen ship.
 
 **Hasty Construction**  
 EVENT: Job  
