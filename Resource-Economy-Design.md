@@ -1,0 +1,36 @@
+###What should resources be used for?
+
+####Playing cards
+Right now cards cost 0-3. Is it ok to go much higher? I think it likely is.
+
+####Activate
+Most activate effects don't cost resources; I think maybe they should? Activate effects can be limited by the following:
+
+* Counters on card
+* "once per turn"
+* narrow target options (only wing assets, etc)
+* specific, potentially rare triggers
+* resource cost
+
+Should resource cost be common for Activates, and on which kinds of Activate effects? I think if its too prevalent on damage effects, the game would become too much about economy, but that might be false. Trading high amounts of resources for victory points from Activate effects seems reasonable.  Activate effects that depend on tokens might need higher play costs, especially if the tokens are rechargeable.
+
+Effects that have high flexibility should have some mixture of per-instance resource Activate cost, high play cost, and low throughput. 
+
+Can always curve problem cards down by adding hull str.
+
+###How should resources be earned?
+
+####Per Turn
+Should players earn resources each turn automatically? Should all fleet ids have a VP mechanic and a resource mechanic?
+
+####Trade lane model
+Assets that generate resources and store them, can be picked up and transferred via cargo ships or picked up by capitals. Uneven but steady income stream that can be disrupted by blowing up assets. Moderately action cost.
+
+####Mining model
+Enhances EXPLOITS to earn bonus resources; good money on demand but limited by location exploit limits and cards in hand. Hard to disrupt but high action cost.
+
+####Taxation model
+Installations earn resources every turn but only if owner controls the location. Can disrupt by destroying installations (hardest assets to destroy) or by wresting control of locations. Slowest but most consistent and lowest action cost economy (drip econ).
+
+####Job model
+Events with special requirements to play that earn resources (blowing up enemy assets for bounty, exhausting locations, exploring locations, etc). Low action cost but difficult to play and limited by what cards show up in hand. Allows for extreme burst and unexpected plays.
