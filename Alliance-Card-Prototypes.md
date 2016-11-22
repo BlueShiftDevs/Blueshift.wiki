@@ -93,7 +93,14 @@
 ASSET: Station    
 [][][]  
 [][cost 4][hull 4]  
-When you Exploit, gain 2 resources.
+When you Exploit, gain 2 resources.  
+
+**!Podsvetie**  
+ASSET: Installation  
+[][][]  
+[][][hull 10][control 2]  
+Podsvetie can have up to two non-engine upgrades attached to it.  
+When you would kill a non-squad crew that your opponent controls, you may instead place it beneath Podsvetie and place 1 VP on Podsvetie.
 
 ##CREW
 !**Captain William Jakande**
@@ -120,7 +127,7 @@ CREW: Assassin
 [][][]  
 [][cost 3][crew cost 0]  
 Activate, 2R: Move Morgana to an opponent's capital ship.  
-Activate, end your turn: Only use this ability when Morgana is on an opponent's capital ship. Choose a unique crew on that ship. Kill that crew and place 1 VP on Morgana. Move Morgana back to your capital ship.
+Activate, end your turn: Only use this ability when Morgana is on an opponent's capital ship. Choose a non-squad crew on that ship. Kill that crew and place 1 VP on Morgana. Move Morgana back to your capital ship.
 
 **Loyal Retainer**  
 CREW: Soldier  
@@ -128,9 +135,37 @@ CREW: Soldier
 [][cost 2][crew cost: 1]  
 Activate, Burn: Use only if your opponent has a Crew occupying this capital ship. Your opponent Burns. If your PWR is equal to or greater than your opponent's PWR, kill an opponent's Crew on this capital ship.
 
-When a unique Crew you control would be killed, you may kill Loyal Retainer to prevent the effect.
+When a unique Crew you control on this capital ship would be killed, you may kill Loyal Retainer to prevent the effect.
+
+**Disgraced Captain**  
+[][][]  
+[][]  
+CREW: Officer  
+Play only at a location you control. Play on an opponent's capital ship.  
+Your opponent's presence is reduced by 1 at this location.
+
+**Incompetent Officer**  
+[][][]  
+[][]  
+CREW: Officer  
+Play only at a location you control. Play on an opponent's capital ship.  
+When your opponent is resolving an Activate ability on this ship, reduce PWR by 1.
+
+**Fugitive Noble**  
+[][][]  
+[][]  
+CREW: Noble  
+Play only at a location you control. Play on an opponent's capital ship.  
+The first time each turn your opponent would gain any resources at this location, place 1 resource on Fugitive Noble.  
+When Fugitive Noble is killed, take all resources from him.
 
 ##EVENTS
+**Albion Academy Graduation**  
+[][][]  
+[][]  
+EVENT: Celebration  
+Look at the top ten cards of your deck. You may play up to three officers, paying all costs. Shuffle your deck.
+
 **Tactical Kinetic Assault**    
 [][][]    
 [][cost 3]  
