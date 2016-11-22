@@ -164,7 +164,7 @@ When Fugitive Noble is killed, take all resources from him.
 [][][]  
 [][]  
 EVENT: Celebration  
-Look at the top ten cards of your deck. You may play up to three officers, paying all costs. Shuffle your deck.
+Look at the top ten cards of your deck and choose up to three officers. Play them in any order, paying all costs. Shuffle your deck.
 
 **Tactical Kinetic Assault**    
 [][][]    
