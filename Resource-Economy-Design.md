@@ -9,7 +9,8 @@ Most activate effects don't cost resources; I think maybe they should? Activate 
 * Counters on card
 * "once per turn"
 * narrow target options (only wing assets, etc)
-* specific, potentially rare triggers
+* specific, potentially rare conditions (must have lost an asset)
+* additional costs (sacrifice, etc)
 * resource cost
 
 Should resource cost be common for Activates, and on which kinds of Activate effects? I think if its too prevalent on damage effects, the game would become too much about economy, but that might be false. Trading high amounts of resources for victory points from Activate effects seems reasonable.  Activate effects that depend on tokens might need higher play costs, especially if the tokens are rechargeable.
