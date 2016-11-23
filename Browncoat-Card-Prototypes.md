@@ -43,7 +43,7 @@ ASSET: Ship - Mining
 At the start of the turn, gain 1 Resource if there is a face down card at this location.  
 At the start of the turn, if this location is **debris**, gain 1 Resource.  
 
-**!Moby Dick**  
+**!The Moby**  
 ASSET: Ship - Cargo  
 [][][]  
 [][hull 6]  
