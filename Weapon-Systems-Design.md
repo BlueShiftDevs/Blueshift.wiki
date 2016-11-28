@@ -20,7 +20,7 @@ These weapons will enter play with a number of tokens. Each use consumes a numbe
 **Reaper Battery**  
 UPGRADE: System - Weapon - Payload  
 Place 4 tokens on Reaper Battery.  
-Activate, 1 token: Deal 1 damage to up to three targets.  
+Activate, 1 token: Deal 2 damage to up to three targets.  
 
 **Dispense with the Pleasantries**  
 UPGRADE: System - Weapon - Payload  
