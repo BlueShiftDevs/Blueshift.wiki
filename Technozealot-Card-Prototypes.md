@@ -30,14 +30,23 @@ ASSET: Ship - Drone
 Activate: Move Von Neumann Probe to an adjacent, unexplored location and explore it. Search your deck for a copy of Von Neumann Probe and place it on top of your deck.
 
 ##CREW
-! **High Priest Fedafa**
-Just a reminder to have the zealots use religious ranking.
+**! FEDAFA**  
+CREW: AI  
+At the beginning of the turn, choose an **officer** or **AI**. FEDAFA gains the contents of its text box until the end of the turn. All text that would refer to the owner of the text box refers to FEDAFA instead.
 
 **Old War Reconstruction** - Android  
 [][][]  
 [][]  
 https://en.wikipedia.org/wiki/I_Dated_a_Robot (but for General Washington or something.) Generic bonus to combat? Sorry I don't know what crew do yet  
 **I need a bit more context for this card. I'll read the link later.**
+
+**! Zeno**  
+CREW: AI  
+The first time you maneuver each turn, you may place one token on a project.
+
+**! Diogenes**
+CREW: AI  
+Crew controlled by your opponent at this location have their text boxes blanked.
 
 ##EVENTS
 **Predictive Markets**  
@@ -48,7 +57,7 @@ Look at the bottom five cards of your deck. Put any amount on the top of your de
 **Rapid Prototyping**
 [][][]  
 [][cost 3]    
-Choose one: 
+Resolve one: 
 * place one token each on two different **projects**
 * place one token on one **project** and return Rapid Prototyping to your hand.
 
@@ -56,7 +65,7 @@ Choose one:
 **Routine Holodeck Maintenance**  
 [][][]  
 [][cost 2]  
-Choose one:
+Resolve one:
 * Activate. Exploit.
 * Play two crew, reducing the cost of each by 2.
 
@@ -65,6 +74,25 @@ Choose one:
 [][][]  
 [][cost 1]  
 Maneuver. You may ignore any on arrival effects controlled by your opponent. You may immediately take another action.
+
+**Overclocked**  
+[][][]  
+[][]  
+Choose a weapons system and resolve one: 
+* The system takes damage equal to the number of tokens on it.
+* Remove all tokens from the system. It cannot be used for the rest of the turn.
+
+**Feedback**  
+[][][]  
+[][]  
+Choose a capital ship and resolve one:
+* For the rest of the turn, this capital ship takes 1 additional damage every time it takes damage.
+* For the rest of the turn, this capital ship deals 1 damage every time it takes damage.
+
+**All Must Rest**  
+[][][]  
+[][]  
+End the turn.  
 
 ##UPGRADES
 **Solid State Buffer** (Trek reference)  
@@ -76,6 +104,19 @@ When a unique crew you control is killed, you may place it on top of your deck i
 UPGRADE: Project - Superweapon (Halo reference)  
 [][][]
 [][cost 3][upgrade cost 1]
-When you Exploit, instead of gaining the effect, you may place 1 token on The Cole Protocol. When you Maneuver, remove all tokens from The Cole Protocol.
+When you Exploit, instead of triggering an Exploit effect on a location, you may place 1 token on The Cole Protocol.  
+When you Maneuver, remove all tokens from The Cole Protocol.
 
-Activate, 5 tokens: Choose a location. Flip it over. Deal 4 damage to all targets at the location. Place 3 VP on The Cole Protocol. Flip over The Cole Protocol.
+At the start of the turn, when The Cole Protocol is completed, you may flip it over. If you do, choose a location. Deal 4 damage to all targets at the location, and flip it over.
+
+Activate, 4 tokens: Complete The Cole Protocol and place 3 VP on it.
+
+**Quantum Observation**  
+UPGRADE: Project  
+[][][]  
+[][]  
+When you take an action, if it is the same action as your opponent's previous action, place 1 token on Quantum Observation.  
+
+At the start of the turn, when Quantum Observation is completed, you may look at your opponent's hand.
+
+Activate, 8 tokens: Complete Quantum Observation, and place 2 VP on it.
