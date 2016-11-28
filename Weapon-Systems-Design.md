@@ -32,7 +32,7 @@ These weapons require the user to spend activations and resources to accrue toke
 
 **RR Cannon**  
 UPGRADE: System - Weapon - Ballistic  
-Activate, $2: Place 3 tokens on Rail Cannon.  
+Activate, $2: Place 3 tokens on RR Cannon.  
 Activate, 1 token: Deal 1 damage. You may immediately take another action.  
 
 **Abrasive without Cause**  
