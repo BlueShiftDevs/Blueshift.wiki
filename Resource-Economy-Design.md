@@ -27,11 +27,37 @@ Should players earn resources each turn automatically? Should all fleet ids have
 ####Trade lane model
 Assets that generate resources and store them, can be picked up and transferred via cargo ships or picked up by capitals. Uneven but steady income stream that can be disrupted by blowing up assets. Moderate action cost (loading and unloading can be Activate effects).
 
+*Silverback Freighter*  
+ASSET: Ship - Cargo  
+At the start of the turn, if you have a capital ship at this location, you may take any number of resources from Silverback Freighter.   
+Activate, Burn: Move Silverback Freighter to a location up to PWR distance away.
+
+*Atmospheric Scraper*  
+ASSET: Satellite  
+At the start of the turn, place 2 resources on Atmospheric Scraper.  
+At the start of the turn, move any number of resources on Atmospheric Scraper to an asset you control. 
+
 ####Mining model
-Enhances EXPLOITS to earn bonus resources; good money on demand but limited by location exploit limits and cards in hand. Hard to disrupt but high action cost.
+Trades Activates for Exploits and earns bonus resources; good money on demand but limited by location exploit limits and cards in hand. Hard to disrupt but high action cost.
+
+*Core Borer*  
+ASSET: Installation  
+Activate, Burn: Exploit and gain PWR $.  
+
+*Dynamic Refinery* 
+UPGRADE: System  
+Activate: Exploit and place one token on Dynamic Refinery.  
+Activate, all tokens: Gain $ equal to twice the tokens spent.
 
 ####Taxation model
 Installations earn resources every turn but only if owner controls the location. Can disrupt by destroying installations (hardest assets to destroy) or by wresting control of locations. Slowest but most consistent and lowest action cost economy (drip econ).
+
+*Equatorial Outpost*  
+ASSET: Installation  
+At the start of the turn, if you control this location, gain $1.  
+
+*
+
 
 ####Job model
 Events with special requirements to play that earn resources (blowing up enemy assets for bounty, exhausting locations, exploring locations, etc). Low action cost but difficult to play and limited by what cards show up in hand. Allows for extreme burst and unexpected plays.
