@@ -53,11 +53,23 @@ Activate, all tokens: Gain $ equal to twice the tokens spent.
 Installations earn resources every turn but only if owner controls the location. Can disrupt by destroying installations (hardest assets to destroy) or by wresting control of locations. Slowest but most consistent and lowest action cost economy (drip econ).
 
 *Equatorial Outpost*  
-ASSET: Installation  
+ASSET: Installation - Civilian 
 At the start of the turn, if you control this location, gain $1.  
+When a player destroys Equatorial Outpost, he loses 1 VP from his fleet.
 
-*
-
+*Frontier Fort*  
+ASSET: Installation - Military  
+At the start of the turn, place 1 token on Frontier Fort.  
+Frontier Fort grants +1 control for each token on it.
 
 ####Job model
 Events with special requirements to play that earn resources (blowing up enemy assets for bounty, exhausting locations, exploring locations, etc). Low action cost but difficult to play and limited by what cards show up in hand. Allows for extreme burst and unexpected plays.
+
+*The Rich Get Richer*  
+EVENT  
+[Cost 10]  
+Play only if you gained any amount of VP this turn. Gain $15.  
+
+*System Mapping*  
+EVENT: Job  
+Play only if you explored two locations this turn. Gain $6.
