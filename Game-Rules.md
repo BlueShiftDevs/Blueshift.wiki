@@ -6,6 +6,11 @@ Table of Contents
 [Play Cards](#play-cards)  
 [Assets](#assets)  
 [Crew](#crew)  
+[Events](#events)  
+[Upgrades](#upgrades)  
+[How to Play](#how-to-play)  
+[](#)  
+[](#)  
 
 #Deck Building
 
