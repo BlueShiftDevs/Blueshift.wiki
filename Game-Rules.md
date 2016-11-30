@@ -1,10 +1,11 @@
 Table of Contents  
+[Deck Building](#deck-building)  
 [Locations](#locations)  
 [Capital ships](#capital-ships)  
-[](#)  
-[](#)  
-[](#)  
-[](#)  
+[Fleets](#fleets)  
+[Play Cards](#play-cards)  
+[Assets](#assets)  
+[Crew](#crew)  
 
 #Deck Building
 
