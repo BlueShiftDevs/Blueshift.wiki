@@ -1,5 +1,10 @@
 Table of Contents  
-[Locations](#locations)
+[Locations](#locations)  
+[Capital ships](#capital ships)  
+[](#)  
+[](#)  
+[](#)  
+[](#)  
 
 #Deck Building
 
