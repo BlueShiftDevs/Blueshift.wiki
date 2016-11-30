@@ -11,12 +11,12 @@
 * HULL: Exists only on Assets. Assets can take this much damage before they are destroyed.
 
 ##ASSETS
-**Solar Collector**
-ASSET - Satellite
-[hull 2?][control -]
-[Activate][Move] -- how many icons should assets get?
-[power 1][cost 2] -- If cost 1, change to start of each turn.
-At the end of each turn, place one token on Solar Collector.
+**Solar Collector**  
+ASSET - Satellite  
+[hull 2?][control -]  
+[Activate][Move] -- how many icons should assets get?  
+[power 1][cost 2] -- If cost 1, change to start of each turn.  
+At the end of each turn, place one token on Solar Collector.  
 
 ##CREW
 **! "Razor" McKenzie**: Neutral Crew - Pilot, Activate - Exploit - Maneuver, power 2, cost 1: You are immune to damage caused by locations.
@@ -64,9 +64,9 @@ Activate an ability that said it can't be used again this turn, paying all costs
 ##UPGRADES
 **Fusion Manifold**: Neutral Upgrade - Engine, Activate - Exploit, power 0, cost 3: Activate: Maneuver. You may take up to 2 unpreventable damage. If you do, draw cards equal to the damage you took.
 
-**De-Orbiter**
-Upgrade
-[hull 3]
-[][]
-[power 1][cost 5]
+**De-Orbiter**  
+Upgrade  
+[hull 3]  
+[][]  
+[power 1][cost 5]  
 Activate, Burn, $2: In Burn turns, a station is destroyed (at the beginning of turn or end?). -- Is this underpowered? To answer we'll need to know average station hull and average damage per activate and per $, paired with how much benefit the opponent gets while the station is still active.
