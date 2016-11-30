@@ -1,5 +1,3 @@
-<!-- toc -->
-
 #Deck Building
 
 #Card Types
