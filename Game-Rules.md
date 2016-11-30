@@ -1,6 +1,6 @@
 Table of Contents  
 [Deck Building](#deck-building)  
-[Locations](#locations)  
+#[Locations](#locations)  
 [Capital ships](#capital-ships)  
 [Fleets](#fleets)  
 [Play Cards](#play-cards)  
