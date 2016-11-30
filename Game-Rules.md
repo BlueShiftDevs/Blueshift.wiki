@@ -1,6 +1,6 @@
 Table of Contents  
 [Locations](#locations)  
-[Capital ships](#capitalships)  
+[Capital ships](#capital-ships)  
 [](#)  
 [](#)  
 [](#)  
