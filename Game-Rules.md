@@ -1,3 +1,6 @@
+Table of Contents
+[Locations](#locations)
+
 #Deck Building
 
 #Card Types
