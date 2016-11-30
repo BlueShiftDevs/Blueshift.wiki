@@ -30,20 +30,17 @@
 ASSET: Station  
 [][]  
 [][cost 3][hull 2]  
-Deploy only at a **rocky** or **asteroid** location.
-
-At the start of the turn, place 3 Resources on Magnetic Raker.
-
-Activate, Burn: Take PWR Resources from Magnetic Raker. 
+Deploy only at a **rocky** or **asteroid** location.  
+At the start of the turn, place $3 on Magnetic Raker.
 
 **Reclaimer**  
 ASSET: Ship - Mining  
 [][]  
 [][][hull 5]  
-At the start of the turn, gain 1 Resource if there is a face down card at this location.  
-At the start of the turn, if this location is **debris**, gain 1 Resource.  
+At the start of the turn, gain 1 Resource if there is a face down card at this location. -- Seems underpowered, especially given cost.  
+At the start of the turn, if this location is **debris**, gain 1 Resource. --This almost never happens, seems way underpowered.  
 
-**!The Moby**  
+**!The Moby** -- UPDATE ME  
 ASSET: Ship - Cargo  
 [][][]  
 [][hull 6]  
@@ -59,15 +56,12 @@ When your turn begins, you may move Pelican Class Hauler to any location occupie
 When your turn ends, if this location is occupied by a capital ship you control, you may take any number of resources from Pelican Class Hauler.  
 Activate, Burn: Remove PWR resources from any Assets you control at this location and place them on Pelican Class Hauler.  
 
-
-
 ##CREW
 **! Captain Morris Bridger**  
 CREW: Officer - Veteran  
 [][][]  
 [][]  
 When you play a weapons system upgrade, you may attach it to a ship asset you control at this location that has no upgrades.
-
 
 ##EVENTS
 **Human Shield**  
@@ -106,7 +100,7 @@ Neither player may resolve an effect at this location that would deal any amount
 UPGRADE: System - Mining
 [Activate][Exploit]  
 [power 0][cost 2][hull 1]  
-Activate, destroy Atmospheric Siphon: Exploit. Exploit. Only use when at a gas giant location.
+Activate, destroy Atmospheric Siphon: Exploit. Exploit. Only use when at a gas giant location. -- Seems weak, two activates for a double exploit with no other benefit? Can only be used on a specific location? Upgrade dies? Needs redo
 
 **Liquefactor Mk III**  
 UPGRADE: System - Weapon - Energy  
