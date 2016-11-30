@@ -1,10 +1,10 @@
 Neutral ships that don't fit with any specific faction.
 
-Ship that can move diagonally.
+Ship that can move diagonally for "1" movement.
 
 Crew that can be "hosted" on assets or opponent cap ships (boarding crews, etc) - stop taking up space on their previous ship  
 
-Card designs: Should faction be shown by an icon/logo + color? Should factions have their own fonts?
+Card designs: Should faction be shown by an icon/logo + color? Should factions have their own fonts? Austin really likes the logo behind the textbox (from Netrunner), while I like the idea of the art being as visible possible, though these aren't necessarily mutually exclusive.
 
 Bad publicity on civilian kills (-1 VP)
 
