@@ -1,14 +1,15 @@
-Table of Contents:  
-[Deck Building](#deck-building)  
-[Locations](#locations)  
-[Capital ships](#capital-ships)  
-[Fleets](#fleets)  
-[Play Cards](#play-cards)  
-[Assets](#assets)  
-[Crew](#crew)  
-[Events](#events)  
-[Upgrades](#upgrades)  
-[How to Play](#how-to-play)  
+###Table of Contents:  
+####[Deck Building](#deck-building)  
+####[Locations](#locations)  
+####[Capital ships](#capital-ships)  
+####[Fleets](#fleets)  
+####[Play Cards](#play-cards)  
+* [Assets](#assets)  
+* [Crew](#crew)  
+* [Events](#events)  
+* [Upgrades](#upgrades)    
+
+####[How to Play](#how-to-play)  
 [](#)  
 [](#)  
 
