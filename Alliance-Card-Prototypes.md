@@ -93,6 +93,7 @@
 ASSET: Station    
 [][][]  
 [][cost 4][hull 4]  
+At the start of your turn, 
 When you Exploit, gain 2 resources.  
 
 **!Podsvetie**  
@@ -179,7 +180,7 @@ Play only when your opponent has at least 10 VP. Kill a unique crew. Shuffle Sle
 **Requisitioning**
 [][][]  
 [][cost 0]    
-Play only when you control this location. Choose a **station** you do not control and remove all resources from it. Gain that many resources.
+Play only when you control this location. Choose a **hostile** **station** and remove all resources from it. Gain that many resources. -- I assume this can be rephrased to be shorter
 
 **Body Double**  
 [][][]  
