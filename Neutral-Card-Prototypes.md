@@ -11,8 +11,7 @@
 * HULL: Exists only on Assets. Assets can take this much damage before they are destroyed.
 
 ##ASSETS
-**Solar Collector**  
-ASSET - Satellite  
+**Solar Collector** - Satellite  
 [hull 2?][control -]  
 [Activate][Move] -- how many icons should assets get?  
 [power 1][cost 2] -- If cost 1, change to start of each turn.  
@@ -26,46 +25,41 @@ Deactivate an enemy crew until bounty paid
 
 ##EVENTS
 **Opportunism**  
-EVENT  
 [Exploit][Maneuver]  
 [power 3][cost 1]  
 Play only when you control this location. Choose a **station**, **satellite** or **installation** you do not own. You gain control of it until the end of the turn.
 
-**Palladium Rush**   
-EVENT: Job  
+**Palladium Rush** - Job  
 [Activate][Maneuver]  
 [power 2][cost 1]  
 Maneuver up to two times. Your final Maneuver must be to an unexplored location. If it is an **asteroid**, Exploit.
 
-**Gravity Assist**  
-EVENT: Tactic  
+**Gravity Assist** - Tactic  
 [Activate][Maneuver]  
 [power 2][cost 2]   
 Maneuver two times. Your first Maneuver must not be to a location occupied by your opponent.
 
-**Engage Warp Drive**  
-EVENT: Order  
+**Engage Warp Drive** - Order  
 [Activate][Maneuver]  
 [power 1][cost 3]  
 Remove your capital ship from this location. It is considered to be in hyperspace. When your turn begins, Maneuver the ship to any explored location.
 
-**Full Power to Weapons!**   
-EVENT: Order  
+**Full Power to Weapons!** - Order  
 [Activate]  
 [cost 1][power 1]  
 Activate a **weapon system**. Increase any damage dealt by 2. -- Do we need to include "Paying all costs" ?
 
 **Coolant Flush**  
-EVENT  
 [Activate]  
 [cost 0][[power ]  
 Activate an ability that said it can't be used again this turn, paying all costs.
 
 ##UPGRADES
-**Fusion Manifold**: Neutral Upgrade - Engine, Activate - Exploit, power 0, cost 3: Activate: Maneuver. You may take up to 2 unpreventable damage. If you do, draw cards equal to the damage you took.
+**Fusion Manifold**  
+Engine, Activate - Exploit, power 0, cost 3
+Activate: Maneuver. You may take up to 2 unpreventable damage. If you do, draw cards equal to the damage you took.
 
 **De-Orbiter**  
-Upgrade  
 [hull 3]  
 [][]  
 [power 1][cost 5]  
