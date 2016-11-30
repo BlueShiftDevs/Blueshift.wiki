@@ -1,11 +1,9 @@
 ##### Table of Contents  
-[Headers](#headers)  
-[Emphasis](#emphasis)  
-<a name="headers"/>
-## Headers
+[Card Types](#headers)  
 
 #Deck Building
 
+<a name="cardtypes"/>
 #Card Types
 ###Locations
 Locations are physical locations in space of strategic importance. Locations can be planets, [asteroid families](https://en.wikipedia.org/wiki/Asteroid_family), comets, abandoned stations, stars, and blackholes.
