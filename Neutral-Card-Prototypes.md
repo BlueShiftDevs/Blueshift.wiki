@@ -6,12 +6,17 @@
 * SUBTYPES: Hyphen-separated subtype list. Examples: Ship, Pilot, Weapon, Station.
 * ICONS: Hyphen-separated list of 0-3 icons, in order: Activate - Exploit - Maneuver
 * POWER: Numeric value from 0-X. I'm thinking X is 3 for all normal cases. Referenced by card effects.
-* COST: Numeric value from 0-X. I'm thiking X is 3 for all normal cases. Cost to play this card using its text.
+* COST: Numeric value from 0-X. I'm thinking X is 3 for all normal cases. Cost to play this card using its text.
 * TEXT: Mechanics used by this card when it is played paying its COST.
 * HULL: Exists only on Assets. Assets can take this much damage before they are destroyed.
 
 ##ASSETS
-**Solar Collector**: Neutral Asset - Satellite, Activate, power 1, cost 0, hull 1: At the start of each turn, place one token on Solar Collector. Activate, all tokens: Gain resources equal to the tokens spent to Activate Solar Collector.
+**Solar Collector**
+ASSET - Satellite
+[hull 2?][control -]
+[Activate][Move] -- how many icons should assets get?
+[power 1][cost 2] -- If cost 1, change to start of each turn.
+At the end of each turn, place one token on Solar Collector.
 
 ##CREW
 **! "Razor" McKenzie**: Neutral Crew - Pilot, Activate - Exploit - Maneuver, power 2, cost 1: You are immune to damage caused by locations.
@@ -48,7 +53,7 @@ Remove your capital ship from this location. It is considered to be in hyperspac
 EVENT: Order  
 [Activate]  
 [cost 1][power 1]  
-Activate a **weapon system**. Increase any damage dealt by 2.
+Activate a **weapon system**. Increase any damage dealt by 2. -- Do we need to include "Paying all costs" ?
 
 **Coolant Flush**  
 EVENT  
@@ -59,4 +64,9 @@ Activate an ability that said it can't be used again this turn, paying all costs
 ##UPGRADES
 **Fusion Manifold**: Neutral Upgrade - Engine, Activate - Exploit, power 0, cost 3: Activate: Maneuver. You may take up to 2 unpreventable damage. If you do, draw cards equal to the damage you took.
 
-**De-Orbiter**: In X turns, a station is destroyed.
+**De-Orbiter**
+Upgrade
+[hull 3]
+[][]
+[power 1][cost 5]
+Activate, Burn, $2: In Burn turns, a station is destroyed (at the beginning of turn or end?). -- Is this underpowered? To answer we'll need to know average station hull and average damage per activate and per $, paired with how much benefit the opponent gets while the station is still active.
