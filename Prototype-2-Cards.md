@@ -76,7 +76,7 @@ Forms of [Effect]:
 
 **Maneuver Strategy**  
 *[A, E, E][Cards 1]*  
->Reveal -> You may maneuver each capital ship you control.  
+>Reveal -> You may maneuver each capital ship you control that is not in hyperspace.  
 
 ##Fleets
 
