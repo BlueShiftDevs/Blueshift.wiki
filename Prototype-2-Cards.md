@@ -61,7 +61,7 @@ Forms of [Effect]:
 >Reveal -> Search your fleet deck for a Crew card and place it in your hand.
 
 **Assault Strategy**  
-*[A, A, A, M][Cards 0]*  
+*[A, A, A, M][Cards 1]*  
 >Whenever you destroy an Asset controlled by your opponent, gain $2.
 
 **Deplete Strategy**  
