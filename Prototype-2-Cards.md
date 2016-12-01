@@ -90,6 +90,7 @@ When you maneuver, you may play this.
 Increase your maneuver distance by 2. You may ignore any triggered effects you choose.
 
 **Attack Event**  
+*[Cost]*  
 When you deal damage, you may play this.  
 Your opponent discards two random cards.
 
