@@ -190,7 +190,7 @@ Forms of [Effect]:
 *[Cost]*  
 >When a capital ship would take damage, you may play this.
 >
->BRN: Prevent up to BRN damage. You may maneuver the ship.
+>BRN: Prevent up to BRN damage. You may maneuver the ship to an adjacent explored location.
 
 **Repair Event**  
 *[Cost 5]*  
