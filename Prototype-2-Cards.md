@@ -1,3 +1,31 @@
+##New Text Block Templates
+
+**Constant Effect**
+*[Effect]*  
+*A.*  
+A applies constantly.
+
+**Triggered Effect**
+*[Trigger] -> [Effect]*  
+*When A, B.*  
+When A occurs, resolve B.
+
+**Paid Effect**  
+*[Cost]: [Effect]*  
+*A: B*  
+Player may pay A to resolve B.  A always includes Activate or Exploit.
+
+**Triggered Paid Effect**  
+*[Trigger] -> [Cost]: [Effect]*  
+*When A, B: C*  
+When A occurs, player may pay B to resolve C.
+
+Forms of [Effect]:  
+* [Effect]: Resolve the effect text
+* (Condition) [Effect]: If the condition is true, resolve the effect text
+* (Condition) [Effect A] (Else) [Effect B]: If the condition is true, resolve the effect A text, otherwise resolve the effect B text
+* (Choose X): {Effect List}: Resolve X effects from the list, in the order of your choice. You may not pick the same effect more than once.
+
 ##Fleets
 
 **Control Fleet**  
