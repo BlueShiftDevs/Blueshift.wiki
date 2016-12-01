@@ -22,7 +22,7 @@
 
 **Mining Ship**  
 *[Hull 10][Control 1]*  
-> Exploit -> place two tokens on Mining Ship.
+> Exploit -> Place two tokens on Mining Ship.
 > 
 > Activate, token: Deal 1 damage or gain $1.
 
@@ -60,4 +60,4 @@
 
 **Weapon Upgrade C**  
 *[Cost][Hull]*  
->Activate -> $2, BRN: Deal BRN damage. 
+>Activate, BRN, EXT: Deal BRN damage. 
