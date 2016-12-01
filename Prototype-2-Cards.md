@@ -50,7 +50,21 @@ Forms of [Effect]:
 
 **Gas Giant A**
 
+**Gas Giant B**
+
 **Anomaly A**
+
+##Strategies
+
+**Recruit Strategy**
+
+**Assault Strategy**
+
+**Deplete Strategy**
+
+**Refit Strategy**
+
+**Maneuver Strategy**
 
 ##Fleets
 
@@ -89,14 +103,32 @@ Forms of [Effect]:
 ##Assets
 
 **Damage Asset**  
+*[Cost][Hull][Control 1]*  
+>When an opponent maneuvers here, $1: Deal 1 DMG to maneuvering ship.  
+>
+>EoT -> Deal 1 DMG.
 
 **Repair Asset**  
+*[Cost][Hull]*  
+>Activate, BRN: Remove BRN DMG from a card you control.
 
-**Control Asset**
+**! Control Asset**  
+*[Cost][Hull 6][Control 2]*  
+>SoT -> Remove 2 DMG from Control Asset.
 
-**Tax Asset**
+**Tax Asset**  
+*[Cost][Hull][Control 1]*  
+>SoT -> If you control this location, gain $2.
 
 ##Crew
+
+**! Victory Crew**  
+*[Cost][Control 1]*  
+>EoT -> If you control this location and it is not depleted, place 1 VP on Victory Crew.
+
+**Gunner Crew**
+
+**Engineering Crew**
 
 ##Events
 
@@ -111,6 +143,42 @@ Forms of [Effect]:
 >When you deal damage, you may play this.  
 >
 >Your opponent discards two random cards.
+
+**Exploit Event**  
+*[Cost]*  
+>When you exploit, you may play this.
+>
+>Draw a card for each $ you gain.
+
+**Deplete Event**  
+*[Cost 0]* 
+>When you deplete a location, you may play this.
+>
+>Gain $7 and remove 1 VP from your fleet.
+
+**Burn Event**  
+*[Cost 0]*  
+>When you burn, you may play this.
+>
+>Place the card you burned into your hand after resolving the effect that burned it.
+
+**Victory Event**  
+*[Cost]*  
+>When you destroy an Asset your opponent controls, you may play this.
+> 
+>Gain 1 VP and draw a card.
+
+**Defense Event**  
+*[Cost]*  
+>When a capital ship would take damage, you may place this.
+>
+>Prevent the damage. You may maneuver the ship.
+
+**Repair Event**  
+*[Cost]*  
+>When the deployment phase begins, you may play this.
+>
+>BRN, BRN: Remove BRN damage shared among any cards you control.
 
 ##Upgrades
 
@@ -133,3 +201,7 @@ Forms of [Effect]:
 **Weapon Upgrade C**  
 *[Cost][Hull]*  
 >Activate, BRN, EXT: Deal BRN DMG. 
+
+**Shield Upgrade**  
+*[Cost]*  
+>When Shield Upgrade's host or any of its attached cards would take damage, EXT: Prevent the damage.
