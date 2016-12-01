@@ -168,7 +168,7 @@ Forms of [Effect]:
 
 **Deplete Event**  
 *[Cost 0]* 
->When you deplete a location, you may play this.
+>When your opponent depletes a location, you may play this.
 >
 >Gain $7 and remove 1 VP from your fleet.
 
@@ -186,12 +186,12 @@ Forms of [Effect]:
 
 **Defense Event**  
 *[Cost]*  
->When a capital ship would take damage, you may place this.
+>When a capital ship would take damage, you may play this.
 >
->Prevent the damage. You may maneuver the ship.
+>BRN: Prevent up to BRN damage. You may maneuver the ship.
 
 **Repair Event**  
-*[Cost]*  
+*[Cost 5]*  
 >When the deployment phase begins, you may play this.
 >
 >BRN, BRN: Remove BRN damage shared among any cards you control.
