@@ -40,18 +40,24 @@ Forms of [Effect]:
 *[Hull 12][Control 2]*  
 > If you control this location, your opponent may not exploit it.
 >
+> Activate: If you control this location, play an Asset from your hand, reducing the cost by your control value.
+>
 > Activate, $1: Deal 1 damage.  
 
 **Scout Ship**  
 *[Hull 8][Control 1]*  
 > Maneuver -> $2: Increase your distance by 1.  
 > 
+> Explore -> Gain $2.
+>
 > Activate, $1: Use only if you maneuvered here this turn. Deal 2 damage.
 
 **Mining Ship**  
 *[Hull 10][Control 1]*  
-> Exploit -> Place two tokens on Mining Ship.
+> Start of Turn -> BRN: If BRN card has an exploit icon, exploit.
 > 
+> Exploit -> Place two tokens on Mining Ship.
+>
 > Activate, token: Deal 1 damage or gain $1.
 
 ##Assets
