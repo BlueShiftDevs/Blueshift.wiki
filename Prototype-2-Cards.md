@@ -58,7 +58,7 @@ Forms of [Effect]:
 
 **Recruit Strategy**  
 *[A, E, M][Cards 2]*  
->Revealed -> Search your fleet deck for a Crew card and place it in your hand.
+>Reveal -> Search your fleet deck for a Crew card and place it in your hand.
 
 **Assault Strategy**  
 *[A, A, A, M][Cards 0]*  
