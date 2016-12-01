@@ -75,7 +75,7 @@ Forms of [Effect]:
 > * BRN, BRN: Remove BRN damage shared among any capital ships you control. 
 
 **Maneuver Strategy**  
-*[A, E, E][Cards 1]*  
+*[A, E][Cards 1]*  
 >Reveal -> You may maneuver each capital ship you control that is not in hyperspace.  
 
 ##Fleets
