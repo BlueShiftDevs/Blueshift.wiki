@@ -56,15 +56,27 @@ Forms of [Effect]:
 
 ##Strategies
 
-**Recruit Strategy**
+**Recruit Strategy**  
+*[A, E, M][Cards 2]*  
+>Revealed -> Search your fleet deck for a Crew card and place it in your hand.
 
-**Assault Strategy**
+**Assault Strategy**  
+*[A, A, A, M][Cards 0]*  
+>Whenever you destroy an Asset controlled by your opponent, gain $2.
 
-**Deplete Strategy**
+**Deplete Strategy**  
+*[A, E, E, M][Cards 2]*  
+>Whenever you deplete a location this turn, draw 2 cards.
 
-**Refit Strategy**
+**Refit Strategy**  
+*[E, M, M][Cards 2]*  
+>Reveal -> Choose 1:  
+> * Play up to two Upgrades from your hand and/or discard.
+> * BRN, BRN: Remove BRN damage shared among any capital ships you control. 
 
-**Maneuver Strategy**
+**Maneuver Strategy**  
+*[A, E, E][Cards 1]*  
+>Reveal -> You may maneuver each capital ship you control.  
 
 ##Fleets
 
@@ -126,9 +138,13 @@ Forms of [Effect]:
 *[Cost][Control 1]*  
 >EoT -> If you control this location and it is not depleted, place 1 VP on Victory Crew.
 
-**Gunner Crew**
+**Gunner Crew**  
+*[Cost]*  
+>When you would deal damage, EXT: The damage is unpreventable.
 
-**Engineering Crew**
+**Engineering Crew**  
+*[Cost]*  
+>SoT -> $1: Remove 1 DMG from this ship or an attached card.
 
 ##Events
 
