@@ -26,11 +26,21 @@ Forms of [Effect]:
 * *(Condition) \[Effect-A\] \(Else\) [Effect-B]*: If the condition is true, resolve the effect A text, otherwise resolve the effect B text
 * *(Choose X): {Effect-List}*: Resolve X effects from the list, in the order of your choice. You may not pick the same effect more than once.
 
+##Abbreviations:
+* $: Resource(s)
+* BRN: Burn a card, or reference a burned card's value
+* EXT: Exhaust a card, turning it sideways. If a card is exhausted, it cannot pay exhaust costs.
+* TKN: Token(s)
+* VP: Victory point(s)
+* DMG: Damage point(s)
+* SoT: Start of turn
+* EoT: End of turn
+
 ##Fleets
 
 **Control Fleet**  
 *[Strategy 5][Fleet 45]*
-> End of turn -> If you control the most locations, Control Fleet gains 1 VP.
+> EoT -> If you control the most locations, place 1 VP on Control Fleet.
 >
 > The first time you play an Event each turn, gain $1.
 
@@ -42,7 +52,7 @@ Forms of [Effect]:
 >
 > Activate: If you control this location, play an Asset from your hand, reducing the cost by your control value.
 >
-> Activate, $1: Deal 1 damage.  
+> Activate, $1: Deal 1 DMG.  
 
 **Scout Ship**  
 *[Hull 8][Control 1]*  
@@ -50,15 +60,15 @@ Forms of [Effect]:
 > 
 > Explore -> Gain $2.
 >
-> Activate, $1: Use only if you maneuvered here this turn. Deal 2 damage.
+> Activate, $1: Use only if you maneuvered here this turn. Deal 2 DMG.
 
 **Mining Ship**  
 *[Hull 10][Control 1]*  
-> Start of Turn -> BRN: If BRN card has an exploit icon, exploit.
+> SoT -> BRN: If BRN card has an exploit icon, exploit.
 > 
-> Exploit -> Place two tokens on Mining Ship.
+> Exploit -> Place 2 TKN on Mining Ship.
 >
-> Activate, token: Deal 1 damage or gain $1.
+> Activate, TKN: Deal 1 DMG or gain $1.
 
 ##Assets
 
@@ -80,18 +90,18 @@ Forms of [Effect]:
 *[Cost 1]*
 > Explore -> Gain $2.  
 >
-> When all locations have been explored, Exploration Upgrade gains 1 control. 
+> When all locations have been explored, Exploration Upgrade has 1 Control. 
 
 **Weapon Upgrade A**  
 *[Cost][Hull]*
->Activate -> 1 token: Deal 1 damage.
+>Activate -> TKN: Deal 1 DMG.
 >
->End of Turn -> $4: Put 4 tokens on Weapon Upgrade A.
+>EoT -> $4: Place 4 TKN on Weapon Upgrade A.
 
 **Weapon Upgrade B**  
 *[Cost][Hull]*  
->Activate -> $3, EXT: Deal 2 damage.
+>Activate -> $3, EXT: Deal 2 DMG.
 
 **Weapon Upgrade C**  
 *[Cost][Hull]*  
->Activate, BRN, EXT: Deal BRN damage. 
+>Activate, BRN, EXT: Deal BRN DMG. 
