@@ -1,11 +1,11 @@
 ##New Text Block Templates
 
-**Constant Effect**
+**Constant Effect**  
 *[Effect]*  
 *A.*  
 A applies constantly.
 
-**Triggered Effect**
+**Triggered Effect**  
 *[Trigger] -> [Effect]*  
 *When A, B.*  
 When A occurs, resolve B.
