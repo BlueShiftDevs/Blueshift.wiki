@@ -26,7 +26,7 @@ Forms of [Effect]:
 * *(Condition) \[Effect-A\] \(Else\) [Effect-B]*: If the condition is true, resolve the effect A text, otherwise resolve the effect B text
 * *(Choose X): {Effect-List}*: Resolve X effects from the list, in the order of your choice. You may not pick the same effect more than once.
 
-##Abbreviations:
+##Abbreviations
 * $: Resource(s)
 * BRN: Burn a card, or reference a burned card's value
 * EXT: Exhaust a card, turning it sideways. If a card is exhausted, it cannot pay exhaust costs.
@@ -35,6 +35,22 @@ Forms of [Effect]:
 * DMG: Damage point(s)
 * SoT: Start of turn
 * EoT: End of turn
+
+##Locations  
+
+**Asteroid A**
+
+**Asteroid B**
+
+**Asteroid C**
+
+**Planet A**
+
+**Planet B**
+
+**Gas Giant A**
+
+**Anomaly A**
 
 ##Fleets
 
