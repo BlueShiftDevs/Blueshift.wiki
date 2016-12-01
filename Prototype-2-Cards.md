@@ -23,8 +23,8 @@ When A occurs, player may pay B to resolve C.
 Forms of [Effect]:  
 * [Effect]: Resolve the effect text
 * (Condition) [Effect]: If the condition is true, resolve the effect text
-* (Condition) [Effect A] (Else) [Effect B]: If the condition is true, resolve the effect A text, otherwise resolve the effect B text
-* (Choose X): {Effect List}: Resolve X effects from the list, in the order of your choice. You may not pick the same effect more than once.
+* (Condition) [Effect-A] (Else) [Effect-B]: If the condition is true, resolve the effect A text, otherwise resolve the effect B text
+* (Choose X): {Effect-List}: Resolve X effects from the list, in the order of your choice. You may not pick the same effect more than once.
 
 ##Fleets
 
