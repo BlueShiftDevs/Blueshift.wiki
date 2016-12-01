@@ -198,6 +198,12 @@ Forms of [Effect]:
 >
 >BRN, BRN: Remove BRN damage shared among any cards you control.
 
+**Coolant Event**  
+*[Cost 0]*  
+>When you would exhaust a card, you may play this.  
+>  
+>After resolving the effect that exhausted the card, un-exhaust the card.
+
 ##Upgrades
 
 **Exploration Upgrade**  
@@ -222,4 +228,4 @@ Forms of [Effect]:
 
 **Shield Upgrade**  
 *[Cost]*  
->When Shield Upgrade's host or any of its attached cards would take damage, EXT: Prevent the damage.
+>When Shield Upgrade's host or any of its attached cards would take damage, $1, EXT: Prevent up to 3 DMG.
