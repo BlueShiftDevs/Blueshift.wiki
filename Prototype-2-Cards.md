@@ -68,7 +68,7 @@ Forms of [Effect]:
 *[Exploit 3][Control 1]*  
 >Exploit: Gain $3. If you have less than 3 control here, the exploiting ship takes 1 DMG.
 
-**Gas Giant B**
+**Gas Giant B**  
 *[Exploit 4][Control 1]*  
 >Exploit: Gain $2.  
 >
