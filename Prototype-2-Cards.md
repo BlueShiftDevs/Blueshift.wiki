@@ -213,7 +213,7 @@ Forms of [Effect]:
 **Gunner Crew**  
 *[A M][Burn 2]*  
 *[Cost 1]*  
->When you would deal damage, OFF: Increase the damage by 1.
+>When you would deal damage to an asset or upgrade, OFF: Increase the damage by 2.
 
 **Engineering Crew**  
 *[E][Burn 1]*  
