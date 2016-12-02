@@ -33,8 +33,6 @@ Forms of [Effect]:
 * TKN: Token(s)
 * VP: Victory point(s)
 * DMG: Damage point(s)
-* SoT: Start of turn
-* EoT: End of turn
 
 ##Locations  
 
@@ -44,25 +42,25 @@ Forms of [Effect]:
 
 **Asteroid B**  
 *[Exploit 3][Control 1]*  
->Exploit: Gain $2 and place 1 TKN on a card you control.
+>Exploit: Gain $2 and remove 1 damage from a card you control at this location.
 
 **Asteroid C**  
 *[Exploit 2][Control 1]*  
 >Exploit: Gain $4.  
 >
-> Maneuver -> Maneuvering ship takes 1 DMG.
+>Arrive -> Arriving ship takes 1 DMG.
 
 **Planet A**  
 *[Exploit 5][Control 3]*  
 >Exploit: Gain $1 and draw 1 card.  
 >
->EoT: If you control this location and it is depleted, place 1 VP on your fleet.  
+>Cycle -> If you control this location and it is depleted, place 1 VP on your fleet.  
 
 **Planet B**  
 *[Exploit 4][Control 2]*  
 >Exploit: Gain $2.  
 >
->EoT: If you control this location, gain $1.
+>Cycle -> If you control this location, gain $1.
 
 **Gas Giant A**  
 *[Exploit 3][Control 1]*  
@@ -74,6 +72,12 @@ Forms of [Effect]:
 >
 >Deplete -> Gain $4.
 
+**Gas Giant C**  
+*[Exploit 4][Control 2]*  
+>Depart -> Departing ship takes 2 damage.
+>
+>Exploit: Gain $1. Draw two cards and discard a card.
+
 **Anomaly A**  
 *[Exploit 1][Control 4]*  
 >You may only exploit this location if you control it.  
@@ -81,6 +85,14 @@ Forms of [Effect]:
 >Assets may not be played here.
 >
 >Exploit: Place 3 VP on the ship that exploited.
+
+**Anomaly B**  
+*[Exploit 1][Control -]*  
+>You may only exploit this location if you started the cycle here.  
+>
+>Cycle -> All targets take 4 damage.
+>
+>Exploit: Place 2 VP on the ship that exploited.
 
 ##Strategies
 
@@ -112,7 +124,7 @@ Forms of [Effect]:
 
 **Control Fleet**  
 *[Strategy 5][Fleet 45]*
-> EoT -> If you control the most locations, place 1 VP on Control Fleet.
+> Cycle -> If you control the most locations, place 1 VP on Control Fleet.
 >
 > The first time you play an Event each turn, gain $1.
 
@@ -136,7 +148,7 @@ Forms of [Effect]:
 
 **Mining Ship**  
 *[Hull 10][Control 1]*  
-> SoT -> BRN: If BRN card has an exploit icon, exploit.
+> Cycle -> BRN: If BRN card has an exploit icon, exploit.
 > 
 > Exploit -> Place 2 TKN on Mining Ship.
 >
@@ -148,7 +160,7 @@ Forms of [Effect]:
 *[Cost][Hull][Control 1]*  
 >When an opponent maneuvers here, $1: Deal 1 DMG to maneuvering ship.  
 >
->EoT -> Deal 1 DMG.
+>Cycle -> Deal 1 DMG.
 
 **Repair Asset**  
 *[Cost][Hull]*  
@@ -156,17 +168,17 @@ Forms of [Effect]:
 
 **! Control Asset**  
 *[Cost][Hull 6][Control 2]*  
->SoT -> Remove 2 DMG from Control Asset.
+>Cycle -> Remove 2 DMG from Control Asset.
 
 **Tax Asset**  
 *[Cost][Hull][Control 1]*  
->SoT -> If you control this location, gain $2.
+>Cycle -> If you control this location, gain $2.
 
 ##Crew
 
 **! Victory Crew**  
 *[Cost][Control 1]*  
->EoT -> If you control this location and it is not depleted, place 1 VP on Victory Crew.
+>Cycle -> If you control this location and it is not depleted, place 1 VP on Victory Crew.
 
 **Gunner Crew**  
 *[Cost]*  
@@ -174,7 +186,7 @@ Forms of [Effect]:
 
 **Engineering Crew**  
 *[Cost]*  
->SoT -> $1: Remove 1 DMG from this ship or an attached card.
+>Cycle -> $1: Remove 1 DMG from this ship or a card attached to this ship.
 
 ##Events
 
@@ -244,7 +256,7 @@ Forms of [Effect]:
 *[Cost][Hull]*
 >Activate -> TKN: Deal 1 DMG.
 >
->EoT -> $4: Place 4 TKN on Weapon Upgrade A.
+>Cycle -> $4: Place 4 TKN on Weapon Upgrade A.
 
 **Weapon Upgrade B**  
 *[Cost][Hull]*  
