@@ -93,7 +93,7 @@ Forms of [Effect]:
 >Whenever you destroy an Asset controlled by your opponent, gain $2.
 
 **Deplete Strategy**  
-*[A, E, E, M][Cards 2]*  
+*[A, E, E, M][Cards 1]*  
 >Whenever you deplete a location this turn, draw 2 cards.
 
 **Refit Strategy**  
