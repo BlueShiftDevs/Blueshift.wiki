@@ -1,3 +1,28 @@
+##New Timing Structure
+###Cycle
+
+>####Cycle Begins
+>1. Cycle effects resolve
+
+>####Strategy Phase
+>1. Players choose strategy cards secretly
+>2. Players reveal strategy cards
+>3. Reveal effects resolve
+>4. Players draw
+>5. Players burn for initiative
+
+>####Action Phase
+>1. Players take action tokens
+>2. Starting with first player, players alternate taking actions until both pass
+
+>####Deployment Phase
+>1. Starting with first player, players alternate deploying cards until both pass
+
+>####Maintenance Phase
+>1. All offline cards are brought online
+>2. Both players discard down to their maximum hand sizes
+>3. Both players discard their active strategies. If there are three discarded strategies, reset the strategy decks.
+
 ##New Text Block Templates
 
 **Constant Effect**  
