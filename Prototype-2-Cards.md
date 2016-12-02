@@ -7,6 +7,8 @@
 [Events](#events)  
 [Upgrades](#upgrades)  
 
+***
+
 ##New Timing Structure
 ###Cycle
 
