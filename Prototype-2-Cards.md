@@ -106,7 +106,7 @@ Forms of [Effect]:
 
 **Deplete Strategy**  
 *[A, E, E, M][Cards 1]*  
->Whenever you deplete a location this turn, draw 2 cards.
+>Whenever you deplete a location this cycle, draw 2 cards.
 
 **Refit Strategy**  
 *[E, M, M][Cards 2]*  
@@ -116,7 +116,7 @@ Forms of [Effect]:
 
 **Maneuver Strategy**  
 *[A, E][Cards 1]*  
->You may not maneuver to unexplored locations this turn.
+>You may not maneuver to unexplored locations this cycle.
 >
 >Reveal ->  You may maneuver each capital ship you control that is not in hyperspace.  
 
@@ -126,7 +126,7 @@ Forms of [Effect]:
 *[Strategy 5][Fleet 45]*
 > Cycle -> If you control the most locations, place 1 VP on Control Fleet.
 >
-> The first time you play an Event each turn, gain $1.
+> The first time you play an Event each cycle, gain $1.
 
 ##Capital Ships
 
@@ -144,7 +144,7 @@ Forms of [Effect]:
 > 
 > Explore -> Gain $2.
 >
-> Activate, $1: Use only if you maneuvered here this turn. Deal 2 DMG.
+> Activate, $1: Use only if you maneuvered here this cycle. Deal 2 DMG.
 
 **Mining Ship**  
 *[Hull 10][Control 1]*  
@@ -158,7 +158,7 @@ Forms of [Effect]:
 
 **Damage Asset**  
 *[Cost][Hull][Control 1]*  
->When an opponent maneuvers here, $1: Deal 1 DMG to maneuvering ship.  
+>Arrival -> $1: Deal 1 DMG to arriving ship.  
 >
 >Cycle -> Deal 1 DMG.
 
