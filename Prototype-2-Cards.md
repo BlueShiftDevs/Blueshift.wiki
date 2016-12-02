@@ -183,14 +183,14 @@ Forms of [Effect]:
 
 **Damage Asset**  
 *[A E][Burn 2]*  
-*[Cost 2][Hull 3][Control 1]*  
+*[Cost 3][Hull 3][Control 1]*  
 >Arrival -> $1: Deal 1 DMG to arriving ship.  
 >
 >Cycle -> Deal 1 DMG.
 
 **Repair Asset**  
 *[E M][Burn 1]*  
-*[Cost 4][Hull 5]*  
+*[Cost 2][Hull 5]*  
 >Activate, BRN: Remove BRN DMG from a card you control at this location.
 
 **! Control Asset**  
@@ -213,7 +213,7 @@ Forms of [Effect]:
 **Gunner Crew**  
 *[A M][Burn 2]*  
 *[Cost 1]*  
->When you would deal damage, OFF: The damage is unpreventable.
+>When you would deal damage, OFF: Increase the damage by 1.
 
 **Engineering Crew**  
 *[E][Burn 1]*  
