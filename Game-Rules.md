@@ -2,15 +2,16 @@ VERSION 0.2 (CURRENT)
 ---
 ##Game Components
 The following components, per player, are needed to play **SPACE TRAIN** BETTER NAME PLEASE
-###Fleets
+###Fleet
 One Fleet (also called a Fleet Id). This card represents a specific division of one of the three main factions in the game. Each fleet typically a victory point earning mechanic (used to win the game), a resource earning mechanic (used to play cards and pay for abilities), and potentially other mechanics, all thematically tied to the fleet's purpose.
 ###Capital Ships
 Three Capital Ships, including a Capital Ship Card and a Capital Ship Token for each. The cards represent the statistics and mechanics associated with the player's three main agents in the game, and their tokens are used to represent the locations they currently occupy.
-###Locations
+###Location Deck
 Five Locations, representing places players may explore, exploit, and expand to during the game.
-###Strategies
-A number of Strategy Cards, equal to the Strategy value on the selected Fleet. These represent
-###Fleet Decks
+###Strategy Deck
+A number of Strategy Cards, equal to the Strategy value on the selected Fleet. These represent the various operational strategies that the player's capital ships can undertake.
+###Fleet Deck
+A number of Fleet Deck Cards, equal to the Deck value on the selected Fleet, comprised of a selection of Asset, Crew, Event and Upgrade cards. These represent the cards the player can deploy, as well as cards that can be played at other opportune moments.
 
 ##How To Play
 #####Winning and Losing
@@ -60,6 +61,7 @@ A number of Strategy Cards, equal to the Strategy value on the selected Fleet. T
 ###Other Core Concepts
 ####Burning Cards
 ####Control
+####Tokens -NEED TO NAME THESE (POWER?)
 ####Online and Offline Cards
 ####Types and Subtypes
 ####Hull and Damage
