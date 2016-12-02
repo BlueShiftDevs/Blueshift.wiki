@@ -182,88 +182,104 @@ Forms of [Effect]:
 ##Assets
 
 **Damage Asset**  
+*[][Burn ]*  
 *[Cost][Hull][Control 1]*  
 >Arrival -> $1: Deal 1 DMG to arriving ship.  
 >
 >Cycle -> Deal 1 DMG.
 
 **Repair Asset**  
+*[][Burn ]*  
 *[Cost][Hull]*  
 >Activate, BRN: Remove BRN DMG from a card you control.
 
 **! Control Asset**  
+*[][Burn ]*  
 *[Cost][Hull 6][Control 2]*  
 >Cycle -> Remove 2 DMG from Control Asset.
 
 **Tax Asset**  
+*[][Burn ]*  
 *[Cost][Hull][Control 1]*  
 >Cycle -> If you control this location, gain $2.
 
 ##Crew
 
 **! Victory Crew**  
+*[][Burn ]*  
 *[Cost][Control 1]*  
 >Cycle -> If you control this location and it is not depleted, place 1 VP on Victory Crew.
 
 **Gunner Crew**  
+*[][Burn ]*  
 *[Cost]*  
 >When you would deal damage, OFF: The damage is unpreventable.
 
 **Engineering Crew**  
+*[][Burn ]*  
 *[Cost]*  
 >Cycle -> $1: Remove 1 DMG from this ship or a card attached to this ship.
 
 ##Events
 
 **Maneuver Event**  
+*[][Burn ]*  
 *[Cost]*  
 >When you maneuver, you may play this.  
 >
 >Increase your maneuver distance by 2. You may ignore any triggered effects you choose.
 
 **Attack Event**  
+*[][Burn ]*  
 *[Cost]*  
 >When you deal damage, you may play this.  
 >
 >Your opponent discards two random cards.
 
 **Exploit Event**  
+*[][Burn ]*  
 *[Cost]*  
 >When you exploit, you may play this.
 >
 >Draw a card for each $ you gain.
 
 **Deplete Event**  
+*[][Burn ]*  
 *[Cost 0]* 
 >When your opponent depletes a location, you may play this.
 >
 >Gain $7 and remove 1 VP from your fleet.
 
 **Burn Event**  
+*[][Burn ]*  
 *[Cost 0]*  
 >When you burn, you may play this.
 >
 >Place the card you burned into your hand after resolving the effect that burned it.
 
 **Victory Event**  
+*[][Burn ]*  
 *[Cost]*  
 >When you destroy an Asset your opponent controls, you may play this.
 > 
 >Gain 1 VP and draw a card.
 
 **Defense Event**  
+*[][Burn ]*  
 *[Cost]*  
 >When a capital ship would take damage, you may play this.
 >
 >BRN: Prevent up to BRN damage. You may maneuver the ship to an adjacent explored location.
 
 **Repair Event**  
+*[][Burn ]*  
 *[Cost 5]*  
 >When the deployment phase begins, you may play this.
 >
 >BRN, BRN: Remove BRN damage shared among any cards you control.
 
 **Coolant Event**  
+*[][Burn ]*  
 *[Cost 0]*  
 >When you would take a card offline, you may play this.  
 >  
@@ -272,25 +288,30 @@ Forms of [Effect]:
 ##Upgrades
 
 **Exploration Upgrade**  
+*[][Burn ]*  
 *[Cost 1]*
 > Explore -> Gain $2.  
 >
 > When all locations have been explored, Exploration Upgrade has 1 Control. 
 
 **Weapon Upgrade A**  
+*[][Burn ]*  
 *[Cost][Hull]*
 >Activate -> TKN: Deal 1 DMG.
 >
 >Cycle -> $4: Place 4 TKN on Weapon Upgrade A.
 
 **Weapon Upgrade B**  
+*[][Burn ]*  
 *[Cost][Hull]*  
 >Activate -> $3, OFF: Deal 2 DMG.
 
 **Weapon Upgrade C**  
+*[][Burn ]*  
 *[Cost][Hull]*  
 >Activate, BRN, OFF: Deal BRN DMG. 
 
 **Shield Upgrade**  
+*[][Burn ]*  
 *[Cost]*  
 >When Shield Upgrade's host or any of its attached cards would take damage, $1, OFF: Prevent up to 3 DMG.
