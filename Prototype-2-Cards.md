@@ -29,7 +29,7 @@ Forms of [Effect]:
 ##Abbreviations
 * $: Resource(s)
 * BRN: Burn a card, or reference a burned card's value
-* EXT: Exhaust a card, turning it sideways. If a card is exhausted, it cannot pay exhaust costs.
+* OFF: Take a card offline, turning it sideways. If a card is offline, it cannot pay OFF costs.
 * TKN: Token(s)
 * VP: Victory point(s)
 * DMG: Damage point(s)
@@ -170,7 +170,7 @@ Forms of [Effect]:
 
 **Gunner Crew**  
 *[Cost]*  
->When you would deal damage, EXT: The damage is unpreventable.
+>When you would deal damage, OFF: The damage is unpreventable.
 
 **Engineering Crew**  
 *[Cost]*  
@@ -228,9 +228,9 @@ Forms of [Effect]:
 
 **Coolant Event**  
 *[Cost 0]*  
->When you would exhaust a card, you may play this.  
+>When you would take a card offline, you may play this.  
 >  
->After resolving the effect that exhausted the card, un-exhaust the card.
+>After resolving the effect that took the card offline, bring the card online.
 
 ##Upgrades
 
@@ -248,12 +248,12 @@ Forms of [Effect]:
 
 **Weapon Upgrade B**  
 *[Cost][Hull]*  
->Activate -> $3, EXT: Deal 2 DMG.
+>Activate -> $3, OFF: Deal 2 DMG.
 
 **Weapon Upgrade C**  
 *[Cost][Hull]*  
->Activate, BRN, EXT: Deal BRN DMG. 
+>Activate, BRN, OFF: Deal BRN DMG. 
 
 **Shield Upgrade**  
 *[Cost]*  
->When Shield Upgrade's host or any of its attached cards would take damage, $1, EXT: Prevent up to 3 DMG.
+>When Shield Upgrade's host or any of its attached cards would take damage, $1, OFF: Prevent up to 3 DMG.
