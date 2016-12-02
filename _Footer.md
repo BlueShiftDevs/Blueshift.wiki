@@ -1,5 +1,5 @@
 [Prototype 2](https://github.com/FarCryFromHuman/SpaceTrain/wiki/Prototype-2-Cards)  
-[](#)  
+[Game Rules](#https://github.com/FarCryFromHuman/SpaceTrain/wiki/Game-Rules) (out of date as of 12-2-2016)  
 [](#)  
 [](#)  
 [](#)  
