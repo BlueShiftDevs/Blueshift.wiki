@@ -1,5 +1,5 @@
 [Prototype 2](https://github.com/FarCryFromHuman/SpaceTrain/wiki/Prototype-2-Cards)  
-[Game Rules](https://github.com/FarCryFromHuman/SpaceTrain/wiki/Game-Rules) (out of date as of 12-2-2016)  
+[Game Rules](https://github.com/FarCryFromHuman/SpaceTrain/wiki/Game-Rules) (out of date 12-2-2016)  
 [Alliance Cards](https://github.com/FarCryFromHuman/SpaceTrain/wiki/Alliance-Card-Prototypes)  
 [Independent Cards](https://github.com/FarCryFromHuman/SpaceTrain/wiki/Independents-Card-Prototypes)  
 [Technozealot Cards](https://github.com/FarCryFromHuman/SpaceTrain/wiki/Technozealot-Card-Prototypes)  
