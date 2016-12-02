@@ -5,7 +5,3 @@
 [Technozealot Cards](https://github.com/FarCryFromHuman/SpaceTrain/wiki/Technozealot-Card-Prototypes)  
 [Neutral Cards](https://github.com/FarCryFromHuman/SpaceTrain/wiki/Neutral-Card-Prototypes)  
 [Lore](https://github.com/FarCryFromHuman/SpaceTrain/wiki/Big-Book-of-Lore)  
-[]()  
-[]()  
-[]()  
-[]()
