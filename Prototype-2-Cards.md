@@ -136,7 +136,7 @@ Forms of [Effect]:
 **Refit Strategy**  
 *[E, M, M][Cards 2]*  
 >Reveal -> Choose 1:  
-> * Play up to two Upgrades from your hand and/or discard.
+> * Play up to two Upgrades from your hand and/or discard, paying all costs.
 > * BRN, BRN: Remove BRN damage shared among any capital ships you control. 
 
 **Maneuver Strategy**  
@@ -217,7 +217,7 @@ Forms of [Effect]:
 
 **! Gunner Crew**  
 *[A M][Burn 2]*  
-*[Cost 1]*  
+*[Cost 2]*  
 >When you would deal damage to an asset or upgrade, OFF: Increase the damage by 2.
 
 **Engineering Crew**  
@@ -229,7 +229,7 @@ Forms of [Effect]:
 
 **Maneuver Event**  
 *[A E][Burn 3]*  
-*[Cost 3]*  
+*[Cost 5]*  
 >When you maneuver, you may play this.  
 >
 >Increase your maneuver distance by 2. You may ignore any triggered effects you choose.
