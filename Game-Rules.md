@@ -1,24 +1,27 @@
 VERSION 0.2 (CURRENT)
 ---
 ##Game Components
+The following components, per player, are needed to play **SPACE TRAIN** BETTER NAME PLEASE
 ###Fleets
+One Fleet (also called a Fleet Id). This card represents a specific division of one of the three main factions in the game. Each fleet typically a victory point earning mechanic (used to win the game), a resource earning mechanic (used to play cards and pay for abilities), and potentially other mechanics, all thematically tied to the fleet's purpose.
 ###Capital Ships
+Three Capital Ships, including a Capital Ship Card and a Capital Ship Token for each. The cards represent the statistics and mechanics associated with the player's three main agents in the game, and their tokens are used to represent the locations they currently occupy.
 ###Locations
+Five Locations, representing places players may explore, exploit, and expand to during the game.
 ###Strategies
+A number of Strategy Cards, equal to the Strategy value on the selected Fleet. These represent
 ###Fleet Decks
-####Assets
-####Crew
-####Events
-####Upgrades
 
 ##How To Play
 #####Winning and Losing
 #####Cycles
+
 ###Game Setup
 #####Shuffle and Place Locations
 #####Set Up Player Sides
 #####The First Cycle
 #####Hyperspace
+
 ###Cycle Structure
 ####Phase 1: Strategy
 #####Resolve Cycle Effects
@@ -35,6 +38,7 @@ VERSION 0.2 (CURRENT)
 ####Phase 4: Maintenance
 #####Bring Cards Online
 #####Discard
+
 ###Actions
 #####Capital Ships and Actions
 #####Locations and Actions
@@ -44,14 +48,19 @@ VERSION 0.2 (CURRENT)
 ####Maneuver
 #####Using Cards
 #####Resolving Actions Outside the Action Phase Structure
+
+###OTHER CARD ANATOMIES AND RULES
+
 ###Fleet Deck Cards
 ####Assets
 ####Crew
 ####Events
 ####Upgrades
+
 ###Other Core Concepts
 ####Burning Cards
 ####Control
+####Online and Offline Cards
 ####Types and Subtypes
 ####Hull and Damage
 ####Prevention Effects
