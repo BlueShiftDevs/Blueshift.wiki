@@ -11,3 +11,5 @@ Bad publicity on civilian kills (-1 VP)
 Using Arthurian names for Alliance stuff. Currently all military cap ships will be named after knights of the round table (there are a lot) and any special-forces oriented cap ships will be named after bad guys.
 
 Locations with unique card rewards like crew members in FTL (thanks Rev, that's fucking sweet ass)
+
+Board effect cards (space gas, stars, whatever -- good idea but adds complexity, will think over)
