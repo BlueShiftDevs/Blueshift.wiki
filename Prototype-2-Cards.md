@@ -38,21 +38,49 @@ Forms of [Effect]:
 
 ##Locations  
 
-**Asteroid A**
+**Asteroid A**  
+*[Exploit 3][Control 1]*  
+>Exploit: Gain $3.
 
-**Asteroid B**
+**Asteroid B**  
+*[Exploit 3][Control 1]*  
+>Exploit: Gain $2 and place 1 TKN on a card you control.
 
-**Asteroid C**
+**Asteroid C**  
+*[Exploit 2][Control 1]*  
+>Exploit: Gain $4.  
+>
+> Maneuver -> Maneuvering ship takes 1 DMG.
 
-**Planet A**
+**Planet A**  
+*[Exploit 5][Control 3]*  
+>Exploit: Gain $1 and draw 1 card.  
+>
+>EoT: If you control this location and it is depleted, place 1 VP on your fleet.  
 
-**Planet B**
+**Planet B**  
+*[Exploit 4][Control 2]*  
+>Exploit: Gain $2.  
+>
+>EoT: If you control this location, gain $1.
 
-**Gas Giant A**
+**Gas Giant A**  
+*[Exploit 3][Control 1]*  
+>Exploit: Gain $3. If you have less than 3 control here, the exploiting ship takes 1 DMG.
 
 **Gas Giant B**
+*[Exploit 4][Control 1]*  
+>Exploit: Gain $2.  
+>
+>Deplete -> Gain $4.
 
-**Anomaly A**
+**Anomaly A**  
+*[Exploit 1][Control 4]*  
+>You may only exploit this location if you control it.  
+>
+>Assets may not be played here.
+>
+>Exploit: Place 3 VP on your fleet.
 
 ##Strategies
 
