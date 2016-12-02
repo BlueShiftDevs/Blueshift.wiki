@@ -1,3 +1,12 @@
+[Locations](#locations)  
+[Strategies](#strategies)  
+[Fleets](#fleets)  
+[Capital Ships](#capital-ships)  
+[Assets](#assets)  
+[Crew](#crew)  
+[Events](#events)  
+[Upgrades](#upgrades)  
+
 ##New Timing Structure
 ###Cycle
 
