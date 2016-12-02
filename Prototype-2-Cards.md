@@ -80,7 +80,7 @@ Forms of [Effect]:
 >
 >Assets may not be played here.
 >
->Exploit: Place 3 VP on your fleet.
+>Exploit: Place 3 VP on the ship that exploited.
 
 ##Strategies
 
