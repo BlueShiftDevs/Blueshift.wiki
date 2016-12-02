@@ -11,7 +11,13 @@ Five Locations, representing places players may explore, exploit, and expand to 
 ###Strategy Deck
 A number of Strategy Cards, equal to the Strategy value on the selected Fleet. These represent the various operational strategies that the player's capital ships can undertake.
 ###Fleet Deck
-A number of Fleet Deck Cards, equal to the Deck value on the selected Fleet, comprised of a selection of Asset, Crew, Event and Upgrade cards. These represent the cards the player can deploy, as well as cards that can be played at other opportune moments.
+A number of Fleet Deck Cards, equal to the Deck value on the selected Fleet, comprised of a selection of Asset, Crew, Event and Upgrade cards. These represent the cards the player can deploy, as well as cards that can be played at other opportune moments. This is the main deck that the player will draw and play cards from over the course of the game.
+###Tokens
+Various tokens required for play, all included with the base set. These include:
+* Capital Ship tokens: mentioned above, these track the locations occupied by the player's capital ships
+* Resource/Generic tokens: these track the amount of resources the player has available to spend, or with the flip side, generic tokens referenced and utilized by card effects
+* Victory Point/Exploit tokens: used to track the player's progress towards victory, or with the flip side, to track the number of remaining exploitations available at a location
+* Action tokens: trilaterally symmetric tokens used during the action phase that can be rotated and flipped to depict which actions the player has available, and which he has used
 
 ##How To Play
 #####Winning and Losing
