@@ -188,6 +188,11 @@ Forms of [Effect]:
 >
 >Cycle -> Deal 1 DMG.
 
+**Attack Asset**  
+*[A M][Burn 2]*  
+*[Cost 4][Hull 5][Control 1]*  
+>Activate, $2, BRN: Deal BRN damage. 
+
 **Repair Asset**  
 *[E M][Burn 1]*  
 *[Cost 2][Hull 5]*  
@@ -210,7 +215,7 @@ Forms of [Effect]:
 *[Cost 3][Control 1]*  
 >Cycle -> If you control this location and it is not depleted, place 1 VP on Victory Crew.
 
-**Gunner Crew**  
+**! Gunner Crew**  
 *[A M][Burn 2]*  
 *[Cost 1]*  
 >When you would deal damage to an asset or upgrade, OFF: Increase the damage by 2.
