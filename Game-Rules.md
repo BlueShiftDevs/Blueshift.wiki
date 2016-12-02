@@ -1,3 +1,64 @@
+VERSION 0.2 (CURRENT)
+---
+##Game Components
+###Fleets
+###Capital Ships
+###Locations
+###Strategies
+###Fleet Decks
+####Assets
+####Crew
+####Events
+####Upgrades
+
+##How To Play
+#####Winning and Losing
+#####Cycles
+###Game Setup
+#####Shuffle and Place Locations
+#####Set Up Player Sides
+#####The First Cycle
+#####Hyperspace
+###Cycle Structure
+####Phase 1: Strategy
+#####Resolve Cycle Effects
+#####Draw
+#####Pull Initiative
+#####Choose and Reveal Strategies
+####Phase 2: Actions
+#####Take Actions
+#####Alternating and Passing
+####Phase 3: Deployment
+#####Play Cards
+#####Deployable Cards
+#####Alternating and Passing
+####Phase 4: Maintenance
+#####Bring Cards Online
+#####Discard
+###Actions
+#####Capital Ships and Actions
+#####Locations and Actions
+#####Strategies and Actions
+####Activate
+####Exploit
+####Maneuver
+#####Using Cards
+#####Resolving Actions Outside the Action Phase Structure
+###Fleet Deck Cards
+####Assets
+####Crew
+####Events
+####Upgrades
+###Other Core Concepts
+####Burning Cards
+####Control
+####Types and Subtypes
+####Hull and Damage
+####Prevention Effects
+
+---
+VERSION 0.1 (OUTDATED)
+---
 ###Table of Contents:  
 ####[Deck Building](#deck-building)  
 ####[Locations](#locations)  
