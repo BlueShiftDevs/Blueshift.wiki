@@ -286,9 +286,9 @@ Forms of [Effect]:
 **Coolant Event**  
 *[A][Burn 1]*  
 *[Cost 0]*  
->When you would take a card offline, you may play this.  
+>When you would take an upgrade offline, you may play this.  
 >  
->After resolving the effect that took the card offline, bring the card online.
+>After resolving the effect that took the upgrade offline, bring the upgrade online.
 
 ##Upgrades
 
