@@ -13,14 +13,14 @@
 ###Cycle
 
 >####Cycle Begins
->1. Cycle effects resolve
+>1. Players draw
+>2. Players burn for initiative
+>3. Cycle effects resolve
 
 >####Strategy Phase
 >1. Players choose strategy cards secretly
 >2. Players reveal strategy cards
 >3. Reveal effects resolve
->4. Players draw
->5. Players burn for initiative
 
 >####Action Phase
 >1. Players take action tokens
