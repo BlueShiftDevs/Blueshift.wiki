@@ -25,10 +25,10 @@ Prototype 2
 * Bring average actions down to 4
 * Refit strat might be too good, split into 2 cards
 
-Game Start
+Ge Start  
 1. W wins init
 
-Cycle 1 Strategies 
+Cycle 1 Sategies   
 1. W revealed Deplete  
 2. L revealed Refit  
 3. L played Weapon C to Scout for $2 ($3)  
