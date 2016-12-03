@@ -29,10 +29,10 @@ Game Start
 1. W wins init
 
 Cycle 1 Strategies 
-1. W revealed Deplete
-2. L revealed Refit
-3. L played Weapon C to Scout for $2 ($3)
-4. L played Shield to Scout for $3 ($0)
+1. W revealed Deplete  
+2. L revealed Refit  
+3. L played Weapon C to Scout for $2 ($3)  
+4. L played Shield to Scout for $3 ($0)  
 
 Cycle 1 Actions
 1. W maneuvers control ship from hyperspace to Anomaly B, exploring
