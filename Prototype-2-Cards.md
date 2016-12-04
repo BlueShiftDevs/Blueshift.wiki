@@ -126,7 +126,7 @@ Forms of [Effect]:
 *[Exploit 1][Control -]*  
 >You may only exploit this location if you started the cycle here.  
 >
->Cycle -> All targets take 4 damage.
+>Cycle -> All targets take 4 damage. Each player with a capital ship here places 1 VP on their fleet.
 >
 >Exploit: Place 2 VP on the ship that exploited.
 
