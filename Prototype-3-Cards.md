@@ -10,7 +10,7 @@
 ###Installations
 * Income effects on installations should trigger during Maintenance (I think this feels thematic, and lets them always trigger at least once)
 * Installations make heavy use of **^**; this is to ensure that players have to spread out and put them on different locations
-* We may want to add this text to all installations: *Play on asteroids or planets only.* It makes sense thematically and creates more counter-play.
+* We may want to add this text to all installations: *Play on asteroid or terrestrial locations only.* It makes sense thematically and creates more counter-play.
 * Unique (**!**) installations should affect their location and all adjacent
 * One per location (**^**) and normal installations should affect only their location
 
