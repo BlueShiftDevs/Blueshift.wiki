@@ -13,6 +13,7 @@
 * We may want to add this text to all installations: *Play on asteroid or terrestrial locations only.* It makes sense thematically and creates more counter-play.
 * Unique (**!**) installations should affect their location and all adjacent
 * One per location (**^**) and normal installations should affect only their location
+* The Civilian subtype will most likely be an Independents thing
 
 **^ Guardian Installation**  
 *[Cost ][Hull ][Control 2]*  
