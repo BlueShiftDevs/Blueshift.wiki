@@ -8,37 +8,47 @@
 
 ##Assets
 ###Installations
+* Income effects on installations should trigger during Maintenance (I think this feels thematic, and lets them always trigger at least once)
+* Installations make heavy use of **^**; this is to ensure that players have to spread out and put them on different locations
+* We may want to add this text to all installations: *Play on asteroids or planets only.* It makes sense thematically and creates more counter-play.
+* Unique (**!**) installations should affect their location and all adjacent
+* One per location (**^**) and normal installations should affect only their location
 
 **^ Guardian Installation**  
 *[Cost ][Hull ][Control 2]*  
->ASSET: Installation  
+ASSET: Installation  
 >Damage to friendly installations at this location is reduced by 1.  
 >
->When a friendly installation is destroyed, including this, deal 2 damage.
+>When a friendly installation at this location is destroyed, including this, deal 2 damage.
 
 **^ Tax Installation A**  
->ASSET: Installation  
 *[Cost ][Hull ]*  
+ASSET: Installation  
 >Maintenance -> If you control this location, gain $2.  
 
-**^ Tax Installation B**  
->ASSET: Installation  
+**^ Tax Installation B**   
 *[Cost ][Hull ][Control 1]*  
+ASSET: Installation 
 >Maintenance -> If you control this location, gain $1.  
 
 **^ Tax Installation C**  
->ASSET: Installation  
 *[Cost ][Hull ][Control 1]*  
+ASSET: Installation  
 >Maintenance -> If you control this location and it is depleted, gain $1 and place 1 VP on this.
 
 **! Propaganda Installation**  
->ASSET: Installation  
-*[Cost ][Hull ]*  
+*[Cost ][Hull ][Control 2]*  
+ASSET: Installation  
 >Maintenance -> If you control this location and all adjacent locations, place 2 VP on a capital ship of your choice.  
 
 **! Repair Installation**  
->ASSET: Installation  
 *[Cost ][Hull ][Control 1]*  
+ASSET: Installation  
 >Maintenance -> $X: Choose X installations at this location or adjacent locations. Remove all damage from the chosen installations.
+
+**! Control Installation**  
+*[Cost ][Hull ][Control 1]*  
+ASSET: Installation  
+>The control bonus from this applies to all adjacent locations.
 
 
