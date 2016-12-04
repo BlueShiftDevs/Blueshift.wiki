@@ -13,7 +13,8 @@
 * We may want to add this text to all installations: *Play on asteroid or terrestrial locations only.* It makes sense thematically and creates more counter-play.
 * Unique (**!**) installations should affect their location and all adjacent
 * One per location (**^**) and normal installations should affect only their location
-* The Civilian subtype will most likely be an Independents thing
+* The *Civilian* subtype will most likely belong to a single faction (Independents or Alliance) and cause 1 VP loss when destroyed; to balance these will typically not provide control
+* Also considering a *Seedy* subtype that could belong to Independents, not sure if it needs any mechanics
 
 **^ Guardian Installation**  
 *[Cost ][Hull ][Control 2]*  
@@ -24,7 +25,7 @@ ASSET: Installation
 
 **^ Tax Installation A**  
 *[Cost ][Hull ]*  
-ASSET: Installation  
+ASSET: Installation - Civilian  
 >Maintenance -> If you control this location, gain $2.  
 
 **^ Tax Installation B**   
@@ -33,8 +34,8 @@ ASSET: Installation
 >Maintenance -> If you control this location, gain $1.  
 
 **^ Tax Installation C**  
-*[Cost ][Hull ][Control 1]*  
-ASSET: Installation  
+*[Cost ][Hull ]*  
+ASSET: Installation - Civilian  
 >Maintenance -> If you control this location and it is depleted, gain $1 and place 1 VP on this.
 
 **! Propaganda Installation**  
