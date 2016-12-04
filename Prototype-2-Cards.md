@@ -101,10 +101,12 @@ Forms of [Effect]:
 **Gas Giant A**  
 *[Exploit 3][Control 1]*  
 >Exploit: Gain $3. If you have less than 3 control here, the exploiting ship takes 1 DMG.
+>
+>Deplete -> Draw three cards.
 
 **Gas Giant B**  
 *[Exploit 4][Control 1]*  
->Exploit: Gain $2.  
+>Exploit: Gain $2. Draw a card.  
 >
 >Deplete -> Gain $4.
 
@@ -120,15 +122,15 @@ Forms of [Effect]:
 >
 >Assets may not be played here.
 >
->Exploit: Place 3 VP on the ship that exploited.
+>Exploit: Place 3 VP on the ship that exploited. Draw two cards.
 
 **Anomaly B**  
 *[Exploit 1][Control -]*  
 >You may only exploit this location if you started the cycle here.  
 >
->Cycle -> All targets take 4 damage. Each player with a capital ship here places 1 VP on their fleet.
+>Cycle -> All targets take 4 damage. Each player with a capital ship here places 1 VP on their fleet and draws a card.
 >
->Exploit: Place 2 VP on the ship that exploited.
+>Exploit: Place 2 VP on the ship that exploited. Draw two cards.
 
 ##Strategies
 
