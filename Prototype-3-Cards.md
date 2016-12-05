@@ -62,4 +62,10 @@ ASSET: Installation
 ASSET: Installation  
 >The control bonus from this applies to all adjacent locations.
 
+###Stations  
+* Stations can enhance capital ship actions at their locations
 
+**Smelter Station**  
+*[Cost ][Hull ][Control 1]*  
+ASSET: Station  
+>Exploit -> OFF: Gain $1 and draw a card.
