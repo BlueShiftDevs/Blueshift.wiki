@@ -1,4 +1,4 @@
-#Dis Wiki
+![Boys in Blue](https://i.redditmedia.com/o3GMN9vyffObV55uGYO8enfA_9pj6NJkyoCbpsIsbBA.jpg?w=640&s=e59be6a19e1c9eb6270a7a01a64c8583)
 
 ##Card Types
 * Capital Ships
