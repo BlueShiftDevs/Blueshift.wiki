@@ -63,4 +63,4 @@ Activate: Maneuver. You may take up to 2 unpreventable damage. If you do, draw c
 [hull 3]  
 [][]  
 [power 1][cost 5]  
-Activate, Burn, $2: In Burn turns, a station is destroyed (at the beginning of turn or end?). -- Is this underpowered? To answer we'll need to know average station hull and average damage per activate and per $, paired with how much benefit the opponent gets while the station is still active.
+Activate, Burn, $2: In Burn turns, an asset is destroyed/vs/selected asset take 2DMG unpreventable each turn. -- Is this underpowered? To answer we'll need to know average station hull and average damage per activate and per $, paired with how much benefit the opponent gets while the station is still active.
