@@ -6,6 +6,15 @@
 **!**: Unique. Only one card by this name may be in play at once. Should this apply to both players or be per player?  
 **^**: One per location. Only one card by this name may be in play at this location. Should this apply to both players or be per player?
 
+##Locations
+###Asteroids
+
+**Asteroid Base**  
+*[Exploit -][Control 2]*  
+>You may not play installations here if your opponent controls it.
+>
+>Installations here gain +2 hull.
+
 ##Assets
 ###Installations
 * Income effects on installations should trigger during Maintenance (I think this feels thematic, and lets them always trigger at least once)
