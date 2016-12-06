@@ -8,15 +8,19 @@
 
 ##Locations
 ###Asteroids
+* Asteroids generally provide high income per exploit with a low number of exploits
+* Asteroids generally have low control values
+* Asteroids frequently have Explore effects that allow ships to optionally take damage for some positive effect
 
 **Asteroid Base**  
 *[Exploit -][Control 2]*  
->You may not play installations here if your opponent controls it.
+>Explore -> You may play an installation from your hand or discard, paying all costs.
 >
 >Installations here gain +2 hull.
 
 ##Assets
 ###Installations
+* Installations represent manned, often fortified and/or significantly populated presences on the surface of locations
 * Income effects on installations should trigger during Maintenance (I think this feels thematic, and lets them always trigger at least once)
 * Installations make heavy use of **^**; this is to ensure that players have to spread out and put them on different locations
 * We may want to add this text to all installations: *Play on asteroid or terrestrial locations only.* It makes sense thematically and creates more counter-play.
@@ -63,9 +67,17 @@ ASSET: Installation
 >The control bonus from this applies to all adjacent locations.
 
 ###Stations  
+* Stations represent a manned orbital presence around a location
 * Stations can enhance capital ship actions at their locations
+* Stations can also commonly have Activate effects
 
 **Smelter Station**  
 *[Cost ][Hull ][Control 1]*  
 ASSET: Station  
 >Exploit -> OFF: Gain $1 and draw a card.
+
+**Mining Station**  
+*[Cost ][Hull ][Control 1]*  
+ASSET: Station  
+>Activate, OFF: Exploit.
+
