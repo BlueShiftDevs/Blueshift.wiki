@@ -13,7 +13,7 @@
 ###Cycle
 
 >####Cycle Begins
->1. Players draw
+>1. Players discard all action tokens and draw 2 + number of discarded tokens. 
 >2. Players burn for initiative
 >3. Cycle effects resolve
 
@@ -159,6 +159,10 @@ Forms of [Effect]:
 >You may not maneuver to unexplored locations this cycle.
 >
 >Reveal ->  You may maneuver each capital ship you control that is not in hyperspace.  
+
+**War Room Strategy**  
+*[A, E, M]*  
+>Reveal -> Draw 3 cards.
 
 ##Fleets
 
