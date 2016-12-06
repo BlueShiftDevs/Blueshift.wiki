@@ -147,10 +147,12 @@ Forms of [Effect]:
 >Whenever you deplete a location this cycle, draw 2 cards.
 
 **Refit Strategy**  
-*[E, M, M][Cards 2]*  
->Reveal -> Choose 1:  
-> * Play up to two Upgrades from your hand and/or discard, paying all costs.
-> * BRN, BRN: Remove BRN damage shared among any capital ships you control. 
+*[A, M, M][Cards 2]*  
+>Reveal -> Play up to two Upgrades from your hand and/or discard, paying all costs.
+
+**Repair Strategy**  
+*[A, E, E][Cards 2]*  
+>Reveal -> BRN, BRN: Remove BRN damage shared among any capital ships you control.
 
 **Maneuver Strategy**  
 *[A, E][Cards 1]*  
