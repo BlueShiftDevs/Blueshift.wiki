@@ -10,7 +10,7 @@
 ###Asteroids
 * Asteroids generally provide high income per exploit with a low number of exploits
 * Asteroids generally have low control values
-* Asteroids frequently have Explore effects that allow ships to optionally take damage for some positive effect
+* Asteroids might have Explore effects that allow ships to optionally take damage for some positive effect (contention here)
 
 **Asteroid Base**  
 *[Exploit -][Control 2]*  
