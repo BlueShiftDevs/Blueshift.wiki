@@ -166,15 +166,13 @@ Forms of [Effect]:
 *[Strategy 5][Fleet 45]*
 >Cycle -> If you control the most locations, place 2 VP on Control Fleet.
 >
->The first time you play an Event each cycle, gain $1.
+>Reduce the cost of the first Asset you play each cycle by $1.
 
 **Expansion Fleet**  
 *[Strategy 5][Fleet 45]*
->Explore -> Place 1 VP on Expansion Fleet.
+>Explore -> OFF: Place 2 VP on Expansion Fleet and gain $1.
 >
->Deplete -> Place 2 VP on Expansion Fleet .
->
->The first time you take the same action twice during the action phase, gain $2.
+>The first time a capital ship would take damage from a location, $X: Prevent X damage.
 
 ##Capital Ships
 
