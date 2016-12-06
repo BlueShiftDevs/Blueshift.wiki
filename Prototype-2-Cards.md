@@ -198,7 +198,15 @@ Forms of [Effect]:
 > 
 > Exploit -> Place 2 TKN on Mining Ship.
 >
-> Activate, TKN: Deal 1 DMG or gain $1.
+> Activate, TKN: Deal 1 DMG and gain $1.
+
+**Guardian Ship**  
+*[Hull 10][Control 1]*  
+>When a friendly Asset at this location takes damage, you may prevent that damage and have this take the damage instead.
+>
+>When a friendly Asset at this location is destroyed, you may deal 2 damage. 
+>
+>Activate, $1: Deal 1 damage to a hostile capital ship. 
 
 ##Assets
 
