@@ -204,7 +204,7 @@ Forms of [Effect]:
 *[Hull 10][Control 1]*  
 > Cycle -> BRN: If BRN card has an exploit icon, exploit.
 > 
-> Exploit -> Place 2 TKN on Mining Ship.
+> Exploit -> Place 1 TKN on Mining Ship.
 >
 > Activate, TKN: Deal 1 DMG and gain $1.
 
@@ -339,14 +339,14 @@ Forms of [Effect]:
 **Weapon Upgrade A**  
 *[A E][Burn 3]*  
 *[Cost 2][Hull 3]*
->Activate -> TKN: Deal 1 DMG.
+>Attack -> TKN: Deal 1 DMG.
 >
 >Cycle -> $4: Place 4 TKN on Weapon Upgrade A.
 
 **Weapon Upgrade B**  
 *[E M][Burn 1]*  
 *[Cost 3][Hull 2]*  
->Activate -> $3, OFF: Deal 2 DMG.
+>Attack -> $3, OFF: Deal 2 DMG.
 
 **Weapon Upgrade C**  
 *[A M][Burn 3]*  
