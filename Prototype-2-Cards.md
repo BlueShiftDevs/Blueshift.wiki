@@ -214,7 +214,7 @@ Forms of [Effect]:
 >
 >When a friendly Asset at this location is destroyed, you may deal 2 damage. 
 >
->Activate, $1: Deal 1 damage to a hostile capital ship. 
+>Activate, $1: Deal 1 damage to a capital ship. 
 
 ##Assets
 
@@ -240,10 +240,15 @@ Forms of [Effect]:
 *[Cost 3][Hull 6][Control 2]*  
 >Cycle -> Remove 2 DMG from Control Asset.
 
-**Tax Asset**  
+**^ Tax Asset A**  
 *[A M][Burn 1]*  
 *[Cost 1][Hull 4][Control 1]*  
->Cycle -> If you control this location, gain $2.
+>Cycle -> If you control this location, gain $1.
+
+**^ Tax Asset B**  
+*[A E][Burn 2]*  
+*[Cost 1][Hull 4][Control 1]*  
+>Cycle -> If you control this location and it is not depleted, gain $2.
 
 ##Crew
 
@@ -352,6 +357,11 @@ Forms of [Effect]:
 *[A M][Burn 3]*  
 *[Cost 2][Hull 4]*  
 >Activate, BRN, OFF: Deal BRN DMG. 
+
+**Weapon Upgrade D**  
+*[E M][Burn 2]*  
+*[Cost 2][Hull 3]*  
+>Activate, $2, OFF: Deal 3 DMG to an asset. 
 
 **Shield Upgrade**  
 *[E][Burn 1]*  
