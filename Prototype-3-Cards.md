@@ -69,7 +69,7 @@ ASSET: Installation
 ###Stations  
 * Stations represent a manned orbital presence around a location
 * Stations can enhance capital ship actions at their locations
-* Stations can also commonly have Activate effects
+* Stations can also commonly have Activate effects, most of which should have OFF costs  
 
 **Smelter Station**  
 *[Cost ][Hull ][Control 1]*  
@@ -81,3 +81,97 @@ ASSET: Station
 ASSET: Station  
 >Activate, OFF: Exploit.
 
+###Satellites  
+* Satellites represent unmanned orbital objects around a location
+* Satellites normally have passive effects and/or cycle trigger effects
+* Satellites accumulate resources that need to be gathered by assets/cap ships
+* Their effects don't require control but they have low hull str
+* Need to define collect and transfer keywords to keep cards from getting too verbose
+* Collect: If you have a capital ship at this location, move collected $ directly to your $ pool
+* Transfer: Move transferred $ to a friendly asset at this location that can store $
+
+**Collector Satellite**  
+*[Cost 0][Hull ][Control ]*  
+ASSET: Satellite  
+>Cycle -> Place $2 on this.
+>
+>Maintenance -> Collect and/or transfer. 
+
+###Cargo Ships
+* Cargo ships represent freighters and merchantmen 
+* Allow players to create a high-yield but easily disruptable resource pipeline
+* Cargo ships can always store $
+* They move during Maintenance
+* They can be collected from, and possibly transfer $
+* Should be cheap and have a lot of mechanics that let them be played out of discard
+
+**Fast Cargo Ship**  
+*[Cost 0][Hull 2]*  
+ASSET: Ship - Cargo  
+>This can store up to $4.
+>
+>Maintenance -> Move this up to distance 4, then collect and/or transfer.
+
+**Big Cargo Ship**  
+*[Cost 0][Hull 4]*  
+ASSET: Ship - Cargo  
+>This can store up to $10.
+>
+>Maintenance -> Move this up to distance 1, then collect and/or transfer.
+>
+>Maintenance -> Move this up to distance 1, then collect and/or transfer.
+
+###Wings
+* Wings represent small craft like fighters and bombers
+* They use a return to hand mechanic to simulate flying sorties
+* Return to hand normally occurs on start of Deployment phase, so they are vulnerable for a whole turn
+* They use on-play (deploy) effects
+* They do high amounts of damage to narrow targets
+* They need locations to return to at the end of the turn
+
+**Interceptor Wing**  
+*[Cost ][Hull 2]*  
+ASSET: Wing - Fighter  
+>Deploy -> Deal 1 damage, or 3 damage to a wing.
+>
+>Deployment -> If there is a capital ship or hangar here, return this to your hand, otherwise discard it.
+
+**Anti-ship Wing**  
+*[Cost ][Hull 2]*  
+ASSET: Wing - Bomber  
+>Deploy -> Deal 3 damage to a ship.
+>
+>Deployment -> If there is a capital ship or hangar here, return this to your hand, otherwise discard it.
+
+**Bomber Wing**  
+*[Cost ][Hull 3]*  
+ASSET: Wing - Bomber  
+>Deploy -> Deal 2 damage to a capital ship or installation.
+>
+>Deployment -> If there is a capital ship or hangar here, return this to your hand, otherwise discard it.
+
+###Military Ships
+* These come in several classes, and move with capital ships
+* Some can attack on arrival (corvette)
+* Some attack when friendly capital ships attack (frigate)
+* Some can act as hangars for wings
+* Need a way to break up attacks from activate
+
+**Frigate Ship**  
+*[Cost ][Hull 5]*  
+ASSET: Ship - Frigate  
+>When a friendly ship maneuvers from here, you may move this to the destination.
+>
+>Attack -> OFF: Deal 1 damage each to two targets.
+
+**Corvette Ship**  
+*[Cost ][Hull 3]*  
+ASSET: Ship - Corvette  
+>When a friendly ship maneuvers from here, you may move this to the destination, then deal 2 damage.
+
+**Fast Carrier Ship**  
+*[Cost ][Hull 6]*  
+ASSET: Ship - Frigate  
+>When a friendly ship maneuvers from here, you may return one wing here to your hand, then move this to the destination.
+>
+>Attack -> OFF: Deal 2 damage to a wing.
