@@ -19,6 +19,6 @@ Fleet Cards:
 ##Card Subtypes
 
 ##Factions
-* Alliance
-* Browncoats
+* Alliance/Federation/Noble Houses?
+* Browncoats/Independents
 * Technozealots
