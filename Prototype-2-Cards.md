@@ -246,16 +246,22 @@ Forms of [Effect]:
 **! Control Asset**  
 *[A E M][Burn 3]*  
 *[Cost 3][Hull 6][Control 2]*  
+>Only deploy this at asteroid or terrestrial locations.
+>
 >Cycle -> Remove 2 DMG from Control Asset.
 
 **^ Tax Asset A**  
 *[A M][Burn 1]*  
 *[Cost 1][Hull 4][Control 1]*  
+>Only deploy this at asteroid or terrestrial locations.
+>
 >Cycle -> If you control this location, gain $1.
 
 **^ Tax Asset B**  
 *[A E][Burn 2]*  
 *[Cost 1][Hull 4][Control 1]*  
+>Only deploy this at asteroid or terrestrial locations.
+>
 >Cycle -> If you control this location and it is not depleted, gain $2.
 
 ##Crew
