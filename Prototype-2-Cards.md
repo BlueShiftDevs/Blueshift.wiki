@@ -136,6 +136,14 @@ Forms of [Effect]:
 >
 >Exploit: Place 2 VP on the ship that exploited. Draw two cards.
 
+**Anomaly C**  
+*[Exploit 3][Control 1]*  
+>While you control this and it is not depleted, your hand size is increased by 3.
+>
+>Activate: Draw two cards and discard a card.  
+>
+>Exploit: Place 1 VP on your fleet.
+
 ##Strategies
 
 **Recruit Strategy**  
