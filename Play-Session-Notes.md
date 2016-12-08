@@ -1,6 +1,11 @@
 ###Session 3: 12/7/16  
 Austin vs Matt W  
-Prototype 2  
+Prototype 2 
+
+* Bring explore money on scout and upgrade to $1 
+* Change exploit event to X cost or BRN for draw
+* Change asteroid C to gain $4 take 1 dmg
+* Have location effects that force you to burn for damage (exploit, burn and take burn damage, gain whatever)
 
 Cycle 1 Strategy
 * M wins init
@@ -37,7 +42,33 @@ Cycle 2 Begins
 * A gains $2 from tax asset B on asteroid B
 * A pays $4 to place 4 tokens on weapon A on scout ship
 
+Cycle 2 Strategy
+* M reveals recruit
+* A reveals refit
+* M searches for victory crew
+* A pays $3 to play shield upgrade on scout ship and $2 to play weapon A on control ship
 
+Cycle 2 Actions
+* M maneuvered scout ship from asteroid B to gas giant A and gains $4
+* A discards engineering crew to exploit asteroid A and gains $3
+* M discards attack asset to maneuver scout ship from gas giant A to explore asteroid C, paying $2, and gains $4 and takes 1 DMG
+* A maneuvers scout ship from asteroid A to explore planet A and gains $2
+* M exploits asteroid C with scout ship, gains $4, pays $2 to play exploit event and draw 4 cards
+* A maneuvers scout ship from planet A to explore planet B, paying $2, and gaining $2
+* M discards attack asset to maneuver control ship from asteroid B to planet A, playing maneuver event, paying $5
+* A discards attack asset to maneuver control ship from hyperspace to planet B
+* M passes
+* A activates control ship to play tax asset B on planet B
+* A discards attack event to maneuver scout ship from planet B to explore gas giant C
+* A passes
+
+Cycle 2 Deployment
+* M pays $3 to play victory crew to control ship
+* A passes
+* M pays $1 plays tax asset A to asteroid C
+* M pays $1 to play tax asset A to planet A
+
+--end log took to long to write--
 
 ###Session 2: 12/2/16  
 Matt L vs Matt W  
