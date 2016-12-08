@@ -86,9 +86,9 @@ Forms of [Effect]:
 
 **Asteroid C**  
 *[Exploit 2][Control 1]*  
->Exploit: Gain $4.  
->
 >Arrive -> Arriving ship takes 1 DMG.
+>
+>Exploit: Gain $4.
 
 **Planet A**  
 *[Exploit 5][Control 3]*  
@@ -101,6 +101,12 @@ Forms of [Effect]:
 >Exploit: Gain $2.  
 >
 >Cycle -> If you control this location, gain $1.
+
+**Planet C**  
+*[Exploit 4][Control 2]*  
+>Explore -> Draw 1 card, or return a hard from your discard to your hand.
+>
+>Exploit: Gain $2. If you control this location, you may choose not to remove an exploit counter.
 
 **Gas Giant A**  
 *[Exploit 5][Control 1]*  
