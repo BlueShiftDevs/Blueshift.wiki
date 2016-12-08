@@ -1,3 +1,44 @@
+###Session 3: 12/7/16  
+Austin vs Matt W  
+Prototype 2  
+
+Cycle 1 Strategy
+* M wins init
+* A reveals War Room
+* M reveals Deplete
+
+Cycle 1 Actions
+* M maneuvers scout ship from hyperspace to asteroid B, gains $2, takes 1 DMG to draw 2 cards
+* A maneuvers scout ship from hyperspace to asteroid A, gains $2, takes 1 DMG to gain $2
+* M exploits asteroid B with scout ship, gains $2 and repairs 1
+* A exploits asteroid A with scout ship, gains $3, plays exploit event for $2 and draws 3 cards
+* M discarded repair asset to maneuver control ship from hyperspace to asteroid B
+* A passes
+* M exploits asteroid B with scout ship, gains $2 and cannot repair
+* M passes
+
+Cycle 1 Deployment
+* M pays $1 to play explore upgrade on scout ship
+* A pays $1 to play tax asset B on asteroid A
+* M pays $1 to play tax asset B on asteroid B
+* A pays $3 to play victory crew on scout ship
+* M pays $3 to play weapon B on control ship
+* A pays $2 to play engineering crew on scout ship
+* M passes
+* A pays $2 to play weapon A on scout ship
+* A passes
+
+Cycle 2 Begins
+* A draws 3 cards
+* M draws 3 cards 
+* M wins initiative
+* M gains $2 from tax asset B on asteroid B
+* A gains 1 VP from victory crew
+* A gains $2 from tax asset B on asteroid B
+* A pays $4 to place 4 tokens on weapon A on scout ship
+
+
+
 ###Session 2: 12/2/16  
 Matt L vs Matt W  
 Prototype 2  
@@ -25,7 +66,7 @@ Prototype 2
 * Bring average actions down to 4
 * Refit strat might be too good, split into 2 cards
 
-Ge Start  
+Game Start  
 1. W wins init
 
 Cycle 1 Sategies   
