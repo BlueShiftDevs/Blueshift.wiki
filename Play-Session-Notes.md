@@ -9,6 +9,7 @@ Prototype 2
 * upgrades should be cheap if they cost money to use
 * upgrades that dont cost money to use need to be expensive (weapon C)
 * attack event should be when capital ship takes damage only
+* weapon b too expensive, which part should be expensive
 
 Cycle 1 Strategy
 * M wins init
