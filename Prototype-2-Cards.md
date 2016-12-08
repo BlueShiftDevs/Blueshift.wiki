@@ -104,7 +104,7 @@ Forms of [Effect]:
 
 **Planet C**  
 *[Exploit 4][Control 2]*  
->Explore -> Draw 1 card, or return a hard from your discard to your hand.
+>Explore -> Draw 1 card, or return a card from your discard to your hand.
 >
 >Exploit: Gain $2. If you control this location, you may choose not to remove an exploit counter.
 
