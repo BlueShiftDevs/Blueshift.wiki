@@ -6,6 +6,9 @@ Prototype 2
 * Change exploit event to X cost or BRN for draw
 * Change asteroid C to gain $4 take 1 dmg
 * Have location effects that force you to burn for damage (exploit, burn and take burn damage, gain whatever)
+* upgrades should be cheap if they cost money to use
+* upgrades that dont cost money to use need to be expensive (weapon C)
+* attack event should be when capital ship takes damage only
 
 Cycle 1 Strategy
 * M wins init
