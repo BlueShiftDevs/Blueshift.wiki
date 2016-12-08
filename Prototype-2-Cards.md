@@ -82,7 +82,7 @@ Forms of [Effect]:
 *[Exploit 3][Control 1]*  
 >Explore -> The exploring ship may take 1 DMG. If it does, draw a card.
 >
->Exploit: Gain $2 and remove 1 damage from a card you control at this location.
+>Exploit: Gain $2 and remove 1 DMG from a card you control at this location.
 
 **Asteroid C**  
 *[Exploit 2][Control 1]*  
@@ -103,22 +103,22 @@ Forms of [Effect]:
 >Cycle -> If you control this location, gain $1.
 
 **Gas Giant A**  
-*[Exploit 3][Control 1]*  
->Exploit: Gain $3. If you have less than 3 control here, the exploiting ship takes 1 DMG.
+*[Exploit 5][Control 1]*  
+>Exploit, $2: Gain $5. If you have less than 3 control here, the exploiting ship takes 1 DMG.
 >
 >Deplete -> Draw three cards.
 
 **Gas Giant B**  
-*[Exploit 4][Control 1]*  
->Exploit: Gain $2. Draw a card.  
+*[Exploit 5][Control 1]*  
+>Exploit, $3: Gain $5. Draw a card.  
 >
 >Deplete -> Gain $4.
 
 **Gas Giant C**  
-*[Exploit 4][Control 2]*  
->Depart -> Departing ship takes 2 damage.
+*[Exploit 5][Control 2]*  
+>Depart -> Departing ship takes 2 DMG.
 >
->Exploit: Gain $1. Draw two cards and discard a card.
+>Exploit, $4: Gain $5. Draw two cards and discard a card.
 
 **Anomaly A**  
 *[Exploit 1][Control 4]*  
@@ -132,7 +132,7 @@ Forms of [Effect]:
 *[Exploit 1][Control -]*  
 >Anomaly B can only be exploited by capital ships that started the cycle here.  
 >
->Cycle -> All targets take 4 damage. Each player with a capital ship here places 1 VP on their fleet and draws a card.
+>Cycle -> All targets take 4 DMG. Each player with a capital ship here places 1 VP on their fleet and draws a card.
 >
 >Exploit: Place 2 VP on the ship that exploited. Draw two cards.
 
@@ -164,7 +164,7 @@ Forms of [Effect]:
 
 **Repair Strategy**  
 *[A, E, E][Cards 2]*  
->Reveal -> BRN, BRN: Remove BRN damage shared among any capital ships you control.
+>Reveal -> BRN, BRN: Remove BRN DMG shared among any capital ships you control.
 
 **Maneuver Strategy**  
 *[A, E][Cards 1]*  
@@ -188,7 +188,7 @@ Forms of [Effect]:
 *[Strategy 5][Fleet 45]*
 >Explore -> OFF: Place 2 VP on Expansion Fleet and gain $1.
 >
->The first time a capital ship would take damage from a location, $X: Prevent X damage.
+>The first time a capital ship would take DMG from a location, $X: Prevent X DMG.
 
 ##Capital Ships
 
@@ -204,7 +204,7 @@ Forms of [Effect]:
 *[Hull 8][Control 1]*  
 > Maneuver -> $2: Increase your distance by 1.  
 > 
-> Explore -> Gain $2.
+> Explore -> Gain $1.
 >
 > Activate, $1: Use only if you maneuvered here this cycle. Deal 2 DMG.
 
@@ -218,11 +218,11 @@ Forms of [Effect]:
 
 **Guardian Ship**  
 *[Hull 10][Control 1]*  
->When a friendly Asset at this location takes damage, you may prevent that damage and have this take the damage instead.
+>When a friendly Asset at this location takes DMG, you may prevent that DMG and have this take the DMG instead.
 >
->When a friendly Asset at this location is destroyed, you may deal 2 damage. 
+>When a friendly Asset at this location is destroyed, you may deal 2 DMG. 
 >
->Activate, $1: Deal 1 damage to a capital ship. 
+>Activate, $2: Deal 1 DMG, or 2 DMG to a capital ship. 
 
 ##Assets
 
@@ -236,7 +236,7 @@ Forms of [Effect]:
 **Attack Asset**  
 *[A M][Burn 2]*  
 *[Cost 4][Hull 5][Control 1]*  
->Activate, $2, BRN: Deal BRN damage. 
+>Activate, $2, BRN: Deal BRN DMG. 
 
 **Repair Asset**  
 *[E M][Burn 1]*  
@@ -274,7 +274,7 @@ Forms of [Effect]:
 **! Gunner Crew**  
 *[A M][Burn 2]*  
 *[Cost 2]*  
->When you would deal damage to an asset or upgrade, OFF: Increase the damage by 2.
+>When you would deal DMG to an asset or upgrade, OFF: Increase the DMG by 2.
 
 **Engineering Crew**  
 *[E][Burn 1]*  
@@ -293,7 +293,7 @@ Forms of [Effect]:
 **Attack Event**  
 *[E M][Burn 1]*  
 *[Cost 2]*  
->When you deal damage, you may play this.  
+>When you deal any amount of DMG, you may play this.  
 >
 >Your opponent discards two random cards.
 
@@ -328,16 +328,16 @@ Forms of [Effect]:
 **Defense Event**  
 *[M][Burn 1]*  
 *[Cost 4]*  
->When a capital ship would take damage, you may play this.
+>When a capital ship would take DMG, you may play this.
 >
->BRN: Prevent up to BRN damage. You may maneuver the ship to an adjacent explored location.
+>BRN: Prevent up to BRN DMG. You may maneuver the ship to an adjacent explored location.
 
 **Repair Event**  
 *[A E][Burn 3]*  
 *[Cost 4]*  
 >When the deployment phase begins, you may play this.
 >
->BRN, BRN: Remove BRN damage shared among any cards you control.
+>BRN, BRN: Remove BRN DMG shared among any cards you control.
 
 **Coolant Event**  
 *[A][Burn 1]*  
@@ -364,7 +364,7 @@ Forms of [Effect]:
 
 **Weapon Upgrade B**  
 *[E M][Burn 1]*  
-*[Cost 3][Hull 2]*  
+*[Cost 1][Hull 2]*  
 >Attack -> $3, OFF: Deal 2 DMG.
 
 **Weapon Upgrade C**  
@@ -380,4 +380,4 @@ Forms of [Effect]:
 **Shield Upgrade**  
 *[E][Burn 1]*  
 *[Cost 3]*  
->When Shield Upgrade's host or any of its attached cards would take damage, $1, OFF: Prevent up to 3 DMG.
+>When Shield Upgrade's host or any of the host's attached cards would take DMG, $1, OFF: Prevent up to 3 DMG.
