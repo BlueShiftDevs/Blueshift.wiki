@@ -80,7 +80,7 @@ Forms of [Effect]:
 
 **Asteroid B**  
 *[Exploit 3][Control 1]*  
->Explore -> The exploring ship may take 2 DMG. If it does, draw a card.
+>Explore -> The exploring ship may take 1 DMG. If it does, draw a card.
 >
 >Exploit: Gain $2 and remove 1 damage from a card you control at this location.
 
