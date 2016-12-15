@@ -2,6 +2,13 @@
 Austin vs Matt W  
 Prototype 2 
 
+* Added burn number to strat cards
+* 
+
+###Session 3: 12/7/16  
+Austin vs Matt W  
+Prototype 2 
+
 * Bring explore money on scout and upgrade to $1 
 * Change exploit event to X cost or BRN for draw
 * Change asteroid C to gain $4 take 1 dmg
