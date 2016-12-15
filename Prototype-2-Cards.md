@@ -1,5 +1,3 @@
-Updated for playtest 4
-
 [Locations](#locations)  
 [Strategies](#strategies)  
 [Fleets](#fleets)  
@@ -16,13 +14,13 @@ Updated for playtest 4
 
 >####Cycle Begins
 >1. Players discard all action tokens and draw 2 + number of discarded tokens. 
->2. Players burn for initiative
->3. Cycle effects resolve
+>2. Cycle effects resolve according to previous initiative order?
 
 >####Strategy Phase
 >1. Players choose strategy cards secretly
 >2. Players reveal strategy cards
->3. Reveal effects resolve
+>3. Players burn for initiative
+>4. Reveal effects resolve
 
 >####Action Phase
 >1. Players take action tokens
