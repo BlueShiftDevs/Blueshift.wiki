@@ -13,3 +13,7 @@ Using Arthurian names for Alliance stuff. Currently all military cap ships will 
 Locations with unique card rewards like crew members in FTL (thanks Rev, that's fucking sweet ass)
 
 Board effect cards (space gas, stars, whatever -- good idea but adds complexity, will think over)
+
+Asset fleet (fuck names): If you gain $3 in the maintenance phase from assets, gain 1VP. If you gain $6, gain 2VP.
+
+Suggested cap ship for mining and exploration fleets: Trawler. Same Hull as a mining cap, same control as a scout. Move->$: take one non-installation asset from your current location and place it under the cap ship. If the ship is destroyed while any assets are under it, those assets are trashed. Activate: place an asset from beneath this ship on its current location. And then a weak attack ability.
