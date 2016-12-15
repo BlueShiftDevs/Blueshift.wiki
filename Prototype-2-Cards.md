@@ -1,3 +1,5 @@
+Updated for playtest 4
+
 [Locations](#locations)  
 [Strategies](#strategies)  
 [Fleets](#fleets)  
