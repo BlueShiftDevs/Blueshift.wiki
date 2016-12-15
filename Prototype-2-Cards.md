@@ -21,6 +21,7 @@
 >2. Players reveal strategy cards
 >3. Players burn for initiative
 >4. Reveal effects resolve
+>5. First turn only: players lay out locations
 
 >####Action Phase
 >1. Players take action tokens
