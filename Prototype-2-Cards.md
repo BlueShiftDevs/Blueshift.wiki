@@ -213,7 +213,9 @@ Forms of [Effect]:
 *[Hull 8][Control 1]*  
 > Maneuver -> $2: Increase your distance by 1.  
 > 
-> Explore -> Gain $1. Remove all TKN from this and place 1 TKN on this. 
+> Maneuver -> Remove all TKN from this and place 1 TKN on this.
+>
+> Explore -> Gain $1.  
 >
 > Activate, TKN: Deal 2 DMG.
 
