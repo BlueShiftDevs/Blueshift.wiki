@@ -213,9 +213,9 @@ Forms of [Effect]:
 *[Hull 8][Control 1]*  
 > Maneuver -> $2: Increase your distance by 1.  
 > 
-> Explore -> Gain $1.
+> Explore -> Gain $1. Remove all TKN from this and place 1 TKN on this. 
 >
-> Activate, $1: Use only if you maneuvered here this cycle. Deal 2 DMG.
+> Activate, TKN: Deal 2 DMG.
 
 **Mining Ship**  
 *[Hull 10][Control 1]*  
