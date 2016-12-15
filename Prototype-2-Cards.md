@@ -357,12 +357,19 @@ Forms of [Effect]:
 >  
 >Bring the upgrade online.
 
+**Replenish Event**  
+*[E M][Burn 2]*  
+*[Cost 0]*  
+>Play this when you deplete an Asteroid or Giant.  
+>  
+>Add 2 exploit tokens to the depleted location.
+
 ##Upgrades
 
 **Exploration Upgrade**  
 *[M][Burn 2]*  
 *[Cost 1]*
-> Explore -> Gain $2.  
+> Explore -> Gain $1.  
 >
 > When all locations have been explored, Exploration Upgrade has 1 Control. 
 
