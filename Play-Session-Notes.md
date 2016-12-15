@@ -1,9 +1,22 @@
-###Session 3: 12/7/16  
+###Session 4: 12/14/16  
 Austin vs Matt W  
 Prototype 2 
 
 * Added burn number to strat cards
-* 
+* Enforce no plays on ships in hyperspace
+* Can't increase distance maneuvering out of hyperspace
+* Prototype strategy card that looks at top X cards for assets and puts them in hand/on deck?
+* Attack triggers on upgrades only occur when that ship attacks
+* blew the piss out of matt's defenseless guard ship for like $16 and 3 cards including coolant? is that ok? 
+* weapon D can be $1, off to deal 3 asset damage
+* weapon A can be $3 for the cycle effect
+* cap VP on all non-fleet cards to 3 VP
+* attack asset is pure garbage
+* standard strat deck should be 3/6
+* change shield upgrade to cost $ to bring online
+* change maneuver event to 1 distance and bring the cost down
+* change scout ship to use weapon once per maneuver
+* add armor upgrades?
 
 ###Session 3: 12/7/16  
 Austin vs Matt W  
