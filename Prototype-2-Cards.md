@@ -185,55 +185,88 @@ Forms of [Effect]:
 >
 >You gain initiative next turn.
 
+**NOTE: MOVE THIS INTO PROTOTYPE 3 PROBABLY**  
+**Trade Summit Strategy**  
+*[E, M, M][Cards 2]*  
+>Reveal -> Shuffle any number of **cargo** assets from your discard into your deck.
+
+**Commercialization Strategy**  
+*[A, A, E, E][Cards 1]*  
+>Reveal -> Gain $1 for each asset you control with any amount of $ on it.
+
 ##Fleets
 
 **Control Fleet**  
-*[Strategy 5][Fleet 45]*
->Cycle -> If you control the most locations, place 2 VP on Control Fleet.
+*[Strategy 3/6][Fleet 45]*
+>Cycle -> If you control the most locations, place 1 VP on this.
 >
->Reduce the cost of the first Asset you play each cycle by $1.
+>Reduce the cost of the first asset you play each cycle by $1.
 
-**Expansion Fleet**  
-*[Strategy 5][Fleet 45]*
->Explore -> OFF: Place 2 VP on Expansion Fleet and gain $1.
+**Exploration Fleet**  
+*[Strategy 3/6][Fleet 45]*
+>Explore -> OFF: Gain $2.
 >
->The first time a capital ship would take DMG from a location, $X: Prevent X DMG.
+>Cycle -> If all locations are explored, place 2 VP on this.
+>
+>When a capital ship would take DMG from a location, $X: Prevent X DMG.
+
+**Colonization Fleet**  
+*[Strategy 3/6][Fleet 45]*
+>Explore -> OFF: Draw 2 cards.
+>
+>When this is OFF, reduce the cost of all **installations** by $2.
+>
+>Cycle -> Place 1 VP on an **installation** you control without any VP.
+
+**Deplete Fleet**  
+*[Strategy 3/6][Fleet 45]*
+>Deplete -> OFF: Place 2 VP.
+>
+>Exploit -> BRN, OFF: Gain BRN $.  
 
 ##Capital Ships
 
 **Control Ship**  
 *[Hull 12][Control 2]*  
-> If you control this location, your opponent may not exploit it.
+>If you control this location, your opponent may not exploit it.
 >
-> Activate: If you control this location, play an Asset from your hand, reducing the cost by your control value.
+>Activate: If you control this location, play an Asset from your hand, reducing the cost by your control value.
 >
-> Activate, $1: Deal 1 DMG.  
+>Activate, $1: Deal 1 DMG.  
 
 **Scout Ship**  
 *[Hull 8][Control 1]*  
-> Maneuver -> $2: Increase your distance by 1.  
+>Maneuver -> $2: Increase your distance by 1.  
 > 
-> Maneuver -> Remove all TKN from this and place 1 TKN on this.
+>Maneuver -> Remove all TKN from this and place 1 TKN on this.
 >
-> Explore -> Gain $1.  
+>Explore -> Gain $1.  
 >
-> Activate, TKN: Deal 2 DMG.
+>Activate, TKN: Deal 2 DMG.
 
 **Mining Ship**  
 *[Hull 10][Control 1]*  
-> Cycle -> BRN: If BRN card has an exploit icon, exploit.
+>Cycle -> BRN: If BRN card has an exploit icon, exploit.
 > 
-> Exploit -> Place 1 TKN on Mining Ship.
+>Exploit -> Place 1 TKN on Mining Ship.
 >
-> Activate, TKN: Deal 1 DMG and gain $1.
+>Activate, TKN: Deal 1 DMG and gain $1.  
 
-**Guardian Ship**  
-*[Hull 10][Control 1]*  
->When a friendly Asset at this location takes DMG, you may prevent that DMG and have this take the DMG instead.
+**Construction Ship**  
+*[Hull 14][Control 2]*  
+>Your hand size is increased by 2.
 >
->When a friendly Asset at this location is destroyed, you may deal 2 DMG. 
+>When you deploy an asset here, place 1 TKN on this. 
 >
->Activate, $2: Deal 1 DMG, or 2 DMG to a capital ship. 
+>Activate, X TKN: Deploy an asset. X is the cost of the asset.
+
+**Repair Ship**  
+*[Hull 8][Control 1]*  
+>Cycle -> Remove 1 damage from up to two cards you control here or place 1 TKN on this.
+>
+>Activate, BRN, TKN: Remove BRN damage from a card you control here. 
+>
+>Activate, TKN: Deal 1 DMG, or 2 DMG if the target has no DMG.
 
 ##Assets
 
