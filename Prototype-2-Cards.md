@@ -236,11 +236,11 @@ Forms of [Effect]:
 
 **Scout Ship**  
 *[Hull 8][Control 1]*  
+>Explore -> Gain $1.  
+>
 >Maneuver -> $2: Increase your distance by 1.  
 > 
 >Maneuver -> Remove all TKN from this and place 1 TKN on this.
->
->Explore -> Gain $1.  
 >
 >Activate, TKN: Deal 2 DMG.
 
@@ -329,10 +329,10 @@ Forms of [Effect]:
 
 **Maneuver Event**  
 *[A E][Burn 3]*  
-*[Cost 5]*  
+*[Cost 3]*  
 >When you maneuver, you may play this.  
 >
->Increase your maneuver distance by 2. You may ignore any triggered effects you choose.
+>Increase your maneuver distance by 1. You may ignore any triggered effects you choose.
 
 **Attack Event**  
 *[E M][Burn 1]*  
@@ -411,7 +411,7 @@ Forms of [Effect]:
 *[Cost 2][Hull 3]*
 >Attack -> TKN: Deal 1 DMG.
 >
->Cycle -> $4: Place 4 TKN on Weapon Upgrade A.
+>Cycle -> $2: Place 4 TKN on Weapon Upgrade A.
 
 **Weapon Upgrade B**  
 *[E M][Burn 1]*  
@@ -426,9 +426,11 @@ Forms of [Effect]:
 **Weapon Upgrade D**  
 *[E M][Burn 2]*  
 *[Cost 2][Hull 3]*  
->Activate, $2, OFF: Deal 3 DMG to an asset. 
+>Activate, $1, OFF: Deal 3 DMG to an asset. 
 
 **Shield Upgrade**  
 *[E][Burn 1]*  
 *[Cost 3]*  
->When Shield Upgrade's host or any of the host's attached cards would take DMG, $1, OFF: Prevent up to 3 DMG.
+>When Shield Upgrade's host or any of the host's attached cards would take DMG, OFF: Prevent up to 3 DMG.
+>
+>You must pay $3 as an additional cost to ON this.
