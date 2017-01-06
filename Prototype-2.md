@@ -281,38 +281,38 @@ Forms of [Effect]:
 ##Assets
 
 ####**Damage Asset**  
-*[A E][Burn 2]*  
+*[A E][Burn 2][Max 2]*  
 *[Cost 3][Hull 3][Control 1]*  
 >Arrival -> $1: Deal 1 DMG to arriving ship.  
 >
 >Cycle -> Deal 1 DMG.
 
 ####**Attack Asset**  
-*[A M][Burn 2]*  
+*[A M][Burn 2][Max 2]*  
 *[Cost 4][Hull 5][Control 1]*  
 >Activate, $2, BRN: Deal BRN DMG. 
 
 ####**Repair Asset**  
-*[E M][Burn 1]*  
+*[E M][Burn 1][Max 2]*  
 *[Cost 2][Hull 5]*  
 >Activate, BRN: Remove BRN DMG from a card you control at this location.
 
 ####**! Control Asset**  
-*[A E M][Burn 3]*  
+*[A E M][Burn 3][Max 1]*  
 *[Cost 3][Hull 6][Control 2]*  
 >Only deploy this at asteroid or terrestrial locations.
 >
 >Cycle -> Remove 2 DMG from Control Asset.
 
 ####**^ Tax Asset A**  
-*[A M][Burn 1]*  
+*[A M][Burn 1][Max 3]*  
 *[Cost 1][Hull 4][Control 1]*  
 >Only deploy this at asteroid or terrestrial locations.
 >
 >Cycle -> If you control this location, gain $1.
 
 ####**^ Tax Asset B**  
-*[A E][Burn 2]*  
+*[A E][Burn 2][Max 3]*  
 *[Cost 1][Hull 4][Control 1]*  
 >Only deploy this at asteroid or terrestrial locations.
 >
@@ -321,87 +321,87 @@ Forms of [Effect]:
 ##Crew
 
 ####**! Victory Crew**  
-*[A E M][Burn 2]*  
+*[A E M][Burn 2][Max 1]*  
 *[Cost 3][Control 1]*  
 >Cycle -> If you control this location and it is not depleted, place 1 VP on Victory Crew.
 
 ####**! Gunner Crew**  
-*[A M][Burn 2]*  
+*[A M][Burn 2][Max 1]*  
 *[Cost 2]*  
 >When you would deal DMG to an asset or upgrade, OFF: Increase the DMG by 2.
 
 ####**Engineering Crew**  
-*[E][Burn 1]*  
+*[E][Burn 1][Max 2]*  
 *[Cost 2]*  
 >Cycle -> $1: Remove 1 DMG from this ship or a card attached to this ship.
 
 ##Events
 
 ####**Maneuver Event**  
-*[A E][Burn 3]*  
+*[A E][Burn 3][Max 2]*  
 *[Cost 3]*  
 >When you maneuver, you may play this.  
 >
 >Increase your maneuver distance by 1. You may ignore any triggered effects you choose.
 
 ####**Attack Event**  
-*[E M][Burn 1]*  
+*[E M][Burn 1][Max 2]*  
 *[Cost 2]*  
 >When you deal any amount of DMG, you may play this.  
 >
 >Your opponent discards two random cards.
 
 ####**Exploit Event**  
-*[A E][Burn 1]*  
+*[A E][Burn 1][Max 2]*  
 *[Cost 2]*  
 >When you exploit, you may play this.
 >
 >Draw a card for each $ you gain.
 
 ####**Deplete Event**  
-*[E M][Burn 2]*  
+*[E M][Burn 2][Max 2]*  
 *[Cost 0]* 
 >When your opponent depletes a location, you may play this.
 >
 >Gain $7 and remove 1 VP from your fleet.
 
 ####**Burn Event**  
-*[A M][Burn 3]*  
+*[A M][Burn 3][Max 2]*  
 *[Cost 0]*  
 >When you burn, you may play this.
 >
 >Place the card you burned into your hand after resolving the effect that burned it.
 
 ####**Victory Event**  
-*[A E M][Burn 3]*  
+*[A E M][Burn 3][Max 2]*  
 *[Cost 3]*  
 >When you destroy an Asset your opponent controls, you may play this.
 > 
 >Gain 1 VP and draw a card.
 
 ####**Defense Event**  
-*[M][Burn 1]*  
+*[M][Burn 1][Max 2]*  
 *[Cost 4]*  
 >When a capital ship would take DMG, you may play this.
 >
 >BRN: Prevent up to BRN DMG. You may maneuver the ship to an adjacent explored location.
 
 ####**Repair Event**  
-*[A E][Burn 3]*  
+*[A E][Burn 3][Max 2]*  
 *[Cost 4]*  
 >When the deployment phase begins, you may play this.
 >
 >BRN, BRN: Remove BRN DMG shared among any cards you control.
 
 ####**Coolant Event**  
-*[A][Burn 1]*  
+*[A][Burn 1][Max 2]*  
 *[Cost 0]*  
 >After you take an upgrade offline, you may play this.  
 >  
 >Bring the upgrade online.
 
 ####**Replenish Event**  
-*[E M][Burn 2]*  
+*[E M][Burn 2][Max 2]*  
 *[Cost 0]*  
 >Play this when you deplete an Asteroid or Giant.  
 >  
@@ -410,36 +410,36 @@ Forms of [Effect]:
 ##Upgrades
 
 ####**Exploration Upgrade**  
-*[M][Burn 2]*  
+*[M][Burn 2][Max 2]*  
 *[Cost 1]*
 > Explore -> Gain $1.  
 >
 > When all locations have been explored, Exploration Upgrade has 1 Control. 
 
 ####**Weapon Upgrade A**  
-*[A E][Burn 3]*  
+*[A E][Burn 3][Max 2]*  
 *[Cost 2][Hull 3]*
 >Attack -> TKN: Deal 1 DMG.
 >
 >Cycle -> $2: Place 4 TKN on Weapon Upgrade A.
 
 ####**Weapon Upgrade B**  
-*[E M][Burn 1]*  
+*[E M][Burn 1][Max 2]*  
 *[Cost 1][Hull 2]*  
 >Attack -> $3, OFF: Deal 2 DMG.
 
 ####**Weapon Upgrade C**  
-*[A M][Burn 3]*  
+*[A M][Burn 3][Max 2]*  
 *[Cost 2][Hull 4]*  
 >Activate, BRN, OFF: Deal BRN DMG. 
 
 ####**Weapon Upgrade D**  
-*[E M][Burn 2]*  
+*[E M][Burn 2][Max 2]*  
 *[Cost 2][Hull 3]*  
 >Activate, $1, OFF: Deal 3 DMG to an asset. 
 
 ####**Shield Upgrade**  
-*[E][Burn 1]*  
+*[E][Burn 1][Max 2]*  
 *[Cost 3]*  
 >When Shield Upgrade's host or any of the host's attached cards would take DMG, OFF: Prevent up to 3 DMG.
 >
@@ -464,26 +464,27 @@ STRATEGIES
 
 ASSETS (9)  
 1x [Control Asset](#control-asset)  
+2x [Damage Asset](#damage-asset)  
 3x [Tax Asset A](#tax-asset-a)  
 3x [Tax Asset B](#tax-asset-b)   
-2x [Damage Asset](#damage-asset)  
 
-CREW (4)  
+CREW (3)  
+2x [Engineering Crew](#engineering-crew)  
 1x [Victory Crew](#victory-crew)  
-3x [Engineering Crew](#engineering-crew)  
 
-EVENTS (7)  
-1x [Maneuver Event](#maneuver-event)  
+EVENTS (8)  
 2x [Attack Event](#attack-event)  
-2x [Repair Event](#repair-event)  
 2x [Coolant Event](#coolant-event)  
+2x [Maneuver Event](#maneuver-event)  
+2x [Repair Event](#repair-event)  
+
 
 UPGRADES (10)  
 2x [Exploration Upgrade](#exploration-upgrade)   
+2x [Shield Upgrade](#shield-upgrade)  
 2x [Weapon Upgrade A](#weapon-upgrade-a)  
 2x [Weapon Upgrade B](#weapon-upgrade-b)  
 2x [Weapon Upgrade C](#weapon-upgrade-c)  
-2x [Shield Upgrade](#shield-upgrade)  
 
 LOCATIONS  
 [Planet A](#planet-a)  
