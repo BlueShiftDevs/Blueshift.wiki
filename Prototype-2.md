@@ -449,45 +449,48 @@ Forms of [Effect]:
 ##Decklists
 
 ####Control Deck
-**[Control Fleet](control-fleet)**  
-**[Guardian Ship](guardian-ship)**  
-**[Control Ship](control-ship)**  
-**[Scout Ship](scout-ship)**  
+**[Control Fleet](#control-fleet)**  
+**[Guardian Ship](#guardian-ship)**  
+**[Control Ship](#control-ship)**  
+**[Scout Ship](#scout-ship)**  
 
-STRATEGIES
+STRATEGIES  
 
-ASSETS
+ASSETS  
 
-CREW
+CREW  
 
-EVENTS
+EVENTS  
 
-UPGRADES
+UPGRADES  
 
-LOCATIONS
-[Planet A](planet-a)  
-[Planet B](planet-b)  
-[Planet C](planet-c)  
-[Gas Giant A](gas-giant-a)  
-[Anomaly A](anomaly-a)  
+LOCATIONS  
+[Planet A](#planet-a)  
+[Planet B](#planet-b)  
+[Planet C](#planet-c)  
+[Gas Giant A](#gas-giant-a)  
+[Anomaly A](#anomaly-a)  
 
-####Mining Deck
+####Mining Deck  
 **[Deplete Fleet](#deplete-fleet)**  
-**[Mining Ship](mining-ship)**  
-**[Construction Ship](construction-ship)**  
-**[Repair Ship](repair-ship)**  
+**[Mining Ship](#mining-ship)**  
+**[Construction Ship](#construction-ship)**  
+**[Repair Ship](#repair-ship)**  
 
-STRATEGIES
+STRATEGIES  
 
-ASSETS
+ASSETS  
 
-CREW
+CREW  
 
-EVENTS
+EVENTS  
 
-UPGRADES
+UPGRADES  
 
-LOCATIONS
-[Asteroid A](asteroid-a)  
-[Asteroid A](asteroid-a)  
-[Asteroid A](asteroid-a)  
+LOCATIONS  
+[Asteroid A](#asteroid-a)  
+[Asteroid B](#asteroid-b)  
+[Asteroid C](#asteroid-c)  
+[Gas Giant B](#gas-giant-b)  
+[Gas Giant C](#gas-giant-c)  
+ 
