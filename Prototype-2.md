@@ -1,3 +1,4 @@
+##Cards
 [Locations](#locations)  
 [Strategies](#strategies)  
 [Fleets](#fleets)  
@@ -6,6 +7,11 @@
 [Crew](#crew)  
 [Events](#events)  
 [Upgrades](#upgrades)  
+
+##Rules
+[New Timing Structure](#new-timing-structure)  
+[New Text Block Templates](#new-text-block-templates)  
+[Abbreviations](#abbreviations)
 
 ***
 
