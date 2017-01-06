@@ -445,10 +445,10 @@ Forms of [Effect]:
 >
 >You must pay $3 as an additional cost to ON this.
 
-
+***
 ##Decklists
 
-####Control Deck
+###Control Deck
 [Control Fleet](#control-fleet)   
 [Control Ship](#control-ship)  
 [Guardian Ship](#guardian-ship)  
@@ -463,6 +463,8 @@ STRATEGIES
 [War Room Strategy](#war-room-strategy)  
 
 ASSETS  
+3x [Tax Asset A](#tax-asset-a)  
+
 
 CREW  
 
@@ -477,7 +479,7 @@ LOCATIONS
 [Gas Giant A](#gas-giant-a)  
 [Anomaly A](#anomaly-a)  
 
-####Mining Deck  
+###Mining Deck  
 [Deplete Fleet](#deplete-fleet)  
 [Mining Ship](#mining-ship)  
 [Construction Ship](#construction-ship)  
