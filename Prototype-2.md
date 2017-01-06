@@ -449,10 +449,10 @@ Forms of [Effect]:
 ##Decklists
 
 ####Control Deck
-**Control Fleet**  
-**Guardian Ship**  
-**Control Ship**  
-**Scout Ship**  
+**[Control Fleet](control-fleet)**  
+**[Guardian Ship](guardian-ship)**  
+**[Control Ship](control-ship)**  
+**[Scout Ship](scout-ship)**  
 
 STRATEGIES
 
@@ -465,13 +465,17 @@ EVENTS
 UPGRADES
 
 LOCATIONS
-
+[Planet A](planet-a)  
+[Planet B](planet-b)  
+[Planet C](planet-c)  
+[Gas Giant A](gas-giant-a)  
+[Anomaly A](anomaly-a)  
 
 ####Mining Deck
 **[Deplete Fleet](#deplete-fleet)**  
-**Mining Ship**  
-**Construction Ship**  
-**Repair Ship**  
+**[Mining Ship](mining-ship)**  
+**[Construction Ship](construction-ship)**  
+**[Repair Ship](repair-ship)**  
 
 STRATEGIES
 
@@ -484,3 +488,6 @@ EVENTS
 UPGRADES
 
 LOCATIONS
+[Asteroid A](asteroid-a)  
+[Asteroid A](asteroid-a)  
+[Asteroid A](asteroid-a)  
