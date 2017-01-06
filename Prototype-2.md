@@ -14,7 +14,7 @@
 [Upgrades](#upgrades)  
 
 ##Decklists
-[Control Deck](#control-deck)
+[Control Deck](#control-deck)  
 [Mining Deck](#mining-deck)
 
 ***
@@ -449,5 +449,38 @@ Forms of [Effect]:
 ##Decklists
 
 ####Control Deck
+**Control Fleet**  
+**Guardian Ship**  
+**Control Ship**  
+**Scout Ship**  
+
+STRATEGIES
+
+ASSETS
+
+CREW
+
+EVENTS
+
+UPGRADES
+
+LOCATIONS
+
 
 ####Mining Deck
+**[Deplete Fleet](#deplete-fleet)**  
+**Mining Ship**  
+**Construction Ship**  
+**Repair Ship**  
+
+STRATEGIES
+
+ASSETS
+
+CREW
+
+EVENTS
+
+UPGRADES
+
+LOCATIONS
