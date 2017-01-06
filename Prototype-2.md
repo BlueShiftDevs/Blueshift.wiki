@@ -1,3 +1,8 @@
+##Rules
+[New Timing Structure](#new-timing-structure)  
+[New Text Block Templates](#new-text-block-templates)  
+[Abbreviations](#abbreviations)
+
 ##Cards
 [Locations](#locations)  
 [Strategies](#strategies)  
@@ -8,10 +13,9 @@
 [Events](#events)  
 [Upgrades](#upgrades)  
 
-##Rules
-[New Timing Structure](#new-timing-structure)  
-[New Text Block Templates](#new-text-block-templates)  
-[Abbreviations](#abbreviations)
+##Decklists
+[Control Deck](#control-deck)
+[Mining Deck](#mining-deck)
 
 ***
 
@@ -440,3 +444,10 @@ Forms of [Effect]:
 >When Shield Upgrade's host or any of the host's attached cards would take DMG, OFF: Prevent up to 3 DMG.
 >
 >You must pay $3 as an additional cost to ON this.
+
+
+##Decklists
+
+####Control Deck
+
+####Mining Deck
