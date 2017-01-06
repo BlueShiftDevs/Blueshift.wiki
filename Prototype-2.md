@@ -449,16 +449,17 @@ Forms of [Effect]:
 ##Decklists
 
 ####Control Deck
-**[Control Fleet](#control-fleet)**  
-**[Guardian Ship](#guardian-ship)**  
-**[Control Ship](#control-ship)**  
-**[Scout Ship](#scout-ship)**  
+[Control Fleet](#control-fleet)   
+[Control Ship](#control-ship)  
+[Guardian Ship](#guardian-ship)  
+[Scout Ship](#scout-ship)  
 
 STRATEGIES  
+[Assault Strategy](#assault-strategy)  
+[Maneuver Strategy](#maneuver-strategy)  
 [Recruit Strategy](#recruit-strategy)  
 [Refit Strategy](#refit-strategy)  
 [Repair Strategy](#repair-strategy)  
-[Assault Strategy](#assault-strategy)  
 [War Room Strategy](#war-room-strategy)  
 
 ASSETS  
@@ -477,10 +478,10 @@ LOCATIONS
 [Anomaly A](#anomaly-a)  
 
 ####Mining Deck  
-**[Deplete Fleet](#deplete-fleet)**  
-**[Mining Ship](#mining-ship)**  
-**[Construction Ship](#construction-ship)**  
-**[Repair Ship](#repair-ship)**  
+[Deplete Fleet](#deplete-fleet)  
+[Mining Ship](#mining-ship)  
+[Construction Ship](#construction-ship)  
+[Repair Ship](#repair-ship)  
 
 STRATEGIES  
 
