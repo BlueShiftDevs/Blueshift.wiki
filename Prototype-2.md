@@ -83,61 +83,61 @@ Forms of [Effect]:
 
 ##Locations  
 
-**Asteroid A**  
+####**Asteroid A**  
 *[Exploit 3][Control 1]*  
 >Explore -> The exploring ship may take 1 DMG. If it does, gain $2.
 >
 >Exploit: Gain $3.
 
-**Asteroid B**  
+####**Asteroid B**  
 *[Exploit 3][Control 1]*  
 >Explore -> The exploring ship may take 1 DMG. If it does, draw a card.
 >
 >Exploit: Gain $2 and remove 1 DMG from a card you control at this location.
 
-**Asteroid C**  
+####**Asteroid C**  
 *[Exploit 2][Control 1]*  
 >Arrive -> Arriving ship takes 1 DMG.
 >
 >Exploit: Gain $4.
 
-**Planet A**  
+####**Planet A**  
 *[Exploit 5][Control 3]*  
 >Exploit: Gain $1 and draw 1 card.  
 >
 >Cycle -> If you control this location and it is depleted, place 1 VP on your fleet.  
 
-**Planet B**  
+####**Planet B**  
 *[Exploit 4][Control 2]*  
 >Exploit: Gain $2.  
 >
 >Cycle -> If you control this location, gain $1.
 
-**Planet C**  
+####**Planet C**  
 *[Exploit 4][Control 2]*  
 >Explore -> Draw 1 card, or return a card from your discard to your hand.
 >
 >Exploit: Gain $2. If you control this location, you may choose not to remove an exploit counter.
 
-**Gas Giant A**  
+####**Gas Giant A**  
 *[Exploit 5][Control 1]*  
 >Exploit, $2: Gain $5. If you have less than 3 control here, the exploiting ship takes 1 DMG.
 >
 >Deplete -> Draw three cards.
 
-**Gas Giant B**  
+####**Gas Giant B**  
 *[Exploit 5][Control 1]*  
 >Exploit, $3: Gain $5. Draw a card.  
 >
 >Deplete -> Gain $4.
 
-**Gas Giant C**  
+####**Gas Giant C**  
 *[Exploit 5][Control 2]*  
 >Depart -> Departing ship takes 2 DMG.
 >
 >Exploit, $4: Gain $5. Draw two cards and discard a card.
 
-**Anomaly A**  
+####**Anomaly A**  
 *[Exploit 1][Control 4]*  
 >You may only exploit this location if you control it.  
 >
@@ -145,7 +145,7 @@ Forms of [Effect]:
 >
 >Exploit: Place 3 VP on the ship that exploited. Draw two cards.
 
-**Anomaly B**  
+####**Anomaly B**  
 *[Exploit 1][Control -]*  
 >Anomaly B can only be exploited by capital ships that started the cycle here.  
 >
@@ -153,7 +153,7 @@ Forms of [Effect]:
 >
 >Exploit: Place 2 VP on the ship that exploited. Draw two cards.
 
-**Anomaly C**  
+####**Anomaly C**  
 *[Exploit 3][Control 1]*  
 >While you control this and it is not depleted, your hand size is increased by 3.
 >
@@ -163,56 +163,56 @@ Forms of [Effect]:
 
 ##Strategies
 
-**Recruit Strategy**  
+####**Recruit Strategy**  
 *[A, E, M][Cards 2][BRN 2]*  
 >Reveal -> Search your fleet deck for a Crew card and place it in your hand.
 
-**Assault Strategy**  
+####**Assault Strategy**  
 *[A, A, A, M][Cards 1][BRN 2]*  
 >Whenever you destroy an Asset controlled by your opponent, gain $2.
 
-**Deplete Strategy**  
+####**Deplete Strategy**  
 *[A, E, E, M][Cards 1][BRN]*  
 >Whenever you deplete a location this cycle, draw 2 cards.
 
-**Refit Strategy**  
+####**Refit Strategy**  
 *[A, M, M][Cards 2][BRN 1]*  
 >Reveal -> Play up to two Upgrades from your hand and/or discard, paying all costs.
 
-**Repair Strategy**  
+####**Repair Strategy**  
 *[A, E, E][Cards 2][BRN 1]*  
 >Reveal -> BRN, BRN: Remove BRN DMG shared among any capital ships you control.
 
-**Maneuver Strategy**  
+####**Maneuver Strategy**  
 *[A, E][Cards 1][BRN 3]*  
 >You may not maneuver to unexplored locations this cycle.
 >
 >Reveal ->  You may maneuver each capital ship you control that is not in hyperspace.  
 
-**War Room Strategy**  
+####**War Room Strategy**  
 *[A, E, M]*  
 >Reveal -> Draw 3 cards.
 >
 >You gain initiative next turn.
 
 **NOTE: MOVE THIS INTO PROTOTYPE 3 PROBABLY**  
-**Trade Summit Strategy**  
+####**Trade Summit Strategy**  
 *[E, M, M][Cards 2]*  
 >Reveal -> Shuffle any number of **cargo** assets from your discard into your deck.
 
-**Commercialization Strategy**  
+####**Commercialization Strategy**  
 *[A, A, E, E][Cards 1]*  
 >Reveal -> Gain $1 for each asset you control with any amount of $ on it.
 
 ##Fleets
 
-**Control Fleet**  
+####**Control Fleet**  
 *[Strategy 3/6][Fleet 45]*
 >Cycle -> If you control the most locations, place 1 VP on this.
 >
 >Reduce the cost of the first asset you play each cycle by $1.
 
-**Exploration Fleet**  
+####**Exploration Fleet**  
 *[Strategy 3/6][Fleet 45]*
 >Explore -> OFF: Gain $2.
 >
@@ -220,7 +220,7 @@ Forms of [Effect]:
 >
 >When a capital ship would take DMG from a location, $X: Prevent X DMG.
 
-**Colonization Fleet**  
+####**Colonization Fleet**  
 *[Strategy 3/6][Fleet 45]*
 >Explore -> OFF: Draw 2 cards.
 >
@@ -228,7 +228,7 @@ Forms of [Effect]:
 >
 >Cycle -> Place 1 VP on an **installation** you control without any VP.
 
-#####**Deplete Fleet**  
+####**Deplete Fleet**  
 *[Strategy 3/6][Fleet 45]*
 >Deplete -> OFF: Place 2 VP.
 >
@@ -236,7 +236,7 @@ Forms of [Effect]:
 
 ##Capital Ships
 
-**Control Ship**  
+####**Control Ship**  
 *[Hull 12][Control 2]*  
 >If you control this location, your opponent may not exploit it.
 >
@@ -244,7 +244,7 @@ Forms of [Effect]:
 >
 >Activate, $1: Deal 1 DMG.  
 
-**Scout Ship**  
+####**Scout Ship**  
 *[Hull 8][Control 1]*  
 >Explore -> Gain $1.  
 >
@@ -254,7 +254,7 @@ Forms of [Effect]:
 >
 >Activate, TKN: Deal 2 DMG.
 
-**Mining Ship**  
+####**Mining Ship**  
 *[Hull 10][Control 1]*  
 >Cycle -> BRN: If BRN card has an exploit icon, exploit.
 > 
@@ -262,7 +262,7 @@ Forms of [Effect]:
 >
 >Activate, TKN: Deal 1 DMG and gain $1.  
 
-**Construction Ship**  
+####**Construction Ship**  
 *[Hull 14][Control 2]*  
 >Your hand size is increased by 2.
 >
@@ -270,7 +270,7 @@ Forms of [Effect]:
 >
 >Activate, X TKN: Deploy an asset. X is the cost of the asset.
 
-**Repair Ship**  
+####**Repair Ship**  
 *[Hull 8][Control 1]*  
 >Cycle -> Remove 1 damage from up to two cards you control here or place 1 TKN on this.
 >
@@ -280,38 +280,38 @@ Forms of [Effect]:
 
 ##Assets
 
-**Damage Asset**  
+####**Damage Asset**  
 *[A E][Burn 2]*  
 *[Cost 3][Hull 3][Control 1]*  
 >Arrival -> $1: Deal 1 DMG to arriving ship.  
 >
 >Cycle -> Deal 1 DMG.
 
-**Attack Asset**  
+####**Attack Asset**  
 *[A M][Burn 2]*  
 *[Cost 4][Hull 5][Control 1]*  
 >Activate, $2, BRN: Deal BRN DMG. 
 
-**Repair Asset**  
+####**Repair Asset**  
 *[E M][Burn 1]*  
 *[Cost 2][Hull 5]*  
 >Activate, BRN: Remove BRN DMG from a card you control at this location.
 
-**! Control Asset**  
+####**! Control Asset**  
 *[A E M][Burn 3]*  
 *[Cost 3][Hull 6][Control 2]*  
 >Only deploy this at asteroid or terrestrial locations.
 >
 >Cycle -> Remove 2 DMG from Control Asset.
 
-**^ Tax Asset A**  
+####**^ Tax Asset A**  
 *[A M][Burn 1]*  
 *[Cost 1][Hull 4][Control 1]*  
 >Only deploy this at asteroid or terrestrial locations.
 >
 >Cycle -> If you control this location, gain $1.
 
-**^ Tax Asset B**  
+####**^ Tax Asset B**  
 *[A E][Burn 2]*  
 *[Cost 1][Hull 4][Control 1]*  
 >Only deploy this at asteroid or terrestrial locations.
@@ -320,87 +320,87 @@ Forms of [Effect]:
 
 ##Crew
 
-**! Victory Crew**  
+####**! Victory Crew**  
 *[A E M][Burn 2]*  
 *[Cost 3][Control 1]*  
 >Cycle -> If you control this location and it is not depleted, place 1 VP on Victory Crew.
 
-**! Gunner Crew**  
+####**! Gunner Crew**  
 *[A M][Burn 2]*  
 *[Cost 2]*  
 >When you would deal DMG to an asset or upgrade, OFF: Increase the DMG by 2.
 
-**Engineering Crew**  
+####**Engineering Crew**  
 *[E][Burn 1]*  
 *[Cost 2]*  
 >Cycle -> $1: Remove 1 DMG from this ship or a card attached to this ship.
 
 ##Events
 
-**Maneuver Event**  
+####**Maneuver Event**  
 *[A E][Burn 3]*  
 *[Cost 3]*  
 >When you maneuver, you may play this.  
 >
 >Increase your maneuver distance by 1. You may ignore any triggered effects you choose.
 
-**Attack Event**  
+####**Attack Event**  
 *[E M][Burn 1]*  
 *[Cost 2]*  
 >When you deal any amount of DMG, you may play this.  
 >
 >Your opponent discards two random cards.
 
-**Exploit Event**  
+####**Exploit Event**  
 *[A E][Burn 1]*  
 *[Cost 2]*  
 >When you exploit, you may play this.
 >
 >Draw a card for each $ you gain.
 
-**Deplete Event**  
+####**Deplete Event**  
 *[E M][Burn 2]*  
 *[Cost 0]* 
 >When your opponent depletes a location, you may play this.
 >
 >Gain $7 and remove 1 VP from your fleet.
 
-**Burn Event**  
+####**Burn Event**  
 *[A M][Burn 3]*  
 *[Cost 0]*  
 >When you burn, you may play this.
 >
 >Place the card you burned into your hand after resolving the effect that burned it.
 
-**Victory Event**  
+####**Victory Event**  
 *[A E M][Burn 3]*  
 *[Cost 3]*  
 >When you destroy an Asset your opponent controls, you may play this.
 > 
 >Gain 1 VP and draw a card.
 
-**Defense Event**  
+####**Defense Event**  
 *[M][Burn 1]*  
 *[Cost 4]*  
 >When a capital ship would take DMG, you may play this.
 >
 >BRN: Prevent up to BRN DMG. You may maneuver the ship to an adjacent explored location.
 
-**Repair Event**  
+####**Repair Event**  
 *[A E][Burn 3]*  
 *[Cost 4]*  
 >When the deployment phase begins, you may play this.
 >
 >BRN, BRN: Remove BRN DMG shared among any cards you control.
 
-**Coolant Event**  
+####**Coolant Event**  
 *[A][Burn 1]*  
 *[Cost 0]*  
 >After you take an upgrade offline, you may play this.  
 >  
 >Bring the upgrade online.
 
-**Replenish Event**  
+####**Replenish Event**  
 *[E M][Burn 2]*  
 *[Cost 0]*  
 >Play this when you deplete an Asteroid or Giant.  
@@ -409,36 +409,36 @@ Forms of [Effect]:
 
 ##Upgrades
 
-**Exploration Upgrade**  
+####**Exploration Upgrade**  
 *[M][Burn 2]*  
 *[Cost 1]*
 > Explore -> Gain $1.  
 >
 > When all locations have been explored, Exploration Upgrade has 1 Control. 
 
-**Weapon Upgrade A**  
+####**Weapon Upgrade A**  
 *[A E][Burn 3]*  
 *[Cost 2][Hull 3]*
 >Attack -> TKN: Deal 1 DMG.
 >
 >Cycle -> $2: Place 4 TKN on Weapon Upgrade A.
 
-**Weapon Upgrade B**  
+####**Weapon Upgrade B**  
 *[E M][Burn 1]*  
 *[Cost 1][Hull 2]*  
 >Attack -> $3, OFF: Deal 2 DMG.
 
-**Weapon Upgrade C**  
+####**Weapon Upgrade C**  
 *[A M][Burn 3]*  
 *[Cost 2][Hull 4]*  
 >Activate, BRN, OFF: Deal BRN DMG. 
 
-**Weapon Upgrade D**  
+####**Weapon Upgrade D**  
 *[E M][Burn 2]*  
 *[Cost 2][Hull 3]*  
 >Activate, $1, OFF: Deal 3 DMG to an asset. 
 
-**Shield Upgrade**  
+####**Shield Upgrade**  
 *[E][Burn 1]*  
 *[Cost 3]*  
 >When Shield Upgrade's host or any of the host's attached cards would take DMG, OFF: Prevent up to 3 DMG.
