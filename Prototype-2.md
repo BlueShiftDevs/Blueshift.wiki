@@ -455,6 +455,11 @@ Forms of [Effect]:
 **[Scout Ship](#scout-ship)**  
 
 STRATEGIES  
+[Recruit Strategy](#recruit-strategy)  
+[Refit Strategy](#refit-strategy)  
+[Repair Strategy](#repair-strategy)  
+[Assault Strategy](#assault-strategy)  
+[War Room Strategy](#war-room-strategy)  
 
 ASSETS  
 
