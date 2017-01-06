@@ -228,7 +228,7 @@ Forms of [Effect]:
 >
 >Cycle -> Place 1 VP on an **installation** you control without any VP.
 
-**Deplete Fleet**  
+#####**Deplete Fleet**  
 *[Strategy 3/6][Fleet 45]*
 >Deplete -> OFF: Place 2 VP.
 >
