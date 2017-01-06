@@ -462,15 +462,28 @@ STRATEGIES
 [Repair Strategy](#repair-strategy)  
 [War Room Strategy](#war-room-strategy)  
 
-ASSETS  
+ASSETS (9)  
+1x [Control Asset](#control-asset)  
 3x [Tax Asset A](#tax-asset-a)  
+3x [Tax Asset B](#tax-asset-b)   
+2x [Damage Asset](#damage-asset)  
 
+CREW (4)  
+1x [Victory Crew](#victory-crew)  
+3x [Engineering Crew](#engineering-crew)  
 
-CREW  
+EVENTS (6) 
+1x [Maneuver Event](#maneuver-event)  
+2x [Attack Event](#attack-event)  
+2x [Repair Event](#repair-event)  
+2x [Coolant Event](#coolant-event)  
 
-EVENTS  
-
-UPGRADES  
+UPGRADES (10)
+2x [Exploration Upgrade](#exploration-upgrade)   
+2x [Weapon Upgrade A](#weapon-upgrade-a)  
+2x [Weapon Upgrade B](#weapon-upgrade-b)  
+2x [Weapon Upgrade C](#weapon-upgrade-c)  
+2x [Shield Upgrade](#shield-upgrade)  
 
 LOCATIONS  
 [Planet A](#planet-a)  
