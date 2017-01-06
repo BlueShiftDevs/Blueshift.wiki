@@ -448,50 +448,69 @@ Forms of [Effect]:
 ***
 ##Decklists
 
-###Control Deck
+<table>
+<th colspan="3">Control Deck</th>
+<tr>
+<td style="vertical-align:top">
+FLEET (1)  
 [Control Fleet](#control-fleet)   
+</td>
+<td colspan="2" style="vertical-align:top">
+SHIPS (3)  
 [Control Ship](#control-ship)  
 [Guardian Ship](#guardian-ship)  
 [Scout Ship](#scout-ship)  
-
-STRATEGIES  
+</td>
+</tr>
+<tr>
+<td style="vertical-align:top">
+STRATEGIES (6)  
 [Assault Strategy](#assault-strategy)  
 [Maneuver Strategy](#maneuver-strategy)  
 [Recruit Strategy](#recruit-strategy)  
 [Refit Strategy](#refit-strategy)  
 [Repair Strategy](#repair-strategy)  
 [War Room Strategy](#war-room-strategy)  
-
+</td>
+<td style="vertical-align:top">
 ASSETS (9)  
 1x [Control Asset](#control-asset)  
 2x [Damage Asset](#damage-asset)  
 3x [Tax Asset A](#tax-asset-a)  
-3x [Tax Asset B](#tax-asset-b)   
-
-CREW (3)  
-2x [Engineering Crew](#engineering-crew)  
-1x [Victory Crew](#victory-crew)  
-
+3x [Tax Asset B](#tax-asset-b)  
+</td>
+<td style="vertical-align:top">
 EVENTS (8)  
 2x [Attack Event](#attack-event)  
 2x [Coolant Event](#coolant-event)  
 2x [Maneuver Event](#maneuver-event)  
 2x [Repair Event](#repair-event)  
-
-
+</td>
+</tr>
+<tr>
+<td style="vertical-align:top">
+LOCATIONS (5)  
+[Planet A](#planet-a)  
+[Planet B](#planet-b)  
+[Planet C](#planet-c)  
+[Gas Giant A](#gas-giant-a)  
+[Anomaly A](#anomaly-a)  
+</td>
+<td style="vertical-align:top">
+CREW (3)  
+2x [Engineering Crew](#engineering-crew)  
+1x [Victory Crew](#victory-crew)  
+</td>
+<td style="vertical-align:top">
 UPGRADES (10)  
 2x [Exploration Upgrade](#exploration-upgrade)   
 2x [Shield Upgrade](#shield-upgrade)  
 2x [Weapon Upgrade A](#weapon-upgrade-a)  
 2x [Weapon Upgrade B](#weapon-upgrade-b)  
 2x [Weapon Upgrade C](#weapon-upgrade-c)  
-
-LOCATIONS  
-[Planet A](#planet-a)  
-[Planet B](#planet-b)  
-[Planet C](#planet-c)  
-[Gas Giant A](#gas-giant-a)  
-[Anomaly A](#anomaly-a)  
+</td>
+</tr>
+<table>
 
 ###Mining Deck  
 [Deplete Fleet](#deplete-fleet)  
