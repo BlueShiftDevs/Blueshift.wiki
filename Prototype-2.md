@@ -537,18 +537,18 @@ LOCATIONS
  
 
 PLACEHOLDER
-Mining Event: X -> Draw cards
-Mining Event: X -> If this is your third exploit, gain extra?
-Hasty Construction: Deploy an Asset with a printed hull value of 2 or more, reducing the cost by 2. Place one damage on it. --?? What makes sense with the new event rules?
-Palladium Rush: Maneuver up to two times. Your final Maneuver must be to an unexplored location. If it is an asteroid, Exploit.
+Mining Event: X -> Draw cards. 
+Mining Event: X -> If this is your third exploit, gain extra?  
+Hasty Construction: Deploy an Asset with a printed hull value of 2 or more, reducing the cost by 2. Place one damage on it. --?? What makes sense with the new event rules?  
+Palladium Rush: Maneuver up to two times. Your final Maneuver must be to an unexplored location. If it is an asteroid, Exploit.  
 
-Solar Collector: Verrrry cheap, cycle -> 
-Magnetic Rake mining asset: See generic mining asset?
-Control mining asset: Place $2 here, +$2 if control
-Generic mining asset: Place $3 here, asteroid/terr only
+Solar Collector: Verrrry cheap, cycle ->   
+Magnetic Rake mining asset: See generic mining asset?  
+Control mining asset: Place $2 here, +$2 if control. 
+Generic mining asset: Place $3 here, asteroid/terr only. 
 
-Trading post: Station (Installation?) Cycle -> Play cargo from graveyard
+Trading post: Station (Installation?) Cycle -> Play cargo from graveyard. 
 
-Atmospheric Siphon: Activate - Only use at a gas giant, double exploit, self destruct upgrade maybeeeee
-Mining laser: Activate - X, shuffle one card from discard into deck -- seems worthless; Activate - Burn, deal burn?
-Tractor beam: Activate - Take resources from an asset at this location
+Atmospheric Siphon: Activate - Only use at a gas giant, double exploit, self destruct upgrade maybeeeee. 
+Mining laser: Activate - X, shuffle one card from discard into deck -- seems worthless; Activate - Burn, deal burn?  
+Tractor beam: Activate - Take resources from an asset at this location. 
