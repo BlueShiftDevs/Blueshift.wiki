@@ -608,7 +608,6 @@ LOCATIONS
 
 PLACEHOLDER. 
 Hasty Construction: Deploy an Asset with a printed hull value of 2 or more, reducing the cost by 2. Place one damage on it. --?? What makes sense with the new event rules?  
-Palladium Rush: Maneuver up to two times. Your final Maneuver must be to an unexplored location. If it is an asteroid, Exploit.  
 
 Solar Collector: Verrrry cheap, cycle ->   
 Magnetic Rake mining asset: See generic mining asset?  
