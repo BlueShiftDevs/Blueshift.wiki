@@ -536,8 +536,8 @@ LOCATIONS
 [Gas Giant C](#gas-giant-c)  
  
 
-PLACEHOLDER
-Mining Event: X -> Draw cards. 
+PLACEHOLDER. 
+Mining Event: X -> Draw cards.   
 Mining Event: X -> If this is your third exploit, gain extra?  
 Hasty Construction: Deploy an Asset with a printed hull value of 2 or more, reducing the cost by 2. Place one damage on it. --?? What makes sense with the new event rules?  
 Palladium Rush: Maneuver up to two times. Your final Maneuver must be to an unexplored location. If it is an asteroid, Exploit.  
