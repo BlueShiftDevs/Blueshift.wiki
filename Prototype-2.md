@@ -318,12 +318,48 @@ Forms of [Effect]:
 >
 >Cycle -> If you control this location and it is not depleted, gain $2.
 
+####**^ Exploit Asset A**  
+*[E M][Burn 2][Max 2]*  
+*[Cost 1][Hull 3]*  
+>Giant only.  
+>
+>Exploit -> Place the removed exploit token on this.  
+>
+>When this has 2 exploit tokens on it, it is worth 1 VP.
+
+###**Mining Asset**  
+*[A, E][Burn 1][Max 2]*  
+*[Cost 2][Hull 4]*  
+>Cargo 10.  
+>
+>Activate, OFF, $2: Exploit and store $5 or draw two cards.
+
+###**Cargo Asset A**  
+*[A, M][Burn 1][Max 2]*  
+*[Cost 1][Hull 2]*  
+>Cargo 3. 
+>
+>This may be deployed from discard.
+>
+>Cycle -> Move this up to distance 3. Load or unload.
+
+###**Cargo Asset B**  
+*[A, M][Burn 1][Max 2]*  
+*[Cost 2][Hull 4]*  
+>Cargo 5. 
+>
+>This may be deployed from discard.
+>
+>Cycle -> Move this up to distance 2. Load or unload.
+
 ##Crew
 
 ####**! Victory Crew**  
 *[A E M][Burn 2][Max 1]*  
-*[Cost 3][Control 1]*  
->Cycle -> If you control this location and it is not depleted, place 1 VP on Victory Crew.
+*[Cost 3][Control 1]*
+>Merit 3.
+>  
+>Cycle -> If you control this location and it is not depleted, Victory Crew earns 1 VP.
 
 ####**! Gunner Crew**  
 *[A M][Burn 2][Max 1]*  
