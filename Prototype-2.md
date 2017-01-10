@@ -478,6 +478,20 @@ Forms of [Effect]:
 >
 >Draw cards equal to the remaining exploit tokens on the location.  
 
+####**Prosperity Event A**  
+*[A, E, M][Burn 1][Max 2]*  
+*[Cost 0]*  
+>Play this at the end of the Maintenance phase.
+>
+>If you gained at least $6 during Maintenance, you and your opponent gain 1 VP.
+
+####**Prosperity Event B**  
+*[A, E, M][Burn 1][Max 2]*  
+*[Cost 10]*  
+>Play this at the end of the Maintenance phase.
+>
+>You gain 1 VP. Your opponent gains $10. 
+
 ##Upgrades
 
 ####**Exploration Upgrade**  
