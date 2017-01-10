@@ -352,6 +352,14 @@ Forms of [Effect]:
 >
 >Cycle -> Move this up to distance 2. Load or unload.
 
+####**Collector Asset**  
+*[A, E][Burn 2][Max 2]*  
+*[Cost 0][Hull 3]*  
+>Cargo 6. 
+>
+>Cycle -> If this location is depleted, store $2, otherwise store $1.
+
+
 ##Crew
 
 ####**! Victory Crew**  
@@ -443,16 +451,19 @@ Forms of [Effect]:
 >  
 >Add 2 exploit tokens to the depleted location.
 
-
 ####**Mining Event A**  
 *[E M][Burn 2][Max 2]*  
 *[Cost 5]*  
->X -> Gain $8.  
+>Play this when you exploit an Asteroid. 
+>
+>Gain $8.  
 
 ####**Mining Event B**  
 *[E M][Burn 2][Max 2]*  
-*[Cost ?]*  
->X -> Draw cards. (How many? Exploit or deplete?)  
+*[Cost 2]*  
+>Play this when you exploit.
+>
+>Draw cards equal to the remaining exploit tokens on the location.  
 
 ##Upgrades
 
@@ -491,6 +502,11 @@ Forms of [Effect]:
 >When Shield Upgrade's host or any of the host's attached cards would take DMG, OFF: Prevent up to 3 DMG.
 >
 >You must pay $3 as an additional cost to ON this.
+
+####**Exploit Upgrade**  
+*[E, M][Burn 1][Max 2]*  
+*[Cost 2]*  
+>Exploit -> Gain $1.
 
 ***
 ##Decklists
