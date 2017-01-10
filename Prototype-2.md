@@ -381,12 +381,19 @@ Forms of [Effect]:
 
 ##Events
 
-####**Maneuver Event**  
+####**Maneuver Event A**  
 *[A E][Burn 3][Max 2]*  
 *[Cost 3]*  
 >When you maneuver, you may play this.  
 >
 >Increase your maneuver distance by 1. You may ignore any triggered effects you choose.
+
+####**Maneuver Event B**  
+*[A E][Burn 3][Max 2]*  
+*[Cost 3]*  
+>When you maneuver, you may play this.  
+>
+>Move to an unexplored location. If it is an asteroid, exploit.
 
 ####**Attack Event**  
 *[E M][Burn 1][Max 2]*  
@@ -546,7 +553,7 @@ ASSETS (9)
 EVENTS (8)  
 2x [Attack Event](#attack-event)  
 2x [Coolant Event](#coolant-event)  
-2x [Maneuver Event](#maneuver-event)  
+2x [Maneuver Event A](#maneuver-event-a)  
 2x [Repair Event](#repair-event)  
 </td>
 </tr>
