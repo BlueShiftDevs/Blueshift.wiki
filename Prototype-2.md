@@ -327,14 +327,14 @@ Forms of [Effect]:
 >
 >When this has 2 exploit tokens on it, it is worth 1 VP.
 
-###**Mining Asset**  
+####**Mining Asset**  
 *[A, E][Burn 1][Max 2]*  
 *[Cost 2][Hull 4]*  
 >Cargo 10.  
 >
 >Activate, OFF, $2: Exploit and store $5 or draw two cards.
 
-###**Cargo Asset A**  
+####**Cargo Asset A**  
 *[A, M][Burn 1][Max 2]*  
 *[Cost 1][Hull 2]*  
 >Cargo 3. 
@@ -343,7 +343,7 @@ Forms of [Effect]:
 >
 >Cycle -> Move this up to distance 3. Load or unload.
 
-###**Cargo Asset B**  
+####**Cargo Asset B**  
 *[A, M][Burn 1][Max 2]*  
 *[Cost 2][Hull 4]*  
 >Cargo 5. 
