@@ -300,21 +300,21 @@ Forms of [Effect]:
 ####**! Control Asset**  
 *[A E M][Burn 3][Max 1]*  
 *[Cost 3][Hull 6][Control 2]*  
->Only deploy this at asteroid or terrestrial locations.
+>Asteroid or Terrestrial only.
 >
 >Cycle -> Remove 2 DMG from Control Asset.
 
 ####**^ Tax Asset A**  
 *[A M][Burn 1][Max 3]*  
 *[Cost 1][Hull 4][Control 1]*  
->Only deploy this at asteroid or terrestrial locations.
+>Asteroid or Terrestrial only.
 >
 >Cycle -> If you control this location, gain $1.
 
 ####**^ Tax Asset B**  
 *[A E][Burn 2][Max 3]*  
 *[Cost 1][Hull 4][Control 1]*  
->Only deploy this at asteroid or terrestrial locations.
+>Asteroid or Terrestrial only.
 >
 >Cycle -> If you control this location and it is not depleted, gain $2.
 
@@ -323,9 +323,9 @@ Forms of [Effect]:
 *[Cost 1][Hull 3]*  
 >Giant only.  
 >
->Exploit -> Place the removed exploit token on this.  
+>Exploit -> Place 1 TKN on this.  
 >
->When this has 2 exploit tokens on it, it is worth 1 VP.
+>When this has 2 TKN on it, it is worth 1 VP.
 
 ####**Mining Asset**  
 *[A, E][Burn 1][Max 2]*  
@@ -352,13 +352,19 @@ Forms of [Effect]:
 >
 >Cycle -> Move this up to distance 2. Load or unload.
 
-####**Collector Asset**  
+####**Collector Asset A**  
 *[A, E][Burn 2][Max 2]*  
 *[Cost 0][Hull 3]*  
 >Cargo 6. 
 >
->Cycle -> If this location is depleted, store $2, otherwise store $1.
+>Cycle -> Store $1. If this location is a Giant, store $1.
 
+####**Collector Asset B**  
+*[E, M][Burn 1][Max 2]*  
+*[Cost 1][Hull 3]*  
+>Cargo 4, or Cargo 8 if this location is an Asteroid.
+>
+>Cycle -> $2: Store $4. 
 
 ##Crew
 
