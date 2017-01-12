@@ -262,6 +262,10 @@ Forms of [Effect]:
 >
 >Activate, TKN: Deal 1 DMG and gain $1.  
 
+####**Guardian Ship** 
+*[Hull 10][Control 1]*  
+>When a friendly Asset at this location takes DMG, you may prevent that DMG and have this take the DMG instead.
+
 ####**Construction Ship**  
 *[Hull 14][Control 2]*  
 >Your hand size is increased by 2.
