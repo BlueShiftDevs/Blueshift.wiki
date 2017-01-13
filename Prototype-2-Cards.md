@@ -667,25 +667,70 @@ UPGRADES (10)
 </tr>
 <table>
 
-###Mining Deck  
-[Deplete Fleet](#deplete-fleet)  
+<table>
+<th colspan="3">Mining Deck</th>
+<tr>
+<td style="vertical-align:top">
+FLEET (1)  
+[Deplete Fleet](#deplete-fleet)   
+</td>
+<td colspan="2" style="vertical-align:top">
+SHIPS (3)  
 [Mining Ship](#mining-ship)  
 [Construction Ship](#construction-ship)  
 [Repair Ship](#repair-ship)  
-
-STRATEGIES  
-
-ASSETS  
-
-CREW  
-
-EVENTS  
-
-UPGRADES  
-
-LOCATIONS  
+</td>
+</tr>
+<tr>
+<td style="vertical-align:top">
+STRATEGIES (6)  
+[Assault Strategy](#assault-strategy)  
+[Maneuver Strategy](#maneuver-strategy)  
+[Recruit Strategy](#recruit-strategy)  
+[Refit Strategy](#refit-strategy)  
+[Repair Strategy](#repair-strategy)  
+[War Room Strategy](#war-room-strategy)  
+</td>
+<td style="vertical-align:top">
+ASSETS (10)  
+1x [Exploit Asset A](#-exploit-asset-a)
+2x [Exploit Asset B](#exploit-asset-b)
+2x [Exploit/Control Asset](#exploitcontrol-asset)
+2x [Cargo Asset A](#cargo-asset-a)
+1x [Cargo Asset B](#cargo-asset-b)
+2x [Collector Asset B](#collector-asset-b)
+</td>
+<td style="vertical-align:top">
+EVENTS (8)  
+2x [Mining Event A](#mining-event-a)
+2x [Mining Event B](#mining-event-b)  
+2x [Mining Event C](#mining-event-c)
+2x [Coolant Event](#coolant-event)  
+2x [Maneuver Event A](#maneuver-event-a)  
+2x [Prosperity Event A](#prosperity-event-a)  
+</td>
+</tr>
+<tr>
+<td style="vertical-align:top">
+LOCATIONS (5)  
 [Asteroid A](#asteroid-a)  
 [Asteroid B](#asteroid-b)  
 [Asteroid C](#asteroid-c)  
 [Gas Giant B](#gas-giant-b)  
-[Gas Giant C](#gas-giant-c)  
+[Gas Giant C](#gas-giant-c)
+</td>
+<td style="vertical-align:top">
+CREW (3)  
+1x [Merchant Crew](#merchant-crew)  
+2x [Mining Crew](#mining-crew)  
+</td>
+<td style="vertical-align:top">
+UPGRADES (8)  
+2x [Exploit Upgrade](#exploit-upgrade)   
+2x [Shield Upgrade B](#shield-upgrade-b)  
+1x [Shield Upgrade C](#shield-upgrade-c)  
+2x [Exploit/Weapon Upgrade](#exploitweapon-upgrade)  
+1x [Tractor Beam Upgrade](#tractor-beam-upgrade)  
+</td>
+</tr>
+<table>
