@@ -392,7 +392,7 @@ Forms of [Effect]:
 
 ####**! Gunner Crew**  
 *[A M][Burn 2][Max 1]*  
-*[Cost 2]*  
+*[Cost 4]*  
 >When you would deal DMG to a capital ship, OFF: Destroy one (weapon) upgrade.
 
 ####**Engineering Crew**  
