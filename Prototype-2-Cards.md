@@ -629,10 +629,10 @@ STRATEGIES (6)
 </td>
 <td style="vertical-align:top">
 ASSETS (9)  
-1x [Control Asset](#control-asset)  
+1x [Control Asset](#!-control-asset)  
 2x [Damage Asset](#damage-asset)  
-3x [Tax Asset A](#tax-asset-a)  
-3x [Tax Asset B](#tax-asset-b)  
+3x [Tax Asset A](#^-tax-asset-a)  
+3x [Tax Asset B](#^-tax-asset-b)  
 </td>
 <td style="vertical-align:top">
 EVENTS (8)  
