@@ -254,6 +254,10 @@ Forms of [Effect]:
 >
 >Activate, TKN: Deal 2 DMG.
 
+####**Guardian Ship** 
+*[Hull 10][Control 1]*  
+>When a friendly Asset at this location takes DMG, you may prevent that DMG and have this take the DMG instead.
+
 ####**Mining Ship**  
 *[Hull 10][Control 1]*  
 >Cycle -> BRN: If BRN card has an exploit icon, exploit.
@@ -261,10 +265,6 @@ Forms of [Effect]:
 >Exploit -> Place 1 TKN on Mining Ship.
 >
 >Activate, TKN: Deal 1 DMG and gain $1.  
-
-####**Guardian Ship** 
-*[Hull 10][Control 1]*  
->When a friendly Asset at this location takes DMG, you may prevent that DMG and have this take the DMG instead.
 
 ####**Construction Ship**  
 *[Hull 14][Control 2]*  
