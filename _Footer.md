@@ -1,3 +1,3 @@
-[Prototype 2](https://github.com/FarCryFromHuman/Blueshift/wiki/Prototype-2-Cards) - [Prototype 1](https://github.com/FarCryFromHuman/Blueshift/wiki/Prototype-1-Cards)  
+[Prototype 2](Prototype-2-Cards) - [Prototype 1](https://github.com/FarCryFromHuman/Blueshift/wiki/Prototype-1-Cards)  
 [Game Rules](https://github.com/FarCryFromHuman/Blueshift/wiki/Game-Rules) (out of date 12-2-2016) - [Lore](https://github.com/FarCryFromHuman/SpaceTrain/wiki/Big-Book-of-Lore)  
 [Alliance Cards](https://github.com/FarCryFromHuman/SpaceTrain/wiki/Alliance-Card-Prototypes) - [Independent Cards](https://github.com/FarCryFromHuman/SpaceTrain/wiki/Independents-Card-Prototypes) - [Technozealot Cards](https://github.com/FarCryFromHuman/SpaceTrain/wiki/Technozealot-Card-Prototypes) - [Neutral Cards](https://github.com/FarCryFromHuman/SpaceTrain/wiki/Neutral-Card-Prototypes)
