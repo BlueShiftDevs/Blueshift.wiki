@@ -683,7 +683,7 @@ SHIPS (3)
 </tr>
 <tr>
 <td style="vertical-align:top">
-STRATEGIES (6)  
+STRATEGIES (6) --UPDATE--  
 [Assault Strategy](#assault-strategy)  
 [Maneuver Strategy](#maneuver-strategy)  
 [Recruit Strategy](#recruit-strategy)  
@@ -701,13 +701,12 @@ ASSETS (10)
 2x [Collector Asset B](#collector-asset-b)  
 </td>
 <td style="vertical-align:top">
-EVENTS (8)  
+EVENTS (9)  
 2x [Mining Event A](#mining-event-a)  
 2x [Mining Event B](#mining-event-b)  
 2x [Mining Event C](#mining-event-c)  
-2x [Coolant Event](#coolant-event)  
-2x [Maneuver Event A](#maneuver-event-a)  
 2x [Prosperity Event A](#prosperity-event-a)  
+1x [unnamed Event](#-event)
 </td>
 </tr>
 <tr>
