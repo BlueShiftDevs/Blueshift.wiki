@@ -331,14 +331,14 @@ Forms of [Effect]:
 >
 >When this has 2 TKN on it, it is worth 1 VP.
 
-####**Mining Asset**  
+####**Exploit Asset B**  
 *[A, E][Burn 1][Max 2]*  
 *[Cost 2][Hull 4]*  
 >Cargo 10.  
 >
->Activate, OFF, $2: Exploit and store $5 or draw two cards.
+>Activate, OFF, $2: Exploit, store $5 or draw two cards.
 
-####**Mining/Control Asset**  
+####**Exploit/Control Asset**  
 *[A, E][Burn 1][Max 2]*  
 *[Cost 2][Hull 4][Control 1]*  
 >Cargo 8.
@@ -398,7 +398,7 @@ Forms of [Effect]:
 ####**Engineering Crew**  
 *[E][Burn 1][Max 2]*  
 *[Cost 2]*  
->Cycle -> $1: Remove 1 DMG from this ship or a card attached to this ship.
+>Cycle -> $1: Remove 1 DMG from this ship.
 
 ####**!Merchant Crew**  
 *[E, M][Burn 2][Max 1]*  
