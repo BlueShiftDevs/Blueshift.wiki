@@ -338,37 +338,48 @@ Forms of [Effect]:
 >
 >Activate, OFF, $2: Exploit and store $5 or draw two cards.
 
+####**Mining/Control Asset**  
+*[A, E][Burn 1][Max 2]*  
+*[Cost 2][Hull 4][Control 1]*  
+>Cargo 8.
+>
+>Activate, OFF: Exploit if you control this location.
+>Cycle -> Store $2.
+
 ####**Cargo Asset A**  
 *[A, M][Burn 1][Max 2]*  
 *[Cost 1][Hull 2]*  
 >Cargo 3. 
->
->This may be deployed from discard.
->
->Cycle -> Move this up to distance 3. Load or unload.
+>  
+>Cycle -> Move this up to distance 3. Unload.
 
 ####**Cargo Asset B**  
 *[A, M][Burn 1][Max 2]*  
 *[Cost 2][Hull 4]*  
->Cargo 5. 
+>Cargo 5.  
 >
->This may be deployed from discard.
->
->Cycle -> Move this up to distance 2. Load or unload.
+>Cycle -> Move this up to distance 2. Unload.
 
 ####**Collector Asset A**  
 *[A, E][Burn 2][Max 2]*  
 *[Cost 0][Hull 3]*  
 >Cargo 6. 
 >
->Cycle -> Store $1. If this location is a Giant, store $1.
+>Cycle -> Store $1. If this location is a Giant, store $1. Unload.
 
 ####**Collector Asset B**  
 *[E, M][Burn 1][Max 2]*  
 *[Cost 1][Hull 3]*  
 >Cargo 4, or Cargo 8 if this location is an Asteroid.
 >
->Cycle -> $2: Store $4. 
+>Cycle -> $2: Store $4. Unload.
+
+####**!Trade Asset**  
+*[A, E, M][Burn 2][Max 1]*  
+*[Cost 3][Hull 6][Control 1]*  
+>Cargo 10.
+>
+>Cycle -> Play a cargo asset from discard. Unload.
 
 ##Crew
 
@@ -382,7 +393,7 @@ Forms of [Effect]:
 ####**! Gunner Crew**  
 *[A M][Burn 2][Max 1]*  
 *[Cost 2]*  
->When you would deal DMG to an asset or upgrade, OFF: Increase the DMG by 2.
+>When you would deal DMG to a capital ship, OFF: Destroy one (weapon) upgrade.
 
 ####**Engineering Crew**  
 *[E][Burn 1][Max 2]*  
@@ -480,7 +491,14 @@ Forms of [Effect]:
 *[Cost 2]*  
 >Play this when you exploit.
 >
->Draw cards equal to the remaining exploit tokens on the location.  
+>Draw cards equal to the remaining exploit tokens on the location.
+
+####**Mining Event C**  
+*[A M][Burn 2][Max 2]*  
+*[Cost 1]*  
+>Play this when you exploit a giant.
+>
+>Exploit.
 
 ####**Prosperity Event A**  
 *[A, E, M][Burn 1][Max 2]*  
@@ -494,7 +512,14 @@ Forms of [Effect]:
 *[Cost 10]*  
 >Play this at the end of the Maintenance phase.
 >
->You gain 1 VP. Your opponent gains $10. 
+>You gain 1 VP. Your opponent gains $5. 
+
+####**Construction Event**  
+*[A][Burn 1][Max 2]*  
+*[Cost 0]*  
+>Play when you deploy an asset.
+>
+>Reduce the cost of the asset by 2. It takes 1 DMG.
 
 ##Upgrades
 
@@ -527,17 +552,38 @@ Forms of [Effect]:
 *[Cost 2][Hull 3]*  
 >Activate, $1, OFF: Deal 3 DMG to an asset. 
 
-####**Shield Upgrade**  
-*[E][Burn 1][Max 2]*  
+####**Shield Upgrade A**  
+*[A, M][Burn 1][Max 2]*  
 *[Cost 3]*  
->When Shield Upgrade's host or any of the host's attached cards would take DMG, OFF: Prevent up to 3 DMG.
+>Prevent up to 3 DMG, OFF.
 >
 >You must pay $3 as an additional cost to ON this.
+
+####**Shield Upgrade B**   
+*[A, M][Burn 3][Max 2]*  
+*[Cost 1]*  
+>Prevent 1 DMG if you pay $3.
+
+####**Shield Upgrade C**  
+*[A][Burn 2][Max 2]*  
+*[Cost 3]*  
+>Prevent 2 DMG if you OFF another upgrade on this ship.
 
 ####**Exploit Upgrade**  
 *[E, M][Burn 1][Max 2]*  
 *[Cost 2]*  
 >Exploit -> Gain $1.
+
+####**Exploit/Weapon Upgrade**  
+*[M][Burn 1][Max 2]*  
+*[Cost 2]*  
+>Activate, OFF -> Exploit, shuffle one card from discard into deck.
+>Activate, $2, OFF, BRN -> Deal BRN DMG.
+
+####**Tractor Beam Upgrade**  
+*[E, M][Burn 3][Max 2]*  
+*[Cost 1]*  
+>Maneuver -> All assets you control at the destination may unload.
 
 ***
 ##Decklists
@@ -598,7 +644,7 @@ CREW (3)
 <td style="vertical-align:top">
 UPGRADES (10)  
 2x [Exploration Upgrade](#exploration-upgrade)   
-2x [Shield Upgrade](#shield-upgrade)  
+2x [Shield Upgrade A](#shield-upgrade-a)  
 2x [Weapon Upgrade A](#weapon-upgrade-a)  
 2x [Weapon Upgrade B](#weapon-upgrade-b)  
 2x [Weapon Upgrade C](#weapon-upgrade-c)  
@@ -628,18 +674,3 @@ LOCATIONS
 [Asteroid C](#asteroid-c)  
 [Gas Giant B](#gas-giant-b)  
 [Gas Giant C](#gas-giant-c)  
- 
-
-PLACEHOLDER. 
-Hasty Construction: Deploy an Asset with a printed hull value of 2 or more, reducing the cost by 2. Place one damage on it. --?? What makes sense with the new event rules?  
-
-Solar Collector: Verrrry cheap, cycle ->   
-Magnetic Rake mining asset: See generic mining asset?  
-Control mining asset: Place $2 here, +$2 if control. 
-Generic mining asset: Place $3 here, asteroid/terr only. 
-
-Trading post: Station (Installation?) Cycle -> Play cargo from graveyard. 
-
-Atmospheric Siphon: Activate - Only use at a gas giant, double exploit, self destruct upgrade maybeeeee. 
-Mining laser: Activate - X, shuffle one card from discard into deck -- seems worthless; Activate - Burn, deal burn?  
-Tractor beam: Activate - Take resources from an asset at this location. 
