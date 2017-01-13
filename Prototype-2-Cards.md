@@ -400,6 +400,21 @@ Forms of [Effect]:
 *[Cost 2]*  
 >Cycle -> $1: Remove 1 DMG from this ship or a card attached to this ship.
 
+####**!Merchant Crew**  
+*[E, M][Burn 2][Max 1]*  
+*[Cost 2]*  
+>When you play an event, reduce the cost by $1.
+
+####**!Science Crew**  
+*[A][Burn 2]*  
+*[Cost 3]*  
+>X -> If this location is terrestrial, you may choose not to remove an exploit counter.
+
+####**Mining Crew**  
+*[A, M][Burn 2]*  
+*[Cost 2]*  
+>X -> Off: Draw 1 card.
+
 ##Events
 
 ####**Maneuver Event A**  
