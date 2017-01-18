@@ -17,3 +17,5 @@ Board effect cards (space gas, stars, whatever -- good idea but adds complexity,
 Asset fleet (fuck names): If you gain $3 in the maintenance phase from assets, gain 1VP. If you gain $6, gain 2VP.
 
 Suggested cap ship for mining and exploration fleets: Trawler. Same Hull as a mining cap, same control as a scout. Move->$: take one non-installation asset from your current location and place it under the cap ship. If the ship is destroyed while any assets are under it, those assets are trashed. Activate: place an asset from beneath this ship on its current location. And then a weak attack ability.
+
+Asset text is on bottom half so top half is covered by location. Upgrades have all text on top half and go halfway above capital ships, while crew have text on bottom half to be on bottom of ship.
