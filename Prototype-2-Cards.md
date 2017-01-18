@@ -668,7 +668,7 @@ UPGRADES (10)
 <table>
 
 <table>
-<th colspan="3">Mining Deck</th>
+<th colspan="3">##Mining Deck</th>
 <tr>
 <td style="vertical-align:top">
 FLEET (1)  
