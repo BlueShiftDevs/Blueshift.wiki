@@ -709,8 +709,8 @@ EVENTS (9)
 2x [Mining Event A](#mining-event-a)  
 2x [Mining Event B](#mining-event-b)  
 2x [Mining Event C](#mining-event-c)  
-2x [Prosperity Event A](#prosperity-event-a)  
-2x [Prosperity Event B](#prosperity-event-b)  
+1x [Prosperity Event A](#prosperity-event-a)  
+1x [Prosperity Event B](#prosperity-event-b)  
 1x [Replenish Event](#replenish-event)  
 </td>
 </tr>
