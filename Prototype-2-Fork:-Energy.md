@@ -131,5 +131,5 @@ Energy is abbreviated with the % symbol: %3 is three energy
 
 ####**Hellion Laser Array**
 *[A, E, M][Burn 1]*  
-*[Cost 2]*  
+*[Cost 4]*  
 >Attack -> %1: Deal 1 DMG.
