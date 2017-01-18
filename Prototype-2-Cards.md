@@ -603,6 +603,8 @@ Forms of [Effect]:
 ***
 ##Decklists
 
+####Control Deck
+
 <table>
 <th colspan="3">Control Deck</th>
 <tr>
@@ -667,8 +669,10 @@ UPGRADES (10)
 </tr>
 <table>
 
+####Mining Deck  
+
 <table>
-<th colspan="3">##Mining Deck</th>
+<th colspan="3">Mining Deck</th>
 <tr>
 <td style="vertical-align:top">
 FLEET (1)  
