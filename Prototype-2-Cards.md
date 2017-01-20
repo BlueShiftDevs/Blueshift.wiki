@@ -343,8 +343,8 @@ Forms of [Effect]:
 *[Cost 2][Hull 4][Control 1]*  
 >Cargo 8.
 >
->Activate, OFF: Exploit if you control this location.
->Cycle -> Store $2.
+>Activate, OFF: Exploit if you control this location.  
+>Cycle -> Store $2. Unload.
 
 ####**Cargo Asset A**  
 *[A, M][Burn 1][Max 2]*  
