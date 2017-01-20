@@ -592,7 +592,7 @@ Forms of [Effect]:
 ####**Exploit/Weapon Upgrade**  
 *[M][Burn 1][Max 2]*  
 *[Cost 2]*  
->Activate, OFF -> Exploit, shuffle one card from discard into deck.
+>Activate, OFF -> Exploit, shuffle one card from discard into deck.  
 >Activate, $2, OFF, BRN -> Deal BRN DMG.
 
 ####**Tractor Beam Upgrade**  
