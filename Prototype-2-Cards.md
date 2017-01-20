@@ -185,9 +185,7 @@ Forms of [Effect]:
 
 ####**Maneuver Strategy**  
 *[A, E][Cards 1][BRN 3]*  
->You may not maneuver to unexplored locations this cycle.
->
->Reveal ->  You may maneuver each capital ship you control that is not in hyperspace.  
+>Reveal ->  You may maneuver each capital ship you control that is not in hyperspace to an explored location.  
 
 ####**War Room Strategy**  
 *[A, E, M]*  
