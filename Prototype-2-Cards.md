@@ -697,19 +697,20 @@ STRATEGIES (6) --UPDATE--
 [War Room Strategy](#war-room-strategy)  
 </td>
 <td style="vertical-align:top">
-ASSETS (10)  
+ASSETS (11)  
 1x [Exploit Asset A](#-exploit-asset-a)  
 2x [Exploit Asset B](#exploit-asset-b)  
 2x [Exploit/Control Asset](#exploitcontrol-asset)  
 2x [Cargo Asset A](#cargo-asset-a)  
 1x [Cargo Asset B](#cargo-asset-b)  
 2x [Collector Asset B](#collector-asset-b)  
+1x [Trade Asset](#-trade-asset)
 </td>
 <td style="vertical-align:top">
-EVENTS (9)  
+EVENTS (8)  
 2x [Mining Event A](#mining-event-a)  
 2x [Mining Event B](#mining-event-b)  
-2x [Mining Event C](#mining-event-c)  
+1x [Mining Event C](#mining-event-c)  
 1x [Prosperity Event A](#prosperity-event-a)  
 1x [Prosperity Event B](#prosperity-event-b)  
 1x [Replenish Event](#replenish-event)  
