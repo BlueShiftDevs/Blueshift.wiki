@@ -655,7 +655,7 @@ LOCATIONS (5)
 </td>
 <td style="vertical-align:top">
 CREW (4)  
-2x [Engineering Crew](#engineering-crew)
+2x [Engineering Crew](#engineering-crew)  
 1x [Science Crew](#-science-crew)  
 1x [Victory Crew](#-victory-crew)  
 </td>
