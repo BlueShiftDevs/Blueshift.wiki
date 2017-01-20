@@ -689,11 +689,11 @@ SHIPS (3)
 <tr>
 <td style="vertical-align:top">
 STRATEGIES (6) --UPDATE--  
-[Assault Strategy](#assault-strategy)  
+[Commercialization Strategy](#commercialization-strategy)  
 [Maneuver Strategy](#maneuver-strategy)  
 [Recruit Strategy](#recruit-strategy)  
-[Refit Strategy](#refit-strategy)  
 [Repair Strategy](#repair-strategy)  
+[Trade Summit Strategy](#trade-summit-strategy)  
 [War Room Strategy](#war-room-strategy)  
 </td>
 <td style="vertical-align:top">
@@ -704,7 +704,7 @@ ASSETS (11)
 2x [Cargo Asset A](#cargo-asset-a)  
 1x [Cargo Asset B](#cargo-asset-b)  
 2x [Collector Asset B](#collector-asset-b)  
-1x [Trade Asset](#-trade-asset)
+1x [Trade Asset](#-trade-asset)  
 </td>
 <td style="vertical-align:top">
 EVENTS (8)  
