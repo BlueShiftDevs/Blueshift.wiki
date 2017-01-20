@@ -1,3 +1,17 @@
+###Session 5: 1/19/17  
+Austin vs Chase  
+Prototype 2 
+
+* Deplete Fleet drowns in money
+* Mining Crew is sweet
+* Collector Asset B is great when your cap ship is on location
+* Chase complained about not having movement icons
+* Matt thinks either the Control Fleet is too broke, or the Deplete Fleet is too rich.
+* Austin says the new card formatting is awesome. Chase disagrees, because his deck doesn't have it.
+* Matt thinks Maneuver Strat is weirdly restrictive on the bonus ? movement, changing it
+* Potential control balance issues, unsure if it's the player or the deck balance, but Control Fleet had no control.
+* Definitely need more control in Control Fleet's options
+
 ###Session 4: 12/14/16  
 Austin vs Matt W  
 Prototype 2 
