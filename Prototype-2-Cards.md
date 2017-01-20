@@ -197,12 +197,12 @@ Forms of [Effect]:
 
 **NOTE: MOVE THIS INTO PROTOTYPE 3 PROBABLY**  
 ####**Trade Summit Strategy**  
-*[E, M, M][Cards 2]*  
->Reveal -> Shuffle any number of **cargo** assets from your discard into your deck.
+*[E, M, M][Cards 2][BRN 2]*  
+>Reveal -> Shuffle any number of cargo and  assets from your discard into your deck.
 
 ####**Commercialization Strategy**  
-*[A, A, E, E][Cards 1]*  
->Reveal -> Gain $1 for each asset you control with any amount of $ on it.
+*[A, A, E, E][Cards 1][BRN 1]*  
+>Reveal -> Gain $3 or $1 for each asset you control with any amount of $ on it.
 
 ##Fleets
 
@@ -637,10 +637,10 @@ ASSETS (9)
 3x [Tax Asset B](#-tax-asset-b)  
 </td>
 <td style="vertical-align:top">
-EVENTS (8)  
+EVENTS (7)  
 2x [Attack Event](#attack-event)  
 2x [Coolant Event](#coolant-event)  
-2x [Maneuver Event A](#maneuver-event-a)  
+1x [Maneuver Event A](#maneuver-event-a)  
 2x [Repair Event](#repair-event)  
 </td>
 </tr>
@@ -654,9 +654,10 @@ LOCATIONS (5)
 [Anomaly A](#anomaly-a)  
 </td>
 <td style="vertical-align:top">
-CREW (3)  
-2x [Engineering Crew](#engineering-crew)  
-1x [Victory Crew](#victory-crew)  
+CREW (4)  
+2x [Engineering Crew](#engineering-crew)
+1x [Science Crew](#-science-crew)  
+1x [Victory Crew](#-victory-crew)  
 </td>
 <td style="vertical-align:top">
 UPGRADES (10)  
