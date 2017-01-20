@@ -518,14 +518,14 @@ Forms of [Effect]:
 ####**Prosperity Event A**  
 *[A, E, M][Burn 1][Max 2]*  
 *[Cost 0]*  
->Play this at the end of the Maintenance phase.
+>Play this at the start of the Strategy phase.
 >
->If you gained at least $6 during Maintenance, you and your opponent gain 1 VP.
+>If you gained at least $6 from cycle effects, you and your opponent gain 1 VP.
 
 ####**Prosperity Event B**  
 *[A, E, M][Burn 1][Max 2]*  
 *[Cost 10]*  
->Play this at the end of the Maintenance phase.
+>Play this at the start of the Strategy phase.
 >
 >You gain 1 VP. Your opponent gains $5. 
 
