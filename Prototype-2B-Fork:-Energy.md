@@ -128,11 +128,16 @@ Energy is abbreviated with the % symbol: %3 is three energy
 
 ###Pulse Laser
 
-####**Hellion Array**
+####**Hellion Laser**
 *[A, E, M][Burn 1]*  
 *[Cost 4]*  
 >Attack -> %1: Deal 1 DMG.  
 >Attack -> %1: Deal 1 DMG.
+
+####**Raptor Array**
+*[A, E, M][Burn 1][Max 3]*  
+*[Cost 4]*  
+>Attack -> %3: Deal 2 DMG. Reduce cost by number of Raptor Arrays installed on this ship, including this one.  
 
 ###Beam Laser
 
