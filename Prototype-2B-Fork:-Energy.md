@@ -115,6 +115,8 @@ Energy is abbreviated with the % symbol: %3 is three energy
 
 ##Upgrades
 
+###Energy Creation  
+
 ####**Microfusion Reactor**
 *[A M][Burn 2]*  
 *[Cost 4]*  
@@ -124,16 +126,15 @@ Energy is abbreviated with the % symbol: %3 is three energy
 >
 >Cycle -> Store %1.
 
-####**Ambient Field**
-*[M][Burn 3]*  
-*[Cost 2]*  
->When damaged -> %2: Reduce the damage by 1.
+###Pulse Laser
 
 ####**Hellion Array**
 *[A, E, M][Burn 1]*  
 *[Cost 4]*  
 >Attack -> %1: Deal 1 DMG.  
 >Attack -> %1: Deal 1 DMG.
+
+###Beam Laser
 
 ####**Auto-targeting Heavy Laser**
 *[A, E, M][Burn 1]*  
@@ -142,12 +143,16 @@ Energy is abbreviated with the % symbol: %3 is three energy
 >
 >Attack -> %4, OFF: Deal 3 DMG.
 
+###Particle Beam
+
 ####**Plasma Cannon**
 *[A, E, M][Burn 1]*  
 *[Cost 3]*  
 >Attack -> %3: Deal 2 DMG.
 >
 >Cycle -> %1: Deal 1 DMG.
+
+###Conventional Ballistics
 
 ####**Vulcan Cannon**
 *[A, E, M][Burn 1]*  
@@ -156,10 +161,14 @@ Energy is abbreviated with the % symbol: %3 is three energy
 >
 >Attack -> 1 ammo: Deal 1 DMG.
 
+###Magnetic Ballistics
+
 ####**Railgun**
 *[A, E, M][Burn 1]*  
 *[Cost 2]*  
 >Attack -> $2, %2, OFF: Deal 3 DMG. Spend %2 to pierce 1.
+
+###Payload Ballistics
 
 ####**Missile Battery**
 *[A, E, M][Burn 1]*  
@@ -167,6 +176,15 @@ Energy is abbreviated with the % symbol: %3 is three energy
 >Has 6 ammo.
 >
 >Attack -> X ammo: Deal 2 DMG to up to X targets.
+
+###Shields
+
+####**Ambient Field**
+*[M][Burn 3]*  
+*[Cost 2]*  
+>When damaged -> %2: Reduce the damage by 1.
+
+###Armor
 
 ####**Polarized Armor**  
 *[A, E, M][Burn 1]*  
