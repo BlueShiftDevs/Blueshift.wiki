@@ -129,20 +129,20 @@ Energy is abbreviated with the % symbol: %3 is three energy
 *[Cost 2]*  
 >When damaged -> %2: Reduce the damage by 1.
 
-####**Hellion Laser Array**
+####**Hellion Array**
 *[A, E, M][Burn 1]*  
 *[Cost 4]*  
 >Attack -> %1: Deal 1 DMG.  
 >Attack -> %1: Deal 1 DMG.
 
-####**Self-targeting Heavy Laser**
+####**Auto-targeting Heavy Laser**
 *[A, E, M][Burn 1]*  
 *[Cost 5]*  
 >Activate, %2: Attack, dealing 1 DMG.
 >
 >Attack -> %4, OFF: Deal 3 DMG.
 
-####**Plasma Blaster**
+####**Plasma Cannon**
 *[A, E, M][Burn 1]*  
 *[Cost 3]*  
 >Attack -> %3: Deal 2 DMG.
@@ -159,7 +159,7 @@ Energy is abbreviated with the % symbol: %3 is three energy
 ####**Railgun**
 *[A, E, M][Burn 1]*  
 *[Cost 2]*  
->Attack -> $1, %2, OFF: Deal 3 DMG.
+>Attack -> $2, %2, OFF: Deal 3 DMG. Spend %2 to pierce 1.
 
 ####**Missile Battery**
 *[A, E, M][Burn 1]*  
@@ -167,3 +167,17 @@ Energy is abbreviated with the % symbol: %3 is three energy
 >Has 6 ammo.
 >
 >Attack -> X ammo: Deal 2 DMG to up to X targets.
+
+####**Polarized Armor**  
+*[A, E, M][Burn 1]*  
+*[Cost 2]*  
+>Has 2 armor.
+>  
+>When damaged by energy -> %1: Reduce damage by 1. 
+
+####**Ablative Plating**  
+*[A, E, M][Burn 1]*  
+*[Cost 3]*  
+>Has 4 ballistic armor.
+>
+>Maneuvering this ship costs an additional %1.
