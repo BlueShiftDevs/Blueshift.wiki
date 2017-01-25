@@ -133,3 +133,37 @@ Energy is abbreviated with the % symbol: %3 is three energy
 *[A, E, M][Burn 1]*  
 *[Cost 4]*  
 >Attack -> %1: Deal 1 DMG.
+>Attack -> %1: Deal 1 DMG.
+
+####**Self-targeting Heavy Laser**
+*[A, E, M][Burn 1]*  
+*[Cost 5]*  
+>Activate, %2: Attack, dealing 1 DMG.
+>
+>Attack -> %4, OFF: Deal 3 DMG.
+
+####**Plasma Blaster**
+*[A, E, M][Burn 1]*  
+*[Cost 3]*  
+>Attack -> %3: Deal 2 DMG.
+>
+>Cycle -> %1: Deal 1 DMG.
+
+####**Vulcan Cannon**
+*[A, E, M][Burn 1]*  
+*[Cost 0]*  
+>Cycle -> $2: Place 2 ammo on this
+>
+>Attack -> 1 ammo: Deal 1 DMG.
+
+####**Railgun**
+*[A, E, M][Burn 1]*  
+*[Cost 2]*  
+>Attack -> $1, %2, OFF: Deal 3 DMG.
+
+####**Missile Battery**
+*[A, E, M][Burn 1]*  
+*[Cost 6]*  
+>Has 6 ammo.
+>
+>Attack -> X ammo: Deal 2 DMG to up to X targets.
