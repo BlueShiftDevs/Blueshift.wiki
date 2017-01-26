@@ -52,6 +52,19 @@ Location types now have a thematic connection to resources, energy, or both. All
 * Anomaly: Has two effects, toggled by exploiting (one exploit replaces token - will be tricky to write)
 * Anomaly: Has two effects, determined by even/odd token count
 
+###Weapon Tendencies  
+
+Weapon subtypes lean towards certain mechanics, though they are not strictly tied to them.  
+
+**Energy Based Weapons**  
+* Pulse lasers: Cheap to install, low % to fire, low damage.  
+* Beam lasers: Medium to high % to fire, medium damage.  
+* Particle Accelerators: High $ to install, high % to fire, high damage.  
+
+**Ballistic Weapons**  
+* Conventional: Cannons/machine guns/turrets/gatling, low to medium $ to install, $ to fire, low damage.  
+* Magnetic: Railguns/coilguns, high $ to install, $ and % to use, medium to high damage.  
+* Payload: Missiles/bombs, pay $ upfront, when empty the card is discarded.  
 
 ##Notation Changes
 ####Energy
