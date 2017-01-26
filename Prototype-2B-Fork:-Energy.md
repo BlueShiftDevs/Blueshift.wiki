@@ -128,17 +128,25 @@ Energy is abbreviated with the % symbol: %3 is three energy
 
 ###Pulse Laser
 
+####**Basic Laser**
+*[A, E, M][Burn 1]*  
+*[Cost 3]*  
+>Attack -> %1: Deal 1 DMG.  
+
 ####**Hellion Laser**
 *[A, E, M][Burn 1]*  
 *[Cost 4]*  
 >Attack -> %1: Deal 1 DMG.  
 >Attack -> %1: Deal 1 DMG.
+(Synedrion)
 
 ####**Raptor Array**
 *[A, E, M][Burn 1][Max 3]*  
 *[Cost 4]*  
->Attack -> %3: Deal 2 DMG. Reduce cost by number of Raptor Arrays installed on this ship, including this one.  
-
+>Reduce the cost of other Raptor Arrays installed on this ship by 2.  
+>
+>Attack -> %1: Deal 1 DMG. 
+(Independents)
 ###Beam Laser
 
 ####**Auto-targeting Heavy Laser**
@@ -149,6 +157,10 @@ Energy is abbreviated with the % symbol: %3 is three energy
 >Attack -> %4, OFF: Deal 3 DMG.
 
 ###Particle Beam
+
+
+
+###Plasma
 
 ####**Plasma Cannon**
 *[A, E, M][Burn 1]*  
@@ -181,6 +193,18 @@ Energy is abbreviated with the % symbol: %3 is three energy
 >Has 6 ammo.
 >
 >Attack -> X ammo: Deal 2 DMG to up to X targets.
+
+####Experimental Weapons
+
+####**Glimpse of Infinity**
+*[A, E, M][Burn 1]*  
+*[Cost 4]*  
+*[Event]
+>You may play this when you Activate. Attach this to the active ship's location.
+>
+>Has 3 charges.
+>
+>Cycle -> 1 charge: Deal 4 DMG or remove 1 exploit token. Move this to an adjacent explored location.  
 
 ###Shields
 
