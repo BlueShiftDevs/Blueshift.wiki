@@ -62,8 +62,8 @@ Weapon subtypes lean towards certain mechanics, though they are not strictly tie
 * Particle Accelerators: High $ to install, high % to fire, high damage.  
 
 **Ballistic Weapons**  
-* Conventional: Cannons/machine guns/turrets/gatling, low to medium $ to install, $ to fire, low damage.  
-* Magnetic: Railguns/coilguns, high $ to install, $ and % to use, medium to high damage.  
+* Conventional: Cannons/machine guns/turrets/gatling, low to medium $ to install, $ to fire, low damage. Need to be loaded during cycle.  
+* Magnetic: Railguns/coilguns, high $ to install, $ and % to use, medium to high damage. Always OFF after use.  
 * Payload: Missiles/bombs, pay $ upfront, when empty the card is discarded.  
 
 ##Notation Changes
@@ -159,7 +159,8 @@ Energy is abbreviated with the % symbol: %3 is three energy
 >Reduce the cost of other Raptor Arrays installed on this ship by 2.  
 >
 >Attack -> %1: Deal 1 DMG. 
-(Independents)
+(Independents)  
+
 ###Beam Laser
 
 ####**Auto-targeting Heavy Laser**
