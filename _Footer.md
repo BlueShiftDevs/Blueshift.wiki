@@ -1,5 +1,5 @@
-[Prototype 2B](Prototype-2B-Fork-Energy) - [Prototype 2](Prototype-2-Cards) - [Prototype 1](Prototype-1-Cards)  
+[Prototype 2B](https://github.com/FarCryFromHuman/Blueshift/wiki/Prototype-2B-Fork:-Energy) - [Prototype 2](Prototype-2-Cards) - [Prototype 1](Prototype-1-Cards)  
 [Locations](Cards-Locations) - [Fleets](Cards-Fleets) - [Capital Ships](Cards-Capital-Ships) - [Strategies](Cards-Strategies)  
-[Assets](Cards-Assets) - [Events](Cards-Events) - [Crew](Cards-Crew) - [Upgrades](Cards-Upgrades)  
+[Assets](https://github.com/FarCryFromHuman/Blueshift/wiki/Cards:-Assets) - [Events](https://github.com/FarCryFromHuman/Blueshift/wiki/Cards:-Events) - [Crew](https://github.com/FarCryFromHuman/Blueshift/wiki/Cards:-Crew) - [Upgrades](https://github.com/FarCryFromHuman/Blueshift/wiki/Cards:-Upgrades)  
 [Game Rules](Game-Rules) (out of date 12-2-2016) - [Lore](Big-Book-of-Lore)  
 [Synedrion](https://github.com/FarCryFromHuman/Blueshift/wiki/Faction-Card-Lists#synedrion) - [Independent](https://github.com/FarCryFromHuman/Blueshift/wiki/Faction-Card-Lists#independents) - [Technozealot](https://github.com/FarCryFromHuman/Blueshift/wiki/Faction-Card-Lists#technozealots) - [Neutral](https://github.com/FarCryFromHuman/Blueshift/wiki/Faction-Card-Lists#neutral)
