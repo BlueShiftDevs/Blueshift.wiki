@@ -1,0 +1,143 @@
+>List all events here, order by faction.
+
+###Neutral
+**Opportunism**  
+[Exploit][Maneuver]  
+[power 3][cost 1]  
+Play only when you control this location. Choose a **station**, **satellite** or **installation** you do not own. You gain control of it until the end of the turn.
+
+**Palladium Rush** - Job  
+[Activate][Maneuver]  
+[power 2][cost 1]  
+Maneuver up to two times. Your final Maneuver must be to an unexplored location. If it is an **asteroid**, Exploit.
+
+**Gravity Assist** - Tactic  
+[Activate][Maneuver]  
+[power 2][cost 2]   
+Maneuver two times. Your first Maneuver must not be to a location occupied by your opponent.
+
+**Engage Warp Drive** - Order  
+[Activate][Maneuver]  
+[power 1][cost 3]  
+Remove your capital ship from this location. It is considered to be in hyperspace. When your turn begins, Maneuver the ship to any explored location.
+
+**Full Power to Weapons!** - Order  
+[Activate]  
+[cost 1][power 1]  
+Activate a **weapon system**. Increase any damage dealt by 2. -- Do we need to include "Paying all costs" ?
+
+**Coolant Flush**  
+[Activate]  
+[cost 0][[power ]  
+Activate an ability that said it can't be used again this turn, paying all costs.
+
+###Synedrion
+**Albion Academy Graduation**  
+[][][]  
+[][]  
+EVENT: Celebration  
+Look at the top ten cards of your deck and choose up to three officers. Play them in any order, paying all costs. Shuffle your deck.
+
+**Tactical Kinetic Assault**    
+[][][]    
+[][cost 3]  
+Choose a kinetic weapon system. Deal 3 unpreventable damage to a station and 3 unpreventable damage to a ship. You may not use this system for the rest of the turn. 
+
+**Sleeper Agent**  
+[][][]  
+[][cost 1]  
+Play only when your opponent has at least 10 VP. Kill a unique crew. Shuffle Sleeper Agent back into your deck.
+
+**Requisitioning**
+[][][]  
+[][cost 0]    
+Play only when you control this location. Choose a **hostile** **station** and remove all resources from it. Gain that many resources. -- I assume this can be rephrased to be shorter
+
+**Body Double**  
+[][][]  
+[][cost 0]  
+Play only when a unique Crew you controlled was killed this turn. Remove a Crew that was killed this turn from your dead pile and place it in your hand.
+
+**Hostile Takeover**  
+[][][]  
+[][cost 1]  
+Play only when you control this location. Choose a station. You control this station until you lose control of this location.
+
+###Independents
+**Human Shield**  
+EVENT: Tactic
+[][]  
+[][cost 0]  
+Choose a **station**. Until the end of the turn, prevent all damage to this capital ship as long as the chosen **station** is active.
+
+**Salvage**  
+(**Restore Power** ?)  
+Event: Job
+[][]  
+[][cost 0]  
+Choose a face down card and flip it over. Place damage on it equal to half its hull value, rounding down. You control this Asset.
+
+**Long Haul**  
+Event: Job  
+[][][]  
+[][]  
+Choose a ship asset you control. Activate the chosen ship. Move the chosen ship to a location you control, or a location occupied by a capital ship you control. Activate the chosen ship.
+
+**Hasty Construction**  
+EVENT: Job  
+[][]  
+[][cost 0]  
+Deploy an Asset with a printed hull value of 2 or more, reducing the cost by 2. Place one damage on it.
+
+**Parley**  
+EVENT  
+[][]  
+[][cost 3]  
+Neither player may resolve an effect at this location that would deal any amount of damage for the remainder of this turn.
+
+
+###Technozealots
+**Predictive Markets**  
+[][][]  
+[][cost 0]  
+Look at the bottom five cards of your deck. Put any amount on the top of your deck, in the order you choose. Discard the rest.
+
+**Rapid Prototyping**
+[][][]  
+[][cost 3]    
+Resolve one: 
+* place one token each on two different **projects**
+* place one token on one **project** and return Rapid Prototyping to your hand.
+
+**Holodeck Malfunction**  
+**Routine Holodeck Maintenance**  
+[][][]  
+[][cost 2]  
+Resolve one:
+* Activate. Exploit.
+* Play two crew, reducing the cost of each by 2.
+
+**Picard Maneuver**(Trek reference)  
+**Hyperspace Ambush**  
+[][][]  
+[][cost 1]  
+Maneuver. You may ignore any on arrival effects controlled by your opponent. You may immediately take another action.
+
+**Overclocked**  
+[][][]  
+[][]  
+Choose a weapons system and resolve one: 
+* The system takes damage equal to the number of tokens on it.
+* Remove all tokens from the system. It cannot be used for the rest of the turn.
+
+**Feedback**  
+[][][]  
+[][]  
+Choose a capital ship and resolve one:
+* For the rest of the turn, this capital ship takes 1 additional damage every time it takes damage.
+* For the rest of the turn, this capital ship deals 1 damage every time it takes damage.
+
+**All Must Rest**  
+[][][]  
+[][]  
+End the turn.  
