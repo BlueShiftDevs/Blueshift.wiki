@@ -11,14 +11,6 @@
 * HULL: Exists only on Assets. Assets can take this much damage before they are destroyed.
 
 ##FLEETS
-**G.R.A.I.L.**  (yes this name is horrible, don't worry I'll change it)  
-[draw 5][reserve 2][infrastructure 5][deck 45]  
-
-*Operational Stipend*
->The first time you Exploit each turn, gain 1R.
-
-*Phase 2*
->If you control at least 1 exhausted location at the end of your turn, place 1 VP on G.R.A.I.L.
 
 ##CAPITAL SHIPS
 **Accalon**  
