@@ -15,69 +15,10 @@
 ##ASSETS
 
 ##CREW
-**! FEDAFA**  
-CREW: AI  
-At the beginning of the turn, choose an **officer** or **AI**. FEDAFA gains the contents of its text box until the end of the turn. All text that would refer to the owner of the text box refers to FEDAFA instead.
 
-**Old War Reconstruction** - Android  
-[][][]  
-[][]  
-https://en.wikipedia.org/wiki/I_Dated_a_Robot (but for General Washington or something.) Generic bonus to combat? Sorry I don't know what crew do yet  
-**I need a bit more context for this card. I'll read the link later.**
-
-**! Zeno**  
-CREW: AI  
-The first time you maneuver each turn, you may place one token on a project.
-
-**! Diogenes**
-CREW: AI  
-Crew controlled by your opponent at this location have their text boxes blanked.
 
 ##EVENTS
-**Predictive Markets**  
-[][][]  
-[][cost 0]  
-Look at the bottom five cards of your deck. Put any amount on the top of your deck, in the order you choose. Discard the rest.
 
-**Rapid Prototyping**
-[][][]  
-[][cost 3]    
-Resolve one: 
-* place one token each on two different **projects**
-* place one token on one **project** and return Rapid Prototyping to your hand.
-
-**Holodeck Malfunction**  
-**Routine Holodeck Maintenance**  
-[][][]  
-[][cost 2]  
-Resolve one:
-* Activate. Exploit.
-* Play two crew, reducing the cost of each by 2.
-
-**Picard Maneuver**(Trek reference)  
-**Hyperspace Ambush**  
-[][][]  
-[][cost 1]  
-Maneuver. You may ignore any on arrival effects controlled by your opponent. You may immediately take another action.
-
-**Overclocked**  
-[][][]  
-[][]  
-Choose a weapons system and resolve one: 
-* The system takes damage equal to the number of tokens on it.
-* Remove all tokens from the system. It cannot be used for the rest of the turn.
-
-**Feedback**  
-[][][]  
-[][]  
-Choose a capital ship and resolve one:
-* For the rest of the turn, this capital ship takes 1 additional damage every time it takes damage.
-* For the rest of the turn, this capital ship deals 1 damage every time it takes damage.
-
-**All Must Rest**  
-[][][]  
-[][]  
-End the turn.  
 
 ##UPGRADES
 **Solid State Buffer** (Trek reference)  
