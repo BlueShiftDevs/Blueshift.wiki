@@ -1,3 +1,8 @@
+[Neutral](#neutral)  
+[Synedrion](#synedrion)  
+[Independents](#independents)  
+[Teachnozealots](#technozealots)  
+
 ####**Recruit Strategy**  
 *[A, E, M][Cards 2][BRN 2]*  
 >Reveal -> Search your fleet deck for a Crew card and place it in your hand.
@@ -36,3 +41,11 @@
 ####**Commercialization Strategy**  
 *[A, A, E, E][Cards 1][BRN 1]*  
 >Reveal -> Gain $3 or $1 for each asset you control with any amount of $ on it.
+
+###Neutral
+
+###Synedrion
+
+###Independents
+
+###Technozealots
