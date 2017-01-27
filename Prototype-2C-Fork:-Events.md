@@ -28,7 +28,7 @@ How do events interact with wildcard action tokens? Can you use a wildcard actio
 ####**Opportunism**  
 *[E][Burn 3]*  
 *[Cost 1][EVENT]*  
->Maneuver, then unload an asset. You may choose an asset you don't control if you control its location.
+>Maneuver, then unload an asset at the destination. You may choose to unload an asset you don't control if you control the destination.
 
 ####**Palladium Rush**
 *[E][Burn 2]*  
@@ -55,48 +55,56 @@ How do events interact with wildcard action tokens? Can you use a wildcard actio
 *[Cost 0][EVENT]*  
 >Activate an ability on a ship, then ON a card attached to that ship.
 
-####**Full Burn** (formerly Maneuver Event A)
+####**Full Burn** 
 *[M][Burn 3]*  
 *[Cost 1][EVENT]*  
 >Maneuver, increasing distance by 1. You may ignore any departure or arrival effects.
+[NOTE: formerly Maneuver Event A]
 
 ####**Windfall**  
 *[E][Burn 1]*  
 *[Cost 2][EVENT]*  
 >Exploit, then draw a card for each $ you gain.
+[NOTE: formerly exploit event A)
 
 ####**Conservation Study**  
 *[A][Burn 2]*  
 *[Cost 0][EVENT]* 
 >Gain $7, then lose 1 VP unless your opponent depleted a location this cycle.
+[NOTE: formerly exploit event]
 
-####**Rear Admiral Marcus Garrick** (Formerly burn event, MOVE THIS)  
+####**Rear Admiral Marcus Garrick**   
 *[A M][Burn 2][Max 1]*  
 *[Cost 5][CREW: Admiral]*  
 >You may only have one admiral.
 >
 >When you burn a card, you may place it your hand after resolving the effect, then OFF this.
+[NOTE: formerly burn event, move this to crew]
 
-####**CWO Jorge Rodriguez** (Formerly defense event, MOVE THIS)
+####**CWO Jorge Rodriguez** 
 *[A E M][Burn 1][Max 1]*  
 *[Cost 3][CREW: Officer]*  
 >When this ship would take damage, you may maneuver to an adjacent explored location, then OFF this.
+[NOTE: formerly defense event, move this to crew]
 
-####**Emergency Repairs** (formerly repair event) 
+####**Emergency Repairs** 
 *[A][Burn 3]*  
 *[Cost 3][EVENT]*  
 >BRN up to three cards, then remove BRN damage from your ships.
+[NOTE: formerly repair event]
 
-####**Unexpected Discovery** (formerly deplete event) 
+####**Unexpected Discovery** 
 *[E][Burn 2]*  
 *[Cost 0][EVENT]*  
 >Exploit an asteroid or giant, then if this location is depleted place two exploit tokens on it.
+[NOTE: formerly deplete event]
 
 ###Synedrion
-####**Logistical Ramifications** (formerly attack event) 
+####**Logistical Ramifications**  
 *[A][Burn 1]*  
 *[Cost 2][EVENT]*  
 >Activate a weapon, then if you dealt any damage, your opponent discards two cards at random.
+[NOTE: formerly attack event]
 
 ####**Manifest Destiny** (formerly victory event)
 *[M][Burn 3][Max 1]*  
@@ -124,56 +132,58 @@ How do events interact with wildcard action tokens? Can you use a wildcard actio
 RESUME FROM HERE
 <hr/>
 
-**Requisitioning**
-[][][]  
-[][cost 0]    
-Play only when you control this location. Choose a **hostile** **station** and remove all resources from it. Gain that many resources. -- I assume this can be rephrased to be shorter
+####**Requisitioning**
+*[X][Burn 2]*  
+*[Cost 2][EVENT: Orders]*  
+>Exploit, then if you control the exploited location, unload 1 from all assets at the location (including assets you don't control).
 
-**Body Double**  
-[][][]  
-[][cost 0]  
-Play only when a unique Crew you controlled was killed this turn. Remove a Crew that was killed this turn from your dead pile and place it in your hand.
+####**Body Double**  
+*[E][Burn 2]*  
+*[Cost 0][EVENT: Espionage]*  
+>Take a unique crew from your discard and play it, ignoring all costs.
+[NOTE: fair because you aren't getting the exploit]
 
-**Hostile Takeover**  
-[][][]  
-[][cost 1]  
-Play only when you control this location. Choose a station. You control this station until you lose control of this location.
+####**Hostile Takeover**  
+*[E][Burn 2]*  
+*[Cost 1][EVENT: Piracy]*  
+>Attach this to an asset. You control this asset.
+>
+>Cycle -> If you do not control this location, discard this.
 
 ###Independents
-####**Mining Event A**  
-*[E M][Burn 2][Max 2]*  
-*[Cost 5]*  
->Play this when you exploit an Asteroid. 
->
->Gain $8.  
+####**Rare Minerals**  
+*[E][Burn 2]*  
+*[Cost 5][EVENT: Commercial]*  
+>Exploit an asteroid, then gain $8.  
+[NOTE: formerly Mining Event A]
 
-####**Mining Event B**  
-*[E M][Burn 2][Max 2]*  
-*[Cost 2]*  
->Play this when you exploit.
->
->Draw cards equal to the remaining exploit tokens on the location.
+####**Supply and Demand**  
+*[E][Burn 2]*  
+*[Cost 2][EVENT: Commercial]*  
+>Exploit, then draw cards equal to the remaining exploit tokens on the location.
+[NOTE: formerly Mining Event B]
 
-####**Mining Event C**  
-*[A M][Burn 2][Max 2]*  
-*[Cost 1]*  
->Play this when you exploit a giant.
->
->Exploit.
+####**Overtime**  
+*[E][Burn 2]*  
+*[Cost 0][EVENT: Commercial]*  
+>Exploit, then if the location is a giant, exploit.
+[NOTE: formerly Mining Event C]
 
-####**Prosperity Event A**  
-*[A, E, M][Burn 1][Max 2]*  
-*[Cost 0]*  
->Play this at the start of the Strategy phase.
+####**Prosperity**  
+*[A][Burn 1]*  
+*[Cost 0][EVENT: Celebration]*  
+>Attach this to your fleet. Whenever you gain at least $2, place $1 on this.
 >
->If you gained at least $6 from cycle effects, you and your opponent gain 1 VP.
+>Cycle -> If this has $10 on it, gain 1 VP, then discard this.
+[NOTE: formerly Prosperity Event A]
 
-####**Prosperity Event B**  
-*[A, E, M][Burn 1][Max 2]*  
+####**Wheeling and Dealing**  
+*[A][Burn 1][Max 2]*  
 *[Cost 10]*  
 >Play this at the start of the Strategy phase.
 >
 >You gain 1 VP. Your opponent gains $5. 
+[NOTE: formerly Prosperity Event B, and please god rename this]
 
 ####**Construction Event**  
 *[A][Burn 1][Max 2]*  
