@@ -1,12 +1,34 @@
 >List all crew here, order by faction.
 
 ###Neutral
+####**Engineering Crew**  
+*[E][Burn 1][Max 2]*  
+*[Cost 2]*  
+>Cycle -> $1: Remove 1 DMG from this ship.
+
 **! "Razor" McKenzie**: Neutral Crew - Pilot, Activate - Exploit - Maneuver, power 2, cost 1: You are immune to damage caused by locations.
 
 **! Reznus Graves, Bounty Hunter**  
 Deactivate an enemy crew until bounty paid
 
 ###Synedrion
+####**! Victory Crew**  
+*[A E M][Burn 2][Max 1]*  
+*[Cost 3][Control 1]*
+>Merit 3.
+>  
+>Cycle -> If you control this location and it is not depleted, Victory Crew earns 1 VP.
+
+####**! Gunner Crew**  
+*[A M][Burn 2][Max 1]*  
+*[Cost 4]*  
+>When you would deal DMG to a capital ship, OFF: Destroy one (weapon) upgrade.
+
+####**!Science Crew**  
+*[A][Burn 2]*  
+*[Cost 3]*  
+>X -> If this location is terrestrial, you may choose not to remove an exploit counter.
+
 !**Captain William Jakande**
 
 **!Admiral Trenton Blake**  
@@ -64,6 +86,16 @@ The first time each turn your opponent would gain any resources at this location
 When Fugitive Noble is killed, take all resources from him.
 
 ###Independents
+####**!Merchant Crew**  
+*[E, M][Burn 2][Max 1]*  
+*[Cost 2]*  
+>When you play an event, reduce the cost by $1.
+
+####**Mining Crew**  
+*[A, M][Burn 2]*  
+*[Cost 2]*  
+>X -> Off: Draw 1 card.
+
 **! Captain Morris Bridger**  
 CREW: Officer - Veteran  
 [][][]  
