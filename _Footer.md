@@ -2,4 +2,4 @@
 [Locations](Cards-Locations) - [Fleets](Cards-Fleets) - [Capital Ships](Cards-Capital-Ships) - [Strategies](Cards-Strategies)  
 [Assets](Cards-Assets) - [Events](Cards-Events) - [Crew](Cards-Crew) - [Upgrades](Cards-Upgrades)  
 [Game Rules](Game-Rules) (out of date 12-2-2016) - [Lore](Big-Book-of-Lore)  
-[Alliance Cards](Alliance-Card-Prototypes) - [Independent Cards](Independents-Card-Prototypes) - [Technozealot Cards](Technozealot-Card-Prototypes) - [Neutral Cards](Neutral-Card-Prototypes)
+[Synedrion](https://github.com/FarCryFromHuman/Blueshift/wiki/Faction-Card-Lists#synedrion) - [Independent](https://github.com/FarCryFromHuman/Blueshift/wiki/Faction-Card-Lists#independents) - [Technozealot](https://github.com/FarCryFromHuman/Blueshift/wiki/Faction-Card-Lists#technozealots) - [Neutral](https://github.com/FarCryFromHuman/Blueshift/wiki/Faction-Card-Lists#neutral)
