@@ -8,6 +8,44 @@
 At the end of each turn, place one token on Solar Collector.  
 
 ###Synedrion
+####**Damage Asset**  
+*[A E][Burn 2][Max 2]*  
+*[Cost 3][Hull 3][Control 1]*  
+>Arrival -> $1: Deal 1 DMG to arriving ship.  
+>
+>Cycle -> Deal 1 DMG.
+
+####**Attack Asset**  
+*[A M][Burn 2][Max 2]*  
+*[Cost 4][Hull 5][Control 1]*  
+>Activate, $2, BRN: Deal BRN DMG. 
+
+####**Repair Asset**  
+*[E M][Burn 1][Max 2]*  
+*[Cost 2][Hull 5]*  
+>Activate, BRN: Remove BRN DMG from a card you control at this location.
+
+####**! Control Asset**  
+*[A E M][Burn 3][Max 1]*  
+*[Cost 3][Hull 6][Control 2]*  
+>Asteroid or Terrestrial only.
+>
+>Cycle -> Remove 2 DMG from Control Asset.
+
+####**^ Tax Asset A**  
+*[A M][Burn 1][Max 3]*  
+*[Cost 1][Hull 4][Control 1]*  
+>Asteroid or Terrestrial only.
+>
+>Cycle -> If you control this location, gain $1.
+
+####**^ Tax Asset B**  
+*[A E][Burn 2][Max 3]*  
+*[Cost 1][Hull 4][Control 1]*  
+>Asteroid or Terrestrial only.
+>
+>Cycle -> If you control this location and it is not depleted, gain $2.  
+
 **Skyhook**  
 ASSET: Station    
 [][][]  
@@ -23,6 +61,65 @@ Podsvetie can have up to two non-engine upgrades attached to it.
 When you would kill a non-squad crew that your opponent controls, you may instead place it beneath Podsvetie and place 1 VP on Podsvetie.
 
 ###Independents
+####**^ Exploit Asset A**  
+*[E M][Burn 2][Max 2]*  
+*[Cost 1][Hull 3]*  
+>Giant only.  
+>
+>Exploit -> Place 1 TKN on this.  
+>
+>When this has 2 TKN on it, it is worth 1 VP.
+
+####**Exploit Asset B**  
+*[A, E][Burn 1][Max 2]*  
+*[Cost 2][Hull 4]*  
+>Cargo 10.  
+>
+>Activate, OFF, $2: Exploit, store $5 or draw two cards.
+
+####**Exploit/Control Asset**  
+*[A, E][Burn 1][Max 2]*  
+*[Cost 2][Hull 4][Control 1]*  
+>Cargo 8.
+>
+>Activate, OFF: Exploit if you control this location.  
+>Cycle -> Store $2. Unload.
+
+####**Cargo Asset A**  
+*[A, M][Burn 1][Max 2]*  
+*[Cost 1][Hull 2]*  
+>Cargo 3. 
+>  
+>Cycle -> Move this up to distance 3. Unload.
+
+####**Cargo Asset B**  
+*[A, M][Burn 1][Max 2]*  
+*[Cost 2][Hull 4]*  
+>Cargo 5.  
+>
+>Cycle -> Move this up to distance 2. Unload.
+
+####**Collector Asset A**  
+*[A, E][Burn 2][Max 2]*  
+*[Cost 0][Hull 3]*  
+>Cargo 6. 
+>
+>Cycle -> Store $1. If this location is a Giant, store $1. Unload.
+
+####**Collector Asset B**  
+*[E, M][Burn 1][Max 2]*  
+*[Cost 1][Hull 3]*  
+>Cargo 4, or Cargo 8 if this location is an Asteroid.
+>
+>Cycle -> $2: Store $4. Unload.
+
+####**!Trade Asset**  
+*[A, E, M][Burn 2][Max 1]*  
+*[Cost 3][Hull 6][Control 1]*  
+>Cargo 10.
+>
+>Cycle -> Play a cargo asset from discard. Unload.  
+
 **Magnetic Raker**  
 ASSET: Station  
 [][]  
