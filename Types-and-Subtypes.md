@@ -1,3 +1,5 @@
+>Definitely out of date. Especially pre-event writing.
+
 Major subtypes and their mechanical implementations can go here for now
 
 ##Location
