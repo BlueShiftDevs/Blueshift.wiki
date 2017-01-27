@@ -1,4 +1,7 @@
->List all assets here, order by faction.
+[Neutral](#neutral)  
+[Synedrion](#synedrion)  
+[Independents](#independents)  
+[Teachnozealots](#technozealots)  
 
 ###Neutral
 **Solar Collector** - Satellite  
