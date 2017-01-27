@@ -1,5 +1,33 @@
 >List all fleet cards here, order by faction.
 
+####**Control Fleet**  
+*[Strategy 3/6][Fleet 45]*
+>Cycle -> If you control the most locations, place 1 VP on this.
+>
+>Reduce the cost of the first asset you play each cycle by $1.
+
+####**Exploration Fleet**  
+*[Strategy 3/6][Fleet 45]*
+>Explore -> OFF: Gain $2.
+>
+>Cycle -> If all locations are explored, place 2 VP on this.
+>
+>When a capital ship would take DMG from a location, $X: Prevent X DMG.
+
+####**Colonization Fleet**  
+*[Strategy 3/6][Fleet 45]*
+>Explore -> OFF: Draw 2 cards.
+>
+>When this is OFF, reduce the cost of all **installations** by $2.
+>
+>Cycle -> Place 1 VP on an **installation** you control without any VP.
+
+####**Deplete Fleet**  
+*[Strategy 3/6][Fleet 45]*
+>Deplete -> OFF: Place 2 VP.
+>
+>Exploit -> BRN, OFF: Gain BRN $. 
+
 ###Synedrion
 
 **G.R.A.I.L.**  (yes this name is horrible, don't worry I'll change it)  
