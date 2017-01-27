@@ -15,11 +15,6 @@
 ##ASSETS
 
 ##CREW
-**! Captain Morris Bridger**  
-CREW: Officer - Veteran  
-[][][]  
-[][]  
-When you play a weapons system upgrade, you may attach it to a ship asset you control at this location that has no upgrades.
 
 ##EVENTS
 **Human Shield**  
