@@ -17,61 +17,7 @@
 ##ASSETS
 
 ##CREW
-!**Captain William Jakande**
 
-**!Admiral Trenton Blake**  
-CREW: Admiral  
-[][][]  
-[][cost 3]    
-You may only have one **admiral** in play at once.  
-
-All your capital ships at this location gain: "The first time you Burn when using an ability on a **weapons system** each turn, place the burned card in your hand instead of your discard pile."
-
-**!Admiral Chelsie Lockheart**  
-CREW: Admiral  
-[][][]  
-[][cost 2]   
-You may only have one **admiral** in play at once.
-
-For the purposes of determining control of this location, ignore one capital ship controlled by your opponent.
-
-
-**!Morgana**  
-CREW: Assassin  
-[][][]  
-[][cost 3][crew cost 0]  
-Activate, 2R: Move Morgana to an opponent's capital ship.  
-Activate, end your turn: Only use this ability when Morgana is on an opponent's capital ship. Choose a non-squad crew on that ship. Kill that crew and place 1 VP on Morgana. Move Morgana back to your capital ship.
-
-**Loyal Retainer**  
-CREW: Soldier  
-[][][]  
-[][cost 2][crew cost: 1]  
-Activate, Burn: Use only if your opponent has a Crew occupying this capital ship. Your opponent Burns. If your PWR is equal to or greater than your opponent's PWR, kill an opponent's Crew on this capital ship.
-
-When a unique Crew you control on this capital ship would be killed, you may kill Loyal Retainer to prevent the effect.
-
-**Disgraced Captain**  
-[][][]  
-[][]  
-CREW: Officer  
-Play only at a location you control. Play on an opponent's capital ship.  
-Your opponent's presence is reduced by 1 at this location.
-
-**Incompetent Officer**  
-[][][]  
-[][]  
-CREW: Officer  
-Play only at a location you control. Play on an opponent's capital ship.  
-When your opponent is resolving an Activate ability on this ship, reduce PWR by 1.
-
-**Fugitive Noble**  
-[][][]  
-[][]  
-CREW: Noble  
-Play only at a location you control. Play on an opponent's capital ship.  
-The first time each turn your opponent would gain any resources at this location, place 1 resource on Fugitive Noble.  
-When Fugitive Noble is killed, take all resources from him.
 
 ##EVENTS
 **Albion Academy Graduation**  
