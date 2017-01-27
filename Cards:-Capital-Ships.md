@@ -1,7 +1,10 @@
->List all capital ships here, order by faction.
+[Neutral](#neutral)  
+[Synedrion](#synedrion)  
+[Independents](#independents)  
+[Teachnozealots](#technozealots)  
 
 ###Neutral
-
+???
 
 ###Synedrion
 ####**Control Ship**  
