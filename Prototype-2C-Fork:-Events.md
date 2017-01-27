@@ -9,6 +9,9 @@ These types are only for internal use; they will not be used as subtypes
 * Replacement: these events will not give the player an action back, instead having a powerful, unique effect
 * Tempo: these events will grant at least two actions, typically with an additional cost
 
+###Removal of one per location
+One per location is unnecessary with 2-per deck limit. If needed in rare circumstances, these effects will reside in the text box. (example: Admirals and Captains)
+
 ###Outstanding questions
 Do event cards need action icons?  Should they instead feature the icon(s) of the actions that use them?  
 Can we bring the cost down on most events since they don't grant extra actions/plays now?  
@@ -18,138 +21,108 @@ How do events interact with wildcard action tokens? Can you use a wildcard actio
 ###Template
 ####**Card Name**  
 *[ICON(S)][Burn X][Max X (Default 2)]*  
-*[Cost X]*  
-*[TYPE: Subtypes]*  
+*[Cost X][TYPE: Subtypes]*  
 >Card Text.
 
 ###Neutral
 ####**Opportunism**  
 *[E][Burn 3]*  
-*[Cost 1]*
-*[EVENT]*  
+*[Cost 1][EVENT]*  
 >Maneuver, then unload an asset. You may choose an asset you don't control if you control its location.
 
 ####**Palladium Rush**
 *[E][Burn 2]*  
-*[Cost 1]*
-*[EVENT: Job]*    
->Discard your hand, then maneuver to an unexplored location within 2. If it is an asteroid, exploit.
+*[Cost 1][EVENT: Job]*    
+>Discard your hand, then maneuver to an unexplored location. If it is an asteroid, exploit.
 
 ####**Gravity Assist**
 *[M][Burn 2]*  
-*[Cost 4]*  
-*[EVENT: Tactic]*     
+*[Cost 4][EVENT: Tactic]*     
 >Maneuver a ship twice. Your first maneuver must not be to a location occupied by your opponent.
 
 ####**Engage Warp Drive**
 *[M][Burn 1]*  
-*[Cost 3]*  
-*[EVENT: Order]*  
-Place a ship in hyperspace and attach this to your fleet. When you reveal a strategy, you may maneuver the ship to any explored location and discard this.
+*[Cost 3][EVENT: Order]*  
+>Place a ship in hyperspace and attach this to your fleet. When you reveal a strategy, you may maneuver the ship to any explored location and discard this.
 
 ####**Full Power to Weapons!**  
 *[A][Burn 1]*  
-*[Cost 0]*  
-*[EVENT: Order]*   
+*[Cost 0][EVENT: Order]*   
 >Activate a weapon and increase any damage it deals by 2. OFF the weapon.
 
 ####**Coolant Flush**  
 *[A][Burn 0]*  
-*[Cost 0]*  
-*[EVENT]*  
-Activate an ability on a ship, then ON a card attached to that ship.
+*[Cost 0][EVENT]*  
+>Activate an ability on a ship, then ON a card attached to that ship.
 
-####**Maneuver Event A** (formerly Maneuver Event A)
+####**Full Burn** (formerly Maneuver Event A)
 *[M][Burn 3]*  
-*[Cost 1]*  
+*[Cost 1][EVENT]*  
 >Maneuver, increasing distance by 1. You may ignore any departure or arrival effects.
 
-####**Maneuver Event B**  
-*[A E][Burn 3][Max 2]*  
-*[Cost 3]*  
->When you maneuver, you may play this.  
+####**Windfall**  
+*[E][Burn 1]*  
+*[Cost 2][EVENT]*  
+>Exploit, then draw a card for each $ you gain.
+
+####**Conservation Study**  
+*[A][Burn 2]*  
+*[Cost 0][EVENT]* 
+>Gain $7, then lose 1 VP unless your opponent depleted a location this cycle.
+
+####**Rear Admiral Marcus Garrick** (Formerly burn event, MOVE THIS)  
+*[A M][Burn 2][Max 1]*  
+*[Cost 5][CREW: Admiral]*  
+>You may only have one admiral.
 >
->Move to an unexplored location. If it is an asteroid, exploit.
+>When you burn a card, you may place it your hand after resolving the effect, then OFF this.
 
-####**Exploit Event**  
-*[A E][Burn 1][Max 2]*  
-*[Cost 2]*  
->When you exploit, you may play this.
->
->Draw a card for each $ you gain.
+####**CWO Jorge Rodriguez** (Formerly defense event, MOVE THIS)
+*[A E M][Burn 1][Max 1]*  
+*[Cost 3][CREW: Officer]*  
+>When this ship would take damage, you may maneuver to an adjacent explored location, then OFF this.
 
-####**Deplete Event**  
-*[E M][Burn 2][Max 2]*  
-*[Cost 0]* 
->When your opponent depletes a location, you may play this.
->
->Gain $7 and remove 1 VP from your fleet.
+####**Emergency Repairs** (formerly repair event) 
+*[A][Burn 3]*  
+*[Cost 3][EVENT]*  
+>BRN up to three cards, then remove BRN damage from your ships.
 
-####**Burn Event**  
-*[A M][Burn 3][Max 2]*  
-*[Cost 0]*  
->When you burn, you may play this.
->
->Place the card you burned into your hand after resolving the effect that burned it.
-
-####**Defense Event**  
-*[M][Burn 1][Max 2]*  
-*[Cost 4]*  
->When a capital ship would take DMG, you may play this.
->
->BRN: Prevent up to BRN DMG. You may maneuver the ship to an adjacent explored location.
-
-####**Repair Event**  
-*[A E][Burn 3][Max 2]*  
-*[Cost 4]*  
->When the deployment phase begins, you may play this.
->
->BRN, BRN: Remove BRN DMG shared among any cards you control.
-
-####**Coolant Event**  
-*[A][Burn 1][Max 2]*  
-*[Cost 0]*  
->After you take an upgrade offline, you may play this.  
->  
->Bring the upgrade online.
-
-####**Replenish Event**  
-*[E M][Burn 2][Max 2]*  
-*[Cost 0]*  
->Play this when you deplete an Asteroid or Giant.  
->  
->Add 2 exploit tokens to the depleted location.
+####**Unexpected Discovery** (formerly deplete event) 
+*[E][Burn 2]*  
+*[Cost 0][EVENT]*  
+>Exploit an asteroid or giant, then if this location is depleted place two exploit tokens on it.
 
 ###Synedrion
-####**Attack Event**  
-*[E M][Burn 1][Max 2]*  
-*[Cost 2]*  
->When you deal any amount of DMG, you may play this.  
->
->Your opponent discards two random cards.
+####**Logistical Ramifications** (formerly attack event) 
+*[A][Burn 1]*  
+*[Cost 2][EVENT]*  
+>Activate a weapon, then if you dealt any damage, your opponent discards two cards at random.
 
-####**Victory Event**  
-*[A E M][Burn 3][Max 2]*  
-*[Cost 3]*  
->When you destroy an Asset your opponent controls, you may play this.
-> 
->Gain 1 VP and draw a card.
+####**Manifest Destiny** (formerly victory event)
+*[M][Burn 3][Max 1]*  
+*[Cost 5][EVENT]*  
+>Maneuver, then if you destroyed an asset your opponent controlled this cycle, gain 1 VP.
+>Shuffle this into your deck.
 
-**Albion Academy Graduation**  
-[][][]  
-[][]  
-EVENT: Celebration  
-Look at the top ten cards of your deck and choose up to three officers. Play them in any order, paying all costs. Shuffle your deck.
+####**Albion Academy Graduation**  
+*[E][Burn 2][Max 1]*  
+*[Cost 3][EVENT: Celebration]*  
+>Look at the top ten cards of your deck and choose up to three officers, then add them to your hand. Shuffle your deck.
 
-**Tactical Kinetic Assault**    
-[][][]    
-[][cost 3]  
-Choose a kinetic weapon system. Deal 3 unpreventable damage to a station and 3 unpreventable damage to a ship. You may not use this system for the rest of the turn. 
+####**Banshee Loop** (formerly Tactical Kinetic Assault, move to Independents?)   
+*[M][Burn 2][Max 1]*  
+*[Cost 3][EVENT: Tactic - Piloting]*  
+>Maneuver a ship, then deal 3 unblockable damage at its location. OFF all cards attached to the ship and end your action phase. 
 
-**Sleeper Agent**  
-[][][]  
-[][cost 1]  
-Play only when your opponent has at least 10 VP. Kill a unique crew. Shuffle Sleeper Agent back into your deck.
+####**Sleeper Agent**  
+*[A][Burn 2][Max 1]*  
+*[Cost 1][EVENT: Espionage]*  
+>Play only when your opponent has at least 8 VP. Kill a unique crew. 
+>Shuffle this into your deck.
+
+<hr/>
+RESUME FROM HERE
+<hr/>
 
 **Requisitioning**
 [][][]  
