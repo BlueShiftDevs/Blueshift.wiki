@@ -1,3 +1,5 @@
-[Prototype 2](Prototype-2-Cards) - [Prototype 1](Prototype-1-Cards)  
+[Prototype 2B](Prototype-2B-Fork-Energy) - [Prototype 2](Prototype-2-Cards) - [Prototype 1](Prototype-1-Cards)  
+[Locations](Cards-Locations) - [Fleets](Cards-Fleets) - [Capital Ships](Cards-Capital-Ships) - [Strategies](Cards-Strategies)  
+[Assets](Cards-Assets) - [Events](Cards-Events) - [Crew](Cards-Crew) - [Upgrades](Cards-Upgrades)  
 [Game Rules](Game-Rules) (out of date 12-2-2016) - [Lore](Big-Book-of-Lore)  
 [Alliance Cards](Alliance-Card-Prototypes) - [Independent Cards](Independents-Card-Prototypes) - [Technozealot Cards](Technozealot-Card-Prototypes) - [Neutral Cards](Neutral-Card-Prototypes)
