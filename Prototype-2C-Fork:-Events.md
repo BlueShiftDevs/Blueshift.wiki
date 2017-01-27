@@ -7,6 +7,7 @@ These types are only for internal use; they will not be used as subtypes
 * Enhancement: these events will give back the action used to play them and enhance that action
 * Conversion: these events will give the player a different action than the one used to play it
 * Replacement: these events will not give the player an action back, instead having a powerful, unique effect
+* Tempo: these events will grant at least two actions, typically with an additional cost
 
 ###Outstanding questions
 Do event cards need action icons?  Should they instead feature the icon(s) of the actions that use them?  
@@ -14,43 +15,54 @@ Can we bring the cost down on most events since they don't grant extra actions/p
 How do events interact with wildcard action tokens? Can you use a wildcard action token to play any event, or do you have to discard a card to choose an action, then play an event to replace it?
 
 #Card Rewrites
+###Template
+####**Card Name**  
+*[ICON(S)][Burn X][Max X (Default 2)]*  
+*[Cost X]*  
+*[TYPE: Subtypes]*  
+>Card Text.
+
 ###Neutral
-**Opportunism**  
-[Exploit][Maneuver]  
-[power 3][cost 1]  
-Play only when you control this location. Choose a **station**, **satellite** or **installation** you do not own. You gain control of it until the end of the turn.
+####**Opportunism**  
+*[E][Burn 3]*  
+*[Cost 1]*
+*[EVENT]*  
+>Maneuver, then unload an asset. You may choose an asset you don't control if you control its location.
 
-**Palladium Rush** - Job  
-[Activate][Maneuver]  
-[power 2][cost 1]  
-Maneuver up to two times. Your final Maneuver must be to an unexplored location. If it is an **asteroid**, Exploit.
+####**Palladium Rush**
+*[E][Burn 2]*  
+*[Cost 1]*
+*[EVENT: Job]*    
+>Discard your hand, then maneuver to an unexplored location within 2. If it is an asteroid, exploit.
 
-**Gravity Assist** - Tactic  
-[Activate][Maneuver]  
-[power 2][cost 2]   
-Maneuver two times. Your first Maneuver must not be to a location occupied by your opponent.
+####**Gravity Assist**
+*[M][Burn 2]*  
+*[Cost 4]*  
+*[EVENT: Tactic]*     
+>Maneuver a ship twice. Your first maneuver must not be to a location occupied by your opponent.
 
-**Engage Warp Drive** - Order  
-[Activate][Maneuver]  
-[power 1][cost 3]  
-Remove your capital ship from this location. It is considered to be in hyperspace. When your turn begins, Maneuver the ship to any explored location.
-
-**Full Power to Weapons!** - Order  
-[Activate]  
-[cost 1][power 1]  
-Activate a **weapon system**. Increase any damage dealt by 2. -- Do we need to include "Paying all costs" ?
-
-**Coolant Flush**  
-[Activate]  
-[cost 0][[power ]  
-Activate an ability that said it can't be used again this turn, paying all costs.
-
-####**Maneuver Event A**  
-*[A E][Burn 3][Max 2]*  
+####**Engage Warp Drive**
+*[M][Burn 1]*  
 *[Cost 3]*  
->When you maneuver, you may play this.  
->
->Increase your maneuver distance by 1. You may ignore any triggered effects you choose.
+*[EVENT: Order]*  
+Place a ship in hyperspace and attach this to your fleet. When you reveal a strategy, you may maneuver the ship to any explored location and discard this.
+
+####**Full Power to Weapons!**  
+*[A][Burn 1]*  
+*[Cost 0]*  
+*[EVENT: Order]*   
+>Activate a weapon and increase any damage it deals by 2. OFF the weapon.
+
+####**Coolant Flush**  
+*[A][Burn 0]*  
+*[Cost 0]*  
+*[EVENT]*  
+Activate an ability on a ship, then ON a card attached to that ship.
+
+####**Maneuver Event A** (formerly Maneuver Event A)
+*[M][Burn 3]*  
+*[Cost 1]*  
+>Maneuver, increasing distance by 1. You may ignore any departure or arrival effects.
 
 ####**Maneuver Event B**  
 *[A E][Burn 3][Max 2]*  
