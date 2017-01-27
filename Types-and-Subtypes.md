@@ -36,7 +36,7 @@ Tactic
 System
 * Weapon  
   * Energy
-  * Kinetic
+  * Ballistic
 
 Armor  
 Facility
