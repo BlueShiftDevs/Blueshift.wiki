@@ -13,35 +13,6 @@
 ##FLEETS  
 
 ##ASSETS
-**Magnetic Raker**  
-ASSET: Station  
-[][]  
-[][cost 3][hull 2]  
-Deploy only at a **rocky** or **asteroid** location.  
-At the start of the turn, place $3 on Magnetic Raker.
-
-**Reclaimer**  
-ASSET: Ship - Mining  
-[][]  
-[][][hull 5]  
-At the start of the turn, gain 1 Resource if there is a face down card at this location. -- Seems underpowered, especially given cost.  
-At the start of the turn, if this location is **debris**, gain 1 Resource. --This almost never happens, seems way underpowered.  
-
-**!The Moby** -- UPDATE ME  
-ASSET: Ship - Cargo  
-[][][]  
-[][hull 6]  
-When your turn begins, you may Burn and move Moby Dick up to PWR distance.  
-Activate: Remove any number of resources from an Asset you control at this location and place them on Moby Dick.  
-Activate: Use only when a capital ship you control occupies this location. Take any number of resources from Moby Dick.  
-
-**Pelican Class Hauler**  
-ASSET: Ship - Cargo  
-[][][]  
-[][hull 4]  
-When your turn begins, you may move Pelican Class Hauler to any location occupied by an installation or station asset you control.  
-When your turn ends, if this location is occupied by a capital ship you control, you may take any number of resources from Pelican Class Hauler.  
-Activate, Burn: Remove PWR resources from any Assets you control at this location and place them on Pelican Class Hauler.  
 
 ##CREW
 **! Captain Morris Bridger**  
