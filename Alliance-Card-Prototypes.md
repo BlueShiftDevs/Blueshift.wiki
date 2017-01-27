@@ -15,19 +15,6 @@
 ##CAPITAL SHIPS
 
 ##ASSETS
-**Skyhook**  
-ASSET: Station    
-[][][]  
-[][cost 4][hull 4]  
-At the start of your turn, 
-When you Exploit, gain 2 resources.  
-
-**!Podsvetie**  
-ASSET: Installation  
-[][][]  
-[][][hull 10][control 2]  
-Podsvetie can have up to two non-engine upgrades attached to it.  
-When you would kill a non-squad crew that your opponent controls, you may instead place it beneath Podsvetie and place 1 VP on Podsvetie.
 
 ##CREW
 !**Captain William Jakande**
