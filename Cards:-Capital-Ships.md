@@ -4,6 +4,28 @@
 
 
 ###Synedrion
+####**Control Ship**  
+*[Hull 12][Control 2]*  
+>If you control this location, your opponent may not exploit it.
+>
+>Activate: If you control this location, play an Asset from your hand, reducing the cost by your control value.
+>
+>Activate, $1: Deal 1 DMG.  
+
+####**Scout Ship**  
+*[Hull 8][Control 1]*  
+>Explore -> Gain $1.  
+>
+>Maneuver -> $2: Increase your distance by 1.  
+> 
+>Maneuver -> Remove all TKN from this and place 1 TKN on this.
+>
+>Activate, TKN: Deal 2 DMG.
+
+####**Guardian Ship** 
+*[Hull 10][Control 1]*  
+>When a friendly Asset at this location takes DMG, you may prevent that DMG and have this take the DMG instead.  
+
 **Accalon**  
 *XM-9800 Experimental Surveyor*  
 [hull 8][command 2][logistics 4]  
@@ -71,7 +93,29 @@
 >Activate, Burn: Deal PWR damage split as you choose among any **ships** or **squadrons**.
 
 ###Independents
+####**Mining Ship**  
+*[Hull 10][Control 1]*  
+>Cycle -> BRN: If BRN card has an exploit icon, exploit.
+> 
+>Exploit -> Place 1 TKN on Mining Ship.
+>
+>Activate, TKN: Deal 1 DMG and gain $1.  
 
+####**Construction Ship**  
+*[Hull 14][Control 2]*  
+>Your hand size is increased by 2.
+>
+>When you deploy an asset here, place 1 TKN on this. 
+>
+>Activate, X TKN: Deploy an asset. X is the cost of the asset.
+
+####**Repair Ship**  
+*[Hull 8][Control 1]*  
+>Cycle -> Remove 1 damage from up to two cards you control here or place 1 TKN on this.
+>
+>Activate, BRN, TKN: Remove BRN damage from a card you control here. 
+>
+>Activate, TKN: Deal 1 DMG, or 2 DMG if the target has no DMG.
 
 ###Technozealots
 
