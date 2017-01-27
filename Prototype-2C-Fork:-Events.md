@@ -117,8 +117,8 @@ How do events interact with wildcard action tokens? Can you use a wildcard actio
 ####**Sleeper Agent**  
 *[A][Burn 2][Max 1]*  
 *[Cost 1][EVENT: Espionage]*  
->Play only when your opponent has at least 8 VP. Kill a unique crew. 
->Shuffle this into your deck.
+>Play only when your opponent has at least 8 VP.  
+>Kill a unique crew, then shuffle this into your deck.
 
 <hr/>
 RESUME FROM HERE
