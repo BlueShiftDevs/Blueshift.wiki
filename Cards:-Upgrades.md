@@ -1,4 +1,7 @@
->List all upgrades here, order by faction.
+[Neutral](#neutral)  
+[Synedrion](#synedrion)  
+[Independents](#independents)  
+[Teachnozealots](#technozealots)  
 
 ###Neutral
 ####**Weapon Upgrade A**  
