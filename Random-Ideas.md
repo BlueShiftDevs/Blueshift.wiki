@@ -1,4 +1,4 @@
-Neutral ships that don't fit with any specific faction.
+Neutral _ships_ that don't fit with any specific faction.
 
 Ship that can move diagonally for "1" movement.
 
@@ -12,7 +12,7 @@ Using Arthurian names for Alliance stuff. Currently all military cap ships will 
 
 Locations with unique card rewards like crew members in FTL (thanks Rev, that's fucking sweet ass)
 
-Board effect cards (space gas, stars, whatever -- good idea but adds complexity, will think over)
+Board effect cards (space gas, stars, whatever -- good idea but adds complexity, will think over) (still not a fan of these)
 
 Asset fleet (fuck names): If you gain $3 in the maintenance phase from assets, gain 1VP. If you gain $6, gain 2VP.
 
