@@ -10,6 +10,11 @@
 * Sort out cost equations
 * Create set of basic triggers
 
+**Prototype 2B**
+* Resource/energy rewrite
+* Event rewrite
+* Weapon subtypes
+
 **Prototype 3**  
 * Create set of major subtypes and associated mechanics
 * Introduce and refine remaining keywords
