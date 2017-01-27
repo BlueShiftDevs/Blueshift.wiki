@@ -15,35 +15,6 @@
 ##CREW
 
 ##EVENTS
-**Opportunism**  
-[Exploit][Maneuver]  
-[power 3][cost 1]  
-Play only when you control this location. Choose a **station**, **satellite** or **installation** you do not own. You gain control of it until the end of the turn.
-
-**Palladium Rush** - Job  
-[Activate][Maneuver]  
-[power 2][cost 1]  
-Maneuver up to two times. Your final Maneuver must be to an unexplored location. If it is an **asteroid**, Exploit.
-
-**Gravity Assist** - Tactic  
-[Activate][Maneuver]  
-[power 2][cost 2]   
-Maneuver two times. Your first Maneuver must not be to a location occupied by your opponent.
-
-**Engage Warp Drive** - Order  
-[Activate][Maneuver]  
-[power 1][cost 3]  
-Remove your capital ship from this location. It is considered to be in hyperspace. When your turn begins, Maneuver the ship to any explored location.
-
-**Full Power to Weapons!** - Order  
-[Activate]  
-[cost 1][power 1]  
-Activate a **weapon system**. Increase any damage dealt by 2. -- Do we need to include "Paying all costs" ?
-
-**Coolant Flush**  
-[Activate]  
-[cost 0][[power ]  
-Activate an ability that said it can't be used again this turn, paying all costs.
 
 ##UPGRADES
 **Fusion Manifold**  
