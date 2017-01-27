@@ -11,17 +11,8 @@
 * HULL: Exists only on Assets. Assets can take this much damage before they are destroyed.
 
 ##ASSETS
-**Solar Collector** - Satellite  
-[hull 2?][control -]  
-[Activate][Move] -- how many icons should assets get?  
-[power 1][cost 2] -- If cost 1, change to start of each turn.  
-At the end of each turn, place one token on Solar Collector.  
 
 ##CREW
-**! "Razor" McKenzie**: Neutral Crew - Pilot, Activate - Exploit - Maneuver, power 2, cost 1: You are immune to damage caused by locations.
-
-**! Reznus Graves, Bounty Hunter**  
-Deactivate an enemy crew until bounty paid
 
 ##EVENTS
 **Opportunism**  
