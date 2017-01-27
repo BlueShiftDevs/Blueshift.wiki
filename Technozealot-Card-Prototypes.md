@@ -13,11 +13,6 @@
 ##FLEETS
 
 ##ASSETS
-**[Von Neumann Probe](http://futurism.com/von-neumann-probe/)** 
-[][]  
-[power][cost 3][hull 1]  
-ASSET: Ship - Drone  
-Activate: Move Von Neumann Probe to an adjacent, unexplored location and explore it. Search your deck for a copy of Von Neumann Probe and place it on top of your deck. -- Should this be rewritten to use end of turn rules instead? Given you know your top card now, should the power be 1, 2, or 3?  
 
 ##CREW
 **! FEDAFA**  
