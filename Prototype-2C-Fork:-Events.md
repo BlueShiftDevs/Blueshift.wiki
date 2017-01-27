@@ -58,19 +58,19 @@ How do events interact with wildcard action tokens? Can you use a wildcard actio
 ####**Full Burn** 
 *[M][Burn 3]*  
 *[Cost 1][EVENT]*  
->Maneuver, increasing distance by 1. You may ignore any departure or arrival effects.
+>Maneuver, increasing distance by 1. You may ignore any departure or arrival effects.  
 [NOTE: formerly Maneuver Event A]
 
 ####**Windfall**  
 *[E][Burn 1]*  
 *[Cost 2][EVENT]*  
->Exploit, then draw a card for each $ you gain.
+>Exploit, then draw a card for each $ you gain.  
 [NOTE: formerly exploit event A)
 
 ####**Conservation Study**  
 *[A][Burn 2]*  
 *[Cost 0][EVENT]* 
->Gain $7, then lose 1 VP unless your opponent depleted a location this cycle.
+>Gain $7, then lose 1 VP unless your opponent depleted a location this cycle.  
 [NOTE: formerly exploit event]
 
 ####**Rear Admiral Marcus Garrick**   
@@ -78,32 +78,32 @@ How do events interact with wildcard action tokens? Can you use a wildcard actio
 *[Cost 5][CREW: Admiral]*  
 >You may only have one admiral.
 >
->When you burn a card, you may place it your hand after resolving the effect, then OFF this.
+>When you burn a card, you may place it your hand after resolving the effect, then OFF this.  
 [NOTE: formerly burn event, move this to crew]
 
 ####**CWO Jorge Rodriguez** 
 *[A E M][Burn 1][Max 1]*  
 *[Cost 3][CREW: Officer]*  
->When this ship would take damage, you may maneuver to an adjacent explored location, then OFF this.
+>When this ship would take damage, you may maneuver to an adjacent explored location, then OFF this.  
 [NOTE: formerly defense event, move this to crew]
 
 ####**Emergency Repairs** 
 *[A][Burn 3]*  
 *[Cost 3][EVENT]*  
->BRN up to three cards, then remove BRN damage from your ships.
+>BRN up to three cards, then remove BRN damage from your ships.  
 [NOTE: formerly repair event]
 
 ####**Unexpected Discovery** 
 *[E][Burn 2]*  
 *[Cost 0][EVENT]*  
->Exploit an asteroid or giant, then if this location is depleted place two exploit tokens on it.
+>Exploit an asteroid or giant, then if this location is depleted place two exploit tokens on it.  
 [NOTE: formerly deplete event]
 
 ###Synedrion
 ####**Logistical Ramifications**  
 *[A][Burn 1]*  
 *[Cost 2][EVENT]*  
->Activate a weapon, then if you dealt any damage, your opponent discards two cards at random.
+>Activate a weapon, then if you dealt any damage, your opponent discards two cards at random.  
 [NOTE: formerly attack event]
 
 ####**Manifest Destiny** (formerly victory event)
@@ -128,10 +128,6 @@ How do events interact with wildcard action tokens? Can you use a wildcard actio
 >Play only when your opponent has at least 8 VP.  
 >Kill a unique crew, then shuffle this into your deck.
 
-<hr/>
-RESUME FROM HERE
-<hr/>
-
 ####**Requisitioning**
 *[X][Burn 2]*  
 *[Cost 2][EVENT: Orders]*  
@@ -140,7 +136,7 @@ RESUME FROM HERE
 ####**Body Double**  
 *[E][Burn 2]*  
 *[Cost 0][EVENT: Espionage]*  
->Take a unique crew from your discard and play it, ignoring all costs.
+>Take a unique crew from your discard and play it, ignoring all costs.  
 [NOTE: fair because you aren't getting the exploit]
 
 ####**Hostile Takeover**  
@@ -160,13 +156,13 @@ RESUME FROM HERE
 ####**Supply and Demand**  
 *[E][Burn 2]*  
 *[Cost 2][EVENT: Commercial]*  
->Exploit, then draw cards equal to the remaining exploit tokens on the location.
+>Exploit, then draw cards equal to the remaining exploit tokens on the location.  
 [NOTE: formerly Mining Event B]
 
 ####**Overtime**  
 *[E][Burn 2]*  
 *[Cost 0][EVENT: Commercial]*  
->Exploit, then if the location is a giant, exploit.
+>Exploit, then if the location is a giant, exploit.  
 [NOTE: formerly Mining Event C]
 
 ####**Prosperity**  
@@ -174,97 +170,91 @@ RESUME FROM HERE
 *[Cost 0][EVENT: Celebration]*  
 >Attach this to your fleet. Whenever you gain at least $2, place $1 on this.
 >
->Cycle -> If this has $10 on it, gain 1 VP, then discard this.
+>Cycle -> If this has $10 on it, gain 1 VP, then discard this.  
 [NOTE: formerly Prosperity Event A]
 
 ####**Wheeling and Dealing**  
-*[A][Burn 1][Max 2]*  
-*[Cost 10]*  
->Play this at the start of the Strategy phase.
->
->You gain 1 VP. Your opponent gains $5. 
+*[A][Burn 1]*  
+*[Cost 10][EVENT: Commercial]*  
+>You gain 1 VP. Your opponent gains $5.  
 [NOTE: formerly Prosperity Event B, and please god rename this]
 
-####**Construction Event**  
-*[A][Burn 1][Max 2]*  
-*[Cost 0]*  
->Play when you deploy an asset.
+####**Hasty Construction**  
+*[A][Burn 1]*  
+*[Cost 0][EVENT: Commercial]*  
+>Deploy an asset, reducing the cost by 4. It takes 1 DMG.
+
+####**Human Shield**  
+*[M][Burn 1]*  
+*[Cost 0][EVENT: Tactic]*  
+>Attach this to a station you control. Prevent all damage to your ships at this location.
 >
->Reduce the cost of the asset by 2. It takes 1 DMG.
+>Cycle -> Discard this.
 
-**Human Shield**  
-EVENT: Tactic
-[][]  
-[][cost 0]  
-Choose a **station**. Until the end of the turn, prevent all damage to this capital ship as long as the chosen **station** is active.
+####**Restore Power**  
+*[A][Burn 1]*  
+*[Cost 0][EVENT: Job]*  
+>Flip over a face down asset, then attach this to it and place damage on it equal to half its hull value, rounding down. 
+>
+>You control this asset.
 
-**Salvage**  
-(**Restore Power** ?)  
-Event: Job
-[][]  
-[][cost 0]  
-Choose a face down card and flip it over. Place damage on it equal to half its hull value, rounding down. You control this Asset.
+####**Long Haul**  
+*[M][Burn 1]*  
+*[Cost 0][EVENT: Job]*  
+>Maneuver. Move a cargo asset you control to any explored location, then unload it.
 
-**Long Haul**  
-Event: Job  
-[][][]  
-[][]  
-Choose a ship asset you control. Activate the chosen ship. Move the chosen ship to a location you control, or a location occupied by a capital ship you control. Activate the chosen ship.
-
-**Hasty Construction**  
-EVENT: Job  
-[][]  
-[][cost 0]  
-Deploy an Asset with a printed hull value of 2 or more, reducing the cost by 2. Place one damage on it.
-
-**Parley**  
-EVENT  
-[][]  
-[][cost 3]  
-Neither player may resolve an effect at this location that would deal any amount of damage for the remainder of this turn.
+####**Parley**  
+*[A][Burn 1]*  
+*[Cost 3][EVENT: Tactic]*  
+>Attach to an explored location. Neither player may deal any damage here.
+>
+>Cycle -> Discard this.
 
 ###Technozealots
-**Predictive Markets**  
-[][][]  
-[][cost 0]  
-Look at the bottom five cards of your deck. Put any amount on the top of your deck, in the order you choose. Discard the rest.
+####**Predictive Markets**  
+*[A][Burn 1]*  
+*[Cost 0][EVENT: Research]*  
+>Look at the bottom five cards of your deck, then put any amount on the top of your deck, in the order you choose. Discard the rest.
 
-**Rapid Prototyping**
-[][][]  
-[][cost 3]    
-Resolve one: 
-* place one token each on two different **projects**
-* place one token on one **project** and return Rapid Prototyping to your hand.
+####**Rapid Prototyping**
+*[E][Burn 1]*  
+*[Cost 3][EVENT: Research]*  
+>Resolve one: 
+>* Place one progress on two different projects.
+>* Place one progress on one project and return this to your hand.
 
-**Holodeck Malfunction**  
-**Routine Holodeck Maintenance**  
-[][][]  
-[][cost 2]  
-Resolve one:
-* Activate. Exploit.
-* Play two crew, reducing the cost of each by 2.
+####**Routine VR Maintenance**  
+*[A][Burn 1][Max 1]*  
+*[Cost 2][EVENT]*  
+>Resolve one:
+>* Activate. Exploit.
+>* Play two crew, reducing the cost of each by 2.  
+[NOTE: alternate name is Holodeck Malfunction, too star trek?]
 
-**Picard Maneuver**(Trek reference)  
-**Hyperspace Ambush**  
-[][][]  
-[][cost 1]  
-Maneuver. You may ignore any on arrival effects controlled by your opponent. You may immediately take another action.
+####**Hyperspace Ambush**  
+*[M][Burn 1][Max 1]*  
+*[Cost 3][EVENT: Tactic]*  
+>Maneuver. You may immediately take another action.  
+[NOTE: alternate name is Picard Maneuver, def too star trek]
 
-**Overclocked**  
-[][][]  
-[][]  
-Choose a weapons system and resolve one: 
-* The system takes damage equal to the number of tokens on it.
-* Remove all tokens from the system. It cannot be used for the rest of the turn.
+####**Overclocked**  
+*[A][Burn 1][Max 1]*  
+*[Cost 1][EVENT]*  
+>Resolve one: 
+>* Choose a ship and resolve two attack triggers it controls.
+>* OFF a weapon (you may choose a weapon you do not control).  
+[NOTE: this card is weird and I don't like it, I'll revisit it later]
 
-**Feedback**  
-[][][]  
-[][]  
-Choose a capital ship and resolve one:
-* For the rest of the turn, this capital ship takes 1 additional damage every time it takes damage.
-* For the rest of the turn, this capital ship deals 1 damage every time it takes damage.
+####**Feedback**  
+*[A][Burn 1][Max 1]*  
+*[Cost 1][EVENT]*  
+>Choose a capital ship and attach this to it.  
+>Cycle -> Discard this.  
+>This ship takes damage -> Resolve one:
+>* This ship takes 1 damage.
+>* This ship deals 1 damage.
 
-**All Must Rest**  
-[][][]  
-[][]  
-End the turn.  
+####**All Must Rest**  
+*[E][Burn 1][Max 1]*  
+*[Cost 3][EVENT]*  
+>End the cycle, resolving all cycle triggers.  
