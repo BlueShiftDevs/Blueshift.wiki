@@ -11,16 +11,6 @@
 * HULL: Exists only on Assets. Assets can take this much damage before they are destroyed.
 
 ##FLEETS
-**Vanguard of the Youthful Mind**  
-[draw 7][reserve 0][infrastructure 4][deck 50]  
-*Nascent AI*  
->When your opponent passes, you must use your next action to pass. During maintenance, place all cards you would discard beneath Vanguard of the Youthful Mind. 
-
-*Learned Behavior*  
->You may play cards beneath Vanguard of the Youthful Mind as if they were in your hand.
-
-*Generation Complete*  
->At the start of your turn, if you have ten or more cards under Vanguard of the Youthful Mind, place them in your discard and place 2 VP on Vanguard of the Youthful Mind.
 
 ##ASSETS
 **[Von Neumann Probe](http://futurism.com/von-neumann-probe/)** 
