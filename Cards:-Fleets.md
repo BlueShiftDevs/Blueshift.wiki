@@ -1,4 +1,7 @@
->List all fleet cards here, order by faction.
+[Neutral](#neutral)  
+[Synedrion](#synedrion)  
+[Independents](#independents)  
+[Teachnozealots](#technozealots)  
 
 ####**Control Fleet**  
 *[Strategy 3/6][Fleet 45]*
