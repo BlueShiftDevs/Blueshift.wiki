@@ -31,7 +31,84 @@ Activate a **weapon system**. Increase any damage dealt by 2. -- Do we need to i
 [cost 0][[power ]  
 Activate an ability that said it can't be used again this turn, paying all costs.
 
+####**Maneuver Event A**  
+*[A E][Burn 3][Max 2]*  
+*[Cost 3]*  
+>When you maneuver, you may play this.  
+>
+>Increase your maneuver distance by 1. You may ignore any triggered effects you choose.
+
+####**Maneuver Event B**  
+*[A E][Burn 3][Max 2]*  
+*[Cost 3]*  
+>When you maneuver, you may play this.  
+>
+>Move to an unexplored location. If it is an asteroid, exploit.
+
+####**Exploit Event**  
+*[A E][Burn 1][Max 2]*  
+*[Cost 2]*  
+>When you exploit, you may play this.
+>
+>Draw a card for each $ you gain.
+
+####**Deplete Event**  
+*[E M][Burn 2][Max 2]*  
+*[Cost 0]* 
+>When your opponent depletes a location, you may play this.
+>
+>Gain $7 and remove 1 VP from your fleet.
+
+####**Burn Event**  
+*[A M][Burn 3][Max 2]*  
+*[Cost 0]*  
+>When you burn, you may play this.
+>
+>Place the card you burned into your hand after resolving the effect that burned it.
+
+####**Defense Event**  
+*[M][Burn 1][Max 2]*  
+*[Cost 4]*  
+>When a capital ship would take DMG, you may play this.
+>
+>BRN: Prevent up to BRN DMG. You may maneuver the ship to an adjacent explored location.
+
+####**Repair Event**  
+*[A E][Burn 3][Max 2]*  
+*[Cost 4]*  
+>When the deployment phase begins, you may play this.
+>
+>BRN, BRN: Remove BRN DMG shared among any cards you control.
+
+####**Coolant Event**  
+*[A][Burn 1][Max 2]*  
+*[Cost 0]*  
+>After you take an upgrade offline, you may play this.  
+>  
+>Bring the upgrade online.
+
+####**Replenish Event**  
+*[E M][Burn 2][Max 2]*  
+*[Cost 0]*  
+>Play this when you deplete an Asteroid or Giant.  
+>  
+>Add 2 exploit tokens to the depleted location.
+
 ###Synedrion
+####**Attack Event**  
+*[E M][Burn 1][Max 2]*  
+*[Cost 2]*  
+>When you deal any amount of DMG, you may play this.  
+>
+>Your opponent discards two random cards.
+
+####**Victory Event**  
+*[A E M][Burn 3][Max 2]*  
+*[Cost 3]*  
+>When you destroy an Asset your opponent controls, you may play this.
+> 
+>Gain 1 VP and draw a card.
+
 **Albion Academy Graduation**  
 [][][]  
 [][]  
@@ -64,6 +141,48 @@ Play only when a unique Crew you controlled was killed this turn. Remove a Crew 
 Play only when you control this location. Choose a station. You control this station until you lose control of this location.
 
 ###Independents
+####**Mining Event A**  
+*[E M][Burn 2][Max 2]*  
+*[Cost 5]*  
+>Play this when you exploit an Asteroid. 
+>
+>Gain $8.  
+
+####**Mining Event B**  
+*[E M][Burn 2][Max 2]*  
+*[Cost 2]*  
+>Play this when you exploit.
+>
+>Draw cards equal to the remaining exploit tokens on the location.
+
+####**Mining Event C**  
+*[A M][Burn 2][Max 2]*  
+*[Cost 1]*  
+>Play this when you exploit a giant.
+>
+>Exploit.
+
+####**Prosperity Event A**  
+*[A, E, M][Burn 1][Max 2]*  
+*[Cost 0]*  
+>Play this at the start of the Strategy phase.
+>
+>If you gained at least $6 from cycle effects, you and your opponent gain 1 VP.
+
+####**Prosperity Event B**  
+*[A, E, M][Burn 1][Max 2]*  
+*[Cost 10]*  
+>Play this at the start of the Strategy phase.
+>
+>You gain 1 VP. Your opponent gains $5. 
+
+####**Construction Event**  
+*[A][Burn 1][Max 2]*  
+*[Cost 0]*  
+>Play when you deploy an asset.
+>
+>Reduce the cost of the asset by 2. It takes 1 DMG.
+
 **Human Shield**  
 EVENT: Tactic
 [][]  
@@ -94,7 +213,6 @@ EVENT
 [][]  
 [][cost 3]  
 Neither player may resolve an effect at this location that would deal any amount of damage for the remainder of this turn.
-
 
 ###Technozealots
 **Predictive Markets**  
