@@ -1,4 +1,4 @@
->Definitely out of date. Especially pre-event writing.
+>Definitely out of date. Especially pre-event rewriting.
 
 Major subtypes and their mechanical implementations can go here for now
 
