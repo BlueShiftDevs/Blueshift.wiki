@@ -27,51 +27,52 @@ How do events interact with wildcard action tokens? Can you use a wildcard actio
 ###Neutral
 ####**Opportunism**  
 *[E][Burn 3]*  
-*[Cost 1][EVENT]*  
+*[Cost 1][EVENT][Conversion/Enhancement]*  
 >Maneuver, then unload an asset at the destination. You may choose to unload an asset you don't control if you control the destination.
 
 ####**Palladium Rush**
 *[E][Burn 2]*  
-*[Cost 1][EVENT: Job]*    
+*[Cost 1][EVENT: Job][Enhancement/Tempo]*    
 >Discard your hand, then maneuver to an unexplored location. If it is an asteroid, exploit.
 
 ####**Gravity Assist**
 *[M][Burn 2]*  
-*[Cost 4][EVENT: Tactic]*     
+*[Cost 4][EVENT: Tactic][Tempo]*     
 >Maneuver a ship twice. Your first maneuver must not be to a location occupied by your opponent.
 
 ####**Engage Warp Drive**
 *[M][Burn 1]*  
-*[Cost 3][EVENT: Order]*  
+*[Cost 3][EVENT: Order][Enhancement/Tempo/Replacement? it's sort of all three]*  
 >Place a ship in hyperspace and attach this to your fleet. When you reveal a strategy, you may maneuver the ship to any explored location and discard this.
 
 ####**Full Power to Weapons!**  
 *[A][Burn 1]*  
-*[Cost 0][EVENT: Order]*   
+*[Cost 0][EVENT: Order][Enhancement]*   
 >Activate a weapon and increase any damage it deals by 2. OFF the weapon.
 
 ####**Coolant Flush**  
 *[A][Burn 0]*  
-*[Cost 0][EVENT]*  
+*[Cost 0][EVENT][Enhancement]*  
 >Activate an ability on a ship, then ON a card attached to that ship.
 
 ####**Full Burn** 
 *[M][Burn 3]*  
-*[Cost 1][EVENT]*  
+*[Cost 1][EVENT][Tempo]*  
 >Maneuver, increasing distance by 1. You may ignore any departure or arrival effects.  
 [NOTE: formerly Maneuver Event A]
 
 ####**Windfall**  
 *[E][Burn 1]*  
-*[Cost 2][EVENT]*  
+*[Cost 2][EVENT][Enhancement]*  
 >Exploit, then draw a card for each $ you gain.  
 [NOTE: formerly exploit event A)
 
 ####**Conservation Study**  
 *[A][Burn 2]*  
-*[Cost 0][EVENT]* 
+*[Cost 0][EVENT][Replacement]* 
 >Gain $7, then lose 1 VP unless your opponent depleted a location this cycle.  
 [NOTE: formerly exploit event]
+[NOTE: Seems kinda weak]
 
 ####**Rear Admiral Marcus Garrick**   
 *[A M][Burn 2][Max 1]*  
@@ -89,59 +90,59 @@ How do events interact with wildcard action tokens? Can you use a wildcard actio
 
 ####**Emergency Repairs** 
 *[A][Burn 3]*  
-*[Cost 3][EVENT]*  
+*[Cost 3][EVENT][Replacement]*  
 >BRN up to three cards, then remove BRN damage from your ships.  
 [NOTE: formerly repair event]
 
 ####**Unexpected Discovery** 
 *[E][Burn 2]*  
-*[Cost 0][EVENT]*  
+*[Cost 0][EVENT][Enhancement]*  
 >Exploit an asteroid or giant, then if this location is depleted place two exploit tokens on it.  
 [NOTE: formerly deplete event]
 
 ###Synedrion
 ####**Logistical Ramifications**  
 *[A][Burn 1]*  
-*[Cost 2][EVENT]*  
+*[Cost 2][EVENT][Enhancement]*  
 >Activate a weapon, then if you dealt any damage, your opponent discards two cards at random.  
 [NOTE: formerly attack event]
 
 ####**Manifest Destiny** (formerly victory event)
 *[M][Burn 3][Max 1]*  
-*[Cost 5][EVENT]*  
+*[Cost 5][EVENT][Enhancement]*  
 >Maneuver, then if you destroyed an asset your opponent controlled this cycle, gain 1 VP.
 >Shuffle this into your deck.
 
 ####**Albion Academy Graduation**  
 *[E][Burn 2][Max 1]*  
-*[Cost 3][EVENT: Celebration]*  
+*[Cost 3][EVENT: Celebration][Replacement]*  
 >Look at the top ten cards of your deck and choose up to three officers, then add them to your hand. Shuffle your deck.
 
 ####**Banshee Loop** (formerly Tactical Kinetic Assault, move to Independents?)   
 *[M][Burn 2][Max 1]*  
-*[Cost 3][EVENT: Tactic - Piloting]*  
->Maneuver a ship, then deal 3 unblockable damage at its location. OFF all cards attached to the ship and end your action phase. 
+*[Cost 3][EVENT: Tactic - Piloting][Tempo]*  
+>Maneuver a ship, then deal 3 unblockable damage at its location. OFF all cards attached to the ship and end your action phase.(This should be expensive, or maybe need to force the "end your action phase" part to actually hurt rather than letting them do this last? Maybe also cost %?) 
 
 ####**Sleeper Agent**  
 *[A][Burn 2][Max 1]*  
-*[Cost 1][EVENT: Espionage]*  
+*[Cost 1][EVENT: Espionage][Replacement]*  
 >Play only when your opponent has at least 8 VP.  
 >Kill a unique crew, then shuffle this into your deck.
 
 ####**Requisitioning**
-*[X][Burn 2]*  
-*[Cost 2][EVENT: Orders]*  
+*[E][Burn 2]*  
+*[Cost 2][EVENT: Orders][Enhancement]*  
 >Exploit, then if you control the exploited location, unload 1 from all assets at the location (including assets you don't control).
 
 ####**Body Double**  
 *[E][Burn 2]*  
-*[Cost 0][EVENT: Espionage]*  
+*[Cost 0][EVENT: Espionage][Replacement]*  
 >Take a unique crew from your discard and play it, ignoring all costs.  
 [NOTE: fair because you aren't getting the exploit]
 
 ####**Hostile Takeover**  
 *[E][Burn 2]*  
-*[Cost 1][EVENT: Piracy]*  
+*[Cost 1][EVENT: Piracy][Replacement]*  
 >Attach this to an asset. You control this asset.
 >
 >Cycle -> If you do not control this location, discard this.
@@ -149,25 +150,25 @@ How do events interact with wildcard action tokens? Can you use a wildcard actio
 ###Independents
 ####**Rare Minerals**  
 *[E][Burn 2]*  
-*[Cost 5][EVENT: Commercial]*  
+*[Cost 5][EVENT: Commercial][Enhancement]*  
 >Exploit an asteroid, then gain $8.  
 [NOTE: formerly Mining Event A]
 
 ####**Supply and Demand**  
 *[E][Burn 2]*  
-*[Cost 2][EVENT: Commercial]*  
+*[Cost 2][EVENT: Commercial][Enhancement]*  
 >Exploit, then draw cards equal to the remaining exploit tokens on the location.  
 [NOTE: formerly Mining Event B]
 
 ####**Overtime**  
 *[E][Burn 2]*  
-*[Cost 0][EVENT: Commercial]*  
+*[Cost 0][EVENT: Commercial][Tempo]*  
 >Exploit, then if the location is a giant, exploit.  
 [NOTE: formerly Mining Event C]
 
 ####**Prosperity**  
 *[A][Burn 1]*  
-*[Cost 0][EVENT: Celebration]*  
+*[Cost 0][EVENT: Celebration][Replacement]*  
 >Attach this to your fleet. Whenever you gain at least $2, place $1 on this.
 >
 >Cycle -> If this has $10 on it, gain 1 VP, then discard this.  
@@ -175,36 +176,37 @@ How do events interact with wildcard action tokens? Can you use a wildcard actio
 
 ####**Wheeling and Dealing**  
 *[A][Burn 1]*  
-*[Cost 10][EVENT: Commercial]*  
+*[Cost 10][EVENT: Commercial][Replacement]*  
 >You gain 1 VP. Your opponent gains $5.  
 [NOTE: formerly Prosperity Event B, and please god rename this]
 
 ####**Hasty Construction**  
 *[A][Burn 1]*  
-*[Cost 0][EVENT: Commercial]*  
+*[Cost 0][EVENT: Commercial][Replacement]*  
 >Deploy an asset, reducing the cost by 4. It takes 1 DMG.
 
 ####**Human Shield**  
 *[M][Burn 1]*  
-*[Cost 0][EVENT: Tactic]*  
+*[Cost 0][EVENT: Tactic][Replacement]*  
 >Attach this to a station you control. Prevent all damage to your ships at this location.
 >
 >Cycle -> Discard this.
 
 ####**Restore Power**  
 *[A][Burn 1]*  
-*[Cost 0][EVENT: Job]*  
+*[Cost 0][EVENT: Job][Replacement]*  
 >Flip over a face down asset, then attach this to it and place damage on it equal to half its hull value, rounding down. 
 >
 >You control this asset.
+[What is this?]
 
 ####**Long Haul**  
-*[M][Burn 1]*  
+*[M][Burn 1][Enhancement]*  
 *[Cost 0][EVENT: Job]*  
 >Maneuver. Move a cargo asset you control to any explored location, then unload it.
 
 ####**Parley**  
-*[A][Burn 1]*  
+*[A][Burn 1][Replacement]*  
 *[Cost 3][EVENT: Tactic]*  
 >Attach to an explored location. Neither player may deal any damage here.
 >
@@ -212,12 +214,12 @@ How do events interact with wildcard action tokens? Can you use a wildcard actio
 
 ###Technozealots
 ####**Predictive Markets**  
-*[A][Burn 1]*  
+*[A][Burn 1][Replacement]*  
 *[Cost 0][EVENT: Research]*  
 >Look at the bottom five cards of your deck, then put any amount on the top of your deck, in the order you choose. Discard the rest.
 
 ####**Rapid Prototyping**
-*[E][Burn 1]*  
+*[E][Burn 1][Replacement]*  
 *[Cost 3][EVENT: Research]*  
 >Resolve one: 
 >* Place one progress on two different projects.
@@ -225,7 +227,7 @@ How do events interact with wildcard action tokens? Can you use a wildcard actio
 
 ####**Routine VR Maintenance**  
 *[A][Burn 1][Max 1]*  
-*[Cost 2][EVENT]*  
+*[Cost 2][EVENT][Tempo/Replacement]*  
 >Resolve one:
 >* Activate. Exploit.
 >* Play two crew, reducing the cost of each by 2.  
@@ -233,7 +235,7 @@ How do events interact with wildcard action tokens? Can you use a wildcard actio
 
 ####**Hyperspace Ambush**  
 *[M][Burn 1][Max 1]*  
-*[Cost 3][EVENT: Tactic]*  
+*[Cost 3][EVENT: Tactic][Tempo]*  
 >Maneuver. You may immediately take another action.  
 [NOTE: alternate name is Picard Maneuver, def too star trek]
 
