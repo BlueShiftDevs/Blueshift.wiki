@@ -2,6 +2,10 @@
 ###Events replace actions
 Instead of events having a triggering play condition, they replace whatever action type they have assigned. When a player takes an action, he may choose to take the action as normal, or play an event matching the action from hand, paying its cost.
 
+Costs on events will now be a single action icon, followed by a number of resources, and 0-3 energy glyphs. When paying for an event, the player must discard an icon matching the event, then pay the required amount of resources from their pool, then for each energy glyph, choose a capital ship and pay that much energy from its pool. The same capital ship cannot be chosen more than once, and events will never have more than three energy glyphs. Each capital ship that paid energy is considered a "chosen ship," which may be referred to in the text of the event. If a player has lost enough capital ships such that paying for an event's energy is impossible, he may not play that event. 
+
+Events cannot be paid for with wildcard tokens; wildcard tokens can only be used to perform the three core actions by discarding a card from hand.
+
 ###Development types for events
 These types are only for internal use; they will not be used as subtypes
 * Enhancement: these events will give back the action used to play them and enhance that action
@@ -12,16 +16,12 @@ These types are only for internal use; they will not be used as subtypes
 ###Removal of one per location
 One per location is unnecessary with 2-per deck limit. If needed in rare circumstances, these effects will reside in the text box. (example: Admirals and Captains)
 
-###Outstanding questions
-Do event cards need action icons?  Should they instead feature the icon(s) of the actions that use them?  
-Can we bring the cost down on most events since they don't grant extra actions/plays now?  
-How do events interact with wildcard action tokens? Can you use a wildcard action token to play any event, or do you have to discard a card to choose an action, then play an event to replace it?
-
 #Card Rewrites
-###Template
+###Event Card Template
 ####**Card Name**  
-*[ICON(S)][Burn X][Max X (Default 2)]*  
-*[Cost X][TYPE: Subtypes]*  
+*[Icon, Cost X (E1, E2, E3)]*  
+*[TYPE: Subtypes]*  
+*[Burn X][Max X (Default 2)]*  
 >Card Text.
 
 ###Neutral
