@@ -79,9 +79,134 @@ Energy is abbreviated with the % symbol: %3 is three energy
 >
 >TRIGGER -> COST: EFFECT.
 
-##Locations
+##Locations  
+
+####**Asteroid A**  
+*[Exploit 3][Control 1]*  
+>Explore -> The exploring ship may take 1 DMG. If it does, gain $2.
+>
+>Exploit: Gain $3.
+
+####**Asteroid B**  
+*[Exploit 3][Control 1]*  
+>Explore -> The exploring ship may take 1 DMG. If it does, draw a card.
+>
+>Exploit: Gain $2 and remove 1 DMG from a card you control at this location.
+
+####**Asteroid C**  
+*[Exploit 2][Control 1]*  
+>Arrive -> Arriving ship takes 1 DMG.
+>
+>Exploit: Gain $4.
+
+####**Planet A**  
+*[Exploit 5][Control 3]*  
+>Exploit: Gain $1 and draw 1 card.  
+>
+>Cycle -> If you control this location and it is depleted, place 1 VP on your fleet.  
+
+####**Planet B**  
+*[Exploit 4][Control 2]*  
+>Exploit: Gain $2.  
+>
+>Cycle -> If you control this location, gain $1.
+
+####**Planet C**  
+*[Exploit 4][Control 2]*  
+>Explore -> Draw 1 card, or return a card from your discard to your hand.
+>
+>Exploit: Gain $2. If you control this location, you may choose not to remove an exploit counter.
+
+####**Gas Giant A**  
+*[Exploit 5][Control 1]*  
+>Exploit, $2: Gain $5. If you have less than 3 control here, the exploiting ship takes 1 DMG.
+>
+>Deplete -> Draw three cards.
+
+####**Gas Giant B**  
+*[Exploit 5][Control 1]*  
+>Exploit, $3: Gain $5. Draw a card.  
+>
+>Deplete -> Gain $4.
+
+####**Gas Giant C**  
+*[Exploit 5][Control 2]*  
+>Depart -> Departing ship takes 2 DMG.
+>
+>Exploit, $4: Gain $5. Draw two cards and discard a card.
+
+####**Anomaly A**  
+*[Exploit 1][Control 4]*  
+>You may only exploit this location if you control it.  
+>
+>Assets may not be played here.
+>
+>Exploit: Place 3 VP on the ship that exploited. Draw two cards.
+
+####**Anomaly B**  
+*[Exploit 1][Control -]*  
+>Anomaly B can only be exploited by capital ships that started the cycle here.  
+>
+>Cycle -> All targets take 4 DMG. Each player with a capital ship here places 1 VP on their fleet and draws a card.
+>
+>Exploit: Place 2 VP on the ship that exploited. Draw two cards.
+
+####**Anomaly C**  
+*[Exploit 3][Control 1]*  
+>While you control this and it is not depleted, your hand size is increased by 3.
+>
+>Activate: Draw two cards and discard a card.  
+>
+>Exploit: Place 1 VP on your fleet.
+
 ##Fleets
-##Ships
+##Capital Ships
+####**Control Ship**  
+*[Hull 12][Control 2]*  
+>If you control this location, your opponent may not exploit it.
+>
+>Activate: If you control this location, play an Asset from your hand, reducing the cost by your control value.
+>
+>Activate, $1: Deal 1 DMG.  
+
+####**Scout Ship**  
+*[Hull 8][Control 1]*  
+>Explore -> Gain $1.  
+>
+>Maneuver -> $2: Increase your distance by 1.  
+> 
+>Maneuver -> Remove all TKN from this and place 1 TKN on this.
+>
+>Activate, TKN: Deal 2 DMG.
+
+####**Guardian Ship** 
+*[Hull 10][Control 1]*  
+>When a friendly Asset at this location takes DMG, you may prevent that DMG and have this take the DMG instead.
+
+####**Mining Ship**  
+*[Hull 10][Control 1]*  
+>Cycle -> BRN: If BRN card has an exploit icon, exploit.
+> 
+>Exploit -> Place 1 TKN on Mining Ship.
+>
+>Activate, TKN: Deal 1 DMG and gain $1.  
+
+####**Construction Ship**  
+*[Hull 14][Control 2]*  
+>Your hand size is increased by 2.
+>
+>When you deploy an asset here, place 1 TKN on this. 
+>
+>Activate, X TKN: Deploy an asset. X is the cost of the asset.
+
+####**Repair Ship**  
+*[Hull 8][Control 1]*  
+>Cycle -> Remove 1 damage from up to two cards you control here or place 1 TKN on this.
+>
+>Activate, BRN, TKN: Remove BRN damage from a card you control here. 
+>
+>Activate, TKN: Deal 1 DMG, or 2 DMG if the target has no DMG.
+
 ##Strategies
 ##Assets
 ##Crew
