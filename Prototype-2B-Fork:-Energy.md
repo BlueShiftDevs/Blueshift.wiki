@@ -144,13 +144,13 @@ Energy is abbreviated with the % symbol: %3 is three energy
 
 ####**Exotic Cloud**  
 *[Exploit 2][Control -]*  
->Anomaly B can only be exploited by capital ships that started the cycle here.  
+>This can only be exploited by capital ships that started the cycle here.  
 >Exploit -> Gain %3.
 >Cycle -> If not depleted, deal 4 DMG to each target here, then place 1 VP on each capital ship here.  
 
 ####**White Hole**  
 *[Exploit 2][Control 1]*  
->Cycle -> Each capital ship here must pay %3 or maneuver to an adjacent location.  
+>Cycle -> Each capital ship here must pay %1 or maneuver to an adjacent location.  
 >Activate, %1: Draw three cards and discard a card.   
 >Exploit, %4: Place 1 VP on the exploiting ship.  
 
