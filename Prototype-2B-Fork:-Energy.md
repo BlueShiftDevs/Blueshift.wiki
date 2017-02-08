@@ -81,83 +81,68 @@ Energy is abbreviated with the % symbol: %3 is three energy
 
 ##Locations  
 
-####**Asteroid A**  
+####**Palladium-107 Asteroid**  
 *[Exploit 3][Control 1]*  
->Explore -> The exploring ship may take 1 DMG. If it does, gain $2.
->
->Exploit: Gain $3.
+>Exploit: Gain $3.  
 
-####**Asteroid B**  
+####**Ferrous Asteroid**  
 *[Exploit 3][Control 1]*  
->Explore -> The exploring ship may take 1 DMG. If it does, draw a card.
->
->Exploit: Gain $2 and remove 1 DMG from a card you control at this location.
+>Exploit: Gain $2 and remove 1 DMG from a card you control at this location.  
 
-####**Asteroid C**  
+####**Hazardous Debris**  
 *[Exploit 2][Control 1]*  
->Arrive -> Arriving ship takes 1 DMG.
->
->Exploit: Gain $4.
+>Arrive -> Arriving ship takes 1 DMG.  
+>Exploit, %1: Gain $4.
 
-####**Planet A**  
+####**Volcanic Planet**  
 *[Exploit 5][Control 3]*  
->Exploit: Gain $1 and draw 1 card.  
->
->Cycle -> If you control this location and it is depleted, place 1 VP on your fleet.  
+>Explore -> Gain %1 and draw a card.  
+>Exploit, $3: Gain $5, then take 1 DMG if you do not control this.  
+>Exploit, $1: Gain %2.    
 
-####**Planet B**  
-*[Exploit 4][Control 2]*  
->Exploit: Gain $2.  
->
->Cycle -> If you control this location, gain $1.
+####**Garden Planet**  
+*[Exploit 4][Control 3]*  
+>Explore -> Discard a crew on the exploring ship: Place one VP on the exploring ship.  
+>Exploit: Gain $1 and %1.  
+>Cycle -> If you control this, gain $1 for each installation you control here.
 
-####**Planet C**  
+####**Metallic Planet**  
 *[Exploit 4][Control 2]*  
->Explore -> Draw 1 card, or return a card from your discard to your hand.
->
+>Explore -> Place two cards from your discard into your hand.  
 >Exploit: Gain $2. If you control this location, you may choose not to remove an exploit counter.
 
-####**Gas Giant A**  
+####**Massive Giant**  
 *[Exploit 5][Control 1]*  
->Exploit, $2: Gain $5. If you have less than 3 control here, the exploiting ship takes 1 DMG.
->
+>Exploit, $2: Gain %4, then the exploiting ship takes DMG equal to your control here.  
 >Deplete -> Draw three cards.
 
-####**Gas Giant B**  
+####**Ringed Giant**  
 *[Exploit 5][Control 1]*  
->Exploit, $3: Gain $5. Draw a card.  
->
->Deplete -> Gain $4.
+>Exploit, $3: Gain $4 and draw a card.  
+>Exploit: Gain %2.
+>Deplete -> Gain $4 or %4.
 
-####**Gas Giant C**  
+####**Ice Giant**  
 *[Exploit 5][Control 2]*  
->Depart -> Departing ship takes 2 DMG.
->
->Exploit, $4: Gain $5. Draw two cards and discard a card.
+>Exploit, $1: Gain %3.  
+>Deplete -> $2: Gain %4.
 
 ####**Anomaly A**  
 *[Exploit 1][Control 4]*  
 >You may only exploit this location if you control it.  
->
->Assets may not be played here.
->
->Exploit: Place 3 VP on the ship that exploited. Draw two cards.
+>Assets may not be played here.  
+>Exploit: Place 1 VP on the exploiting ship, then draw two cards.
 
 ####**Anomaly B**  
 *[Exploit 1][Control -]*  
 >Anomaly B can only be exploited by capital ships that started the cycle here.  
->
->Cycle -> All targets take 4 DMG. Each player with a capital ship here places 1 VP on their fleet and draws a card.
->
->Exploit: Place 2 VP on the ship that exploited. Draw two cards.
+>Cycle -> If not depleted, deal 4 DMG to each target here, then place 1 VP on each capital ship here.  
 
 ####**Anomaly C**  
-*[Exploit 3][Control 1]*  
->While you control this and it is not depleted, your hand size is increased by 3.
->
->Activate: Draw two cards and discard a card.  
->
->Exploit: Place 1 VP on your fleet.
+*[Exploit 2][Control 1]*  
+>Cycle -> Each capital ship here must pay %3 or maneuver to an adjacent location.  
+>Activate, %1: Draw three cards and discard a card.   
+>Exploit, %4: Place 1 VP on the exploiting ship.  
 
 ##Fleets
 ##Capital Ships
