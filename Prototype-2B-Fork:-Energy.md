@@ -83,16 +83,25 @@ Energy is abbreviated with the % symbol: %3 is three energy
 
 ####**Palladium-107 Asteroid**  
 *[Exploit 3][Control 1]*  
->Exploit: Gain $3.  
+>Exploit: Gain $2.  
 
 ####**Ferrous Asteroid**  
 *[Exploit 3][Control 1]*  
->Exploit: Gain $2 and remove 1 DMG from a card you control at this location.  
+>Exploit: Gain $3.  
+>Exploit -> $1: Remove 2 DMG from a target here.  
+>Exploit -> $1: Remove 1 DMG from a target here.
 
 ####**Hazardous Debris**  
 *[Exploit 2][Control 1]*  
->Arrive -> Arriving ship takes 1 DMG.  
->Exploit, %1: Gain $4.
+>Exploit: Gain $2.  
+>Exploit -> Exploiting ship takes 1 DMG: Gain $2.  
+>Exploit -> Exploiting ship takes 1 DMG: Gain $1.
+
+####**Uranium Asteroid**  
+*[Exploit 2][Control 2]*  
+>Exploit: Gain $3.  
+>Exploit -> $1: Gain %2.  
+>Exploit -> $1: Gain %1.
 
 ####**Volcanic Planet**  
 *[Exploit 5][Control 3]*  
@@ -103,7 +112,7 @@ Energy is abbreviated with the % symbol: %3 is three energy
 ####**Garden Planet**  
 *[Exploit 4][Control 3]*  
 >Explore -> Discard a crew on the exploring ship: Place one VP on the exploring ship.  
->Exploit: Gain $1 and %1.  
+>Exploit: Gain $1 or %1, then draw one card.  
 >Cycle -> If you control this, gain $1 for each installation you control here.
 
 ####**Metallic Planet**  
@@ -119,7 +128,7 @@ Energy is abbreviated with the % symbol: %3 is three energy
 ####**Ringed Giant**  
 *[Exploit 5][Control 1]*  
 >Exploit, $3: Gain $4 and draw a card.  
->Exploit: Gain %2.
+>Exploit: Gain %2.  
 >Deplete -> Gain $4 or %4.
 
 ####**Ice Giant**  
@@ -127,18 +136,19 @@ Energy is abbreviated with the % symbol: %3 is three energy
 >Exploit, $1: Gain %3.  
 >Deplete -> $2: Gain %4.
 
-####**Anomaly A**  
+####**Hyperspace Conduit Remnant**  
 *[Exploit 1][Control 4]*  
 >You may only exploit this location if you control it.  
 >Assets may not be played here.  
 >Exploit: Place 1 VP on the exploiting ship, then draw two cards.
 
-####**Anomaly B**  
-*[Exploit 1][Control -]*  
+####**Exotic Cloud**  
+*[Exploit 2][Control -]*  
 >Anomaly B can only be exploited by capital ships that started the cycle here.  
+>Exploit -> Gain %3.
 >Cycle -> If not depleted, deal 4 DMG to each target here, then place 1 VP on each capital ship here.  
 
-####**Anomaly C**  
+####**White Hole**  
 *[Exploit 2][Control 1]*  
 >Cycle -> Each capital ship here must pay %3 or maneuver to an adjacent location.  
 >Activate, %1: Draw three cards and discard a card.   
