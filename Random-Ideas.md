@@ -21,3 +21,7 @@ Suggested cap ship for mining and exploration fleets: Trawler. Same Hull as a mi
 Asset text is on bottom half so top half is covered by location. Upgrades have all text on top half and go halfway above capital ships, while crew have text on bottom half to be on bottom of ship.
 
 Neat browncoat fleet effect: Destroy an asset and play a new one at the same location at a -X cost
+
+Teapot zealot ship https://en.wikipedia.org/wiki/Russell's_teapot
+
+Railgun named EPL-527 https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#Cloudflare
