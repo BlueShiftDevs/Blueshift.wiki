@@ -1,7 +1,8 @@
 VERSION 0.2 (CURRENT)
 ---
+#\~\~\*\~\~THE ABOVE MESSAGE IS A LIE 02-09-2017\~\~\*\~\~
 ##Game Components
-The following components, per player, are needed to play **SPACE TRAIN** BETTER NAME PLEASE
+The following components, per player, are needed to play Blue Shift
 ###Fleet
 One Fleet (also called a Fleet Id). This card represents a specific division of one of the three main factions in the game. Each fleet typically a victory point earning mechanic (used to win the game), a resource earning mechanic (used to play cards and pay for abilities), and potentially other mechanics, all thematically tied to the fleet's purpose.
 ###Capital Ships
