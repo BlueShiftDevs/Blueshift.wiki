@@ -238,6 +238,13 @@ Energy is abbreviated with the % symbol: %3 is three energy
 
 ##Upgrades
 
+####**Exploration Upgrade**
+*[M][Burn 2]*  
+*[Cost 1]*  
+>Explore -> Gain $1.
+>
+>When all locations have been explored, Exploration Upgrade has 1 Control.
+
 ###Energy Creation  
 
 ####**Microfusion Reactor**
