@@ -1,4 +1,4 @@
-[Prototype 2B](https://github.com/FarCryFromHuman/Blueshift/wiki/Prototype-2B-Fork:-Energy) - [Prototype 2](Prototype-2-Cards) - [Prototype 1](Prototype-1-Cards)  
+[Prototype 2C](https://github.com/FarCryFromHuman/Blueshift/wiki/Prototype-2C-Fork:-Events) - [Prototype 2B](https://github.com/FarCryFromHuman/Blueshift/wiki/Prototype-2B-Fork:-Energy) - [Prototype 2](Prototype-2-Cards) - [Prototype 1](Prototype-1-Cards)  
 [Locations](https://github.com/FarCryFromHuman/Blueshift/wiki/Cards:-Locations) - [Fleets](https://github.com/FarCryFromHuman/Blueshift/wiki/Cards:-Fleets) - [Capital Ships](https://github.com/FarCryFromHuman/Blueshift/wiki/Cards:-Capital-Ships) - [Strategies](https://github.com/FarCryFromHuman/Blueshift/wiki/Cards:-Strategies)  
 [Assets](https://github.com/FarCryFromHuman/Blueshift/wiki/Cards:-Assets) - [Events](https://github.com/FarCryFromHuman/Blueshift/wiki/Cards:-Events) - [Crew](https://github.com/FarCryFromHuman/Blueshift/wiki/Cards:-Crew) - [Upgrades](https://github.com/FarCryFromHuman/Blueshift/wiki/Cards:-Upgrades)  
 [Game Rules](Game-Rules) (out of date 12-2-2016) - [Lore](Big-Book-of-Lore)  
