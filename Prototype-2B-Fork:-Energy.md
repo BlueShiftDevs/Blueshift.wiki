@@ -82,74 +82,75 @@ Energy is abbreviated with the % symbol: %3 is three energy
 ##Locations  
 
 ####**Palladium-107 Asteroid**  
-*[Exploit 3][Control 1]*  
+*[Exploit 3][Control 1][Small]*  
 >Exploit: Gain $2.  
+>Exploit -> %1: Gain $1.
 
 ####**Ferrous Asteroid**  
-*[Exploit 3][Control 1]*  
+*[Exploit 3][Control 1][Small]*  
 >Exploit: Gain $3.  
 >Exploit -> $1: Remove 2 DMG from a target here.  
 >Exploit -> $1: Remove 1 DMG from a target here.
 
 ####**Hazardous Debris**  
-*[Exploit 2][Control 1]*  
+*[Exploit 2][Control 1][Small]*  
 >Exploit: Gain $2.  
 >Exploit -> Exploiting ship takes 1 DMG: Gain $2.  
 >Exploit -> Exploiting ship takes 1 DMG: Gain $1.
 
 ####**Uranium Asteroid**  
-*[Exploit 2][Control 2]*  
+*[Exploit 3][Control 2][Small]*  
 >Exploit: Gain $3.  
 >Exploit -> $1: Gain %2.  
 >Exploit -> $1: Gain %1.
 
 ####**Volcanic Planet**  
-*[Exploit 5][Control 3]*  
+*[Exploit 5][Control 3][Medium]*  
 >Explore -> Gain %1 and draw a card.  
 >Exploit, $3: Gain $5, then take 1 DMG if you do not control this.  
 >Exploit, $1: Gain %2.    
 
 ####**Garden Planet**  
-*[Exploit 4][Control 3]*  
+*[Exploit 4][Control 3][Medium]*  
 >Explore -> Discard a crew on the exploring ship: Place one VP on the exploring ship.  
 >Exploit: Gain $1 or %1, then draw one card.  
 >Cycle -> If you control this, gain $1 for each installation you control here.
 
 ####**Metallic Planet**  
-*[Exploit 4][Control 2]*  
+*[Exploit 4][Control 2][Medium]*  
 >Explore -> Place two cards from your discard into your hand.  
 >Exploit: Gain $2. If you control this location, you may choose not to remove an exploit counter.
 
 ####**Massive Giant**  
-*[Exploit 5][Control 1]*  
+*[Exploit 5][Control 1][Large]*  
 >Exploit, $2: Gain %4, then the exploiting ship takes DMG equal to your control here.  
 >Deplete -> Draw three cards.
 
 ####**Ringed Giant**  
-*[Exploit 5][Control 1]*  
+*[Exploit 5][Control 1][Large]*  
 >Exploit, $3: Gain $4 and draw a card.  
 >Exploit: Gain %2.  
 >Deplete -> Gain $4 or %4.
 
 ####**Ice Giant**  
-*[Exploit 5][Control 2]*  
+*[Exploit 5][Control 2][Large]*  
 >Exploit, $1: Gain %3.  
 >Deplete -> $2: Gain %4.
 
 ####**Hyperspace Conduit Remnant**  
-*[Exploit 1][Control 4]*  
+*[Exploit 1][Control 4][Anomaly]*  
 >You may only exploit this location if you control it.  
 >Assets may not be played here.  
 >Exploit: Place 1 VP on the exploiting ship, then draw two cards.
 
 ####**Exotic Cloud**  
-*[Exploit 2][Control -]*  
+*[Exploit 2][Control 1][Anomaly]*  
 >This can only be exploited by capital ships that started the cycle here.  
 >Exploit -> Gain %3.
->Cycle -> If not depleted, deal 4 DMG to each target here, then place 1 VP on each capital ship here.  
+>Cycle -> If not depleted, deal 4 DMG to each target here, then each player places 1 VP on one capital ship here.  
 
 ####**White Hole**  
-*[Exploit 2][Control 1]*  
+*[Exploit 2][Control 1][Anomaly]*  
 >Cycle -> Each capital ship here must pay %1 or maneuver to an adjacent location.  
 >Activate, %1: Draw three cards and discard a card.   
 >Exploit, %4: Place 1 VP on the exploiting ship.  
@@ -157,50 +158,39 @@ Energy is abbreviated with the % symbol: %3 is three energy
 ##Fleets
 ##Capital Ships
 ####**Control Ship**  
-*[Hull 12][Control 2]*  
->If you control this location, your opponent may not exploit it.
->
->Activate: If you control this location, play an Asset from your hand, reducing the cost by your control value.
->
->Activate, $1: Deal 1 DMG.  
+*[Hull 12][Control 2][Reactor 1]*  
+>If you control this location, your opponent may not exploit it.  
+>Activate, %2: Deploy an asset, reducing the cost by your control here.  
+>Activate, %1: Deal 1 DMG.  
 
 ####**Scout Ship**  
-*[Hull 8][Control 1]*  
->Explore -> Gain $1.  
->
->Maneuver -> $2: Increase your distance by 1.  
-> 
->Maneuver -> Remove all TKN from this and place 1 TKN on this.
->
->Activate, TKN: Deal 2 DMG.
+*[Hull 8][Control 0][Reactor 0]*  
+>Explore -> Gain %2.  
+>Maneuver -> %1: Increase your distance by 1.  
+>Activate, %2: Deal 2 DMG.
 
 ####**Guardian Ship** 
-*[Hull 10][Control 1]*  
->When a friendly Asset at this location takes DMG, you may prevent that DMG and have this take the DMG instead.
+*[Hull 10][Control 1][Reactor 2]*  
+>When an asset here is damaged -> %X: Prevent X damage and this takes X damage.  
+>Activate, %2: Deal 1 DMG, or 2 DMG to an asset.
 
 ####**Mining Ship**  
-*[Hull 10][Control 1]*  
->Cycle -> BRN: If BRN card has an exploit icon, exploit.
-> 
->Exploit -> Place 1 TKN on Mining Ship.
->
->Activate, TKN: Deal 1 DMG and gain $1.  
+*[Hull 10][Control 1][Reactor 1]*  
+>Cycle -> %2, discard one card: Exploit.  
+>Exploit -> Gain $1.  
+>Activate, %2: Deal 1 DMG and gain $1.  
 
 ####**Construction Ship**  
-*[Hull 14][Control 2]*  
->Your hand size is increased by 2.
->
->When you deploy an asset here, place 1 TKN on this. 
->
->Activate, X TKN: Deploy an asset. X is the cost of the asset.
+*[Hull 14][Control 2][Reactor 1]*  
+>Your hand size is increased by 2.  
+>Deploy -> %1: Draw a card.  
+>Activate: Deploy an asset from your discard.  
 
 ####**Repair Ship**  
-*[Hull 8][Control 1]*  
->Cycle -> Remove 1 damage from up to two cards you control here or place 1 TKN on this.
->
->Activate, BRN, TKN: Remove BRN damage from a card you control here. 
->
->Activate, TKN: Deal 1 DMG, or 2 DMG if the target has no DMG.
+*[Hull 8][Control 1][Reactor 2]*  
+>Cycle -> %1: Remove 1 damage from up to two targets here.  
+>Activate, BRN, %1: Remove BRN damage from a target here.   
+>Activate, %2: Deal 1 DMG, or 2 DMG if the target has no DMG.
 
 ##Strategies
 ##Assets
