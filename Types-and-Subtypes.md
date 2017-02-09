@@ -11,8 +11,8 @@ Debris fields
 
 ###Medium
 Terrestrial
-  * Rocky
-  * Earth-like
+* Rocky
+* Earth-like
 
 ###Giant
 Gas giants  
@@ -25,10 +25,10 @@ Anomaly - *tons of different effects here; this is a catch-all type, but especia
 ##Asset
 
 Ship
-  * Wing - At the end of your turn, you may return [card name] to your hand.
-    * Fighter: When played, [effect]  
-    * Bomber: At the start of your turn, [effect]  
-  * Cargo
+* Wing - At the end of your turn, you may return [card name] to your hand.
+  * Fighter: When played, [effect]  
+  * Bomber: At the start of your turn, [effect]  
+* Cargo
 
 Satellite  
 Station  
@@ -47,19 +47,25 @@ Order
 Job  
 Tactic
 
+Types
+* Enhancement: these events will give back the action used to play them and enhance that action
+* Conversion: these events will give the player a different action than the one used to play it
+* Replacement: these events will not give the player an action back, instead having a powerful, unique effect
+* Tempo: these events will grant at least two actions, typically with an additional cost
+
 ##Upgrades
 
 Weapon  
-  * Energy
-    * Pulse laser
-    * Heavy laser
-    * Particle beam
-  * Ballistic
-    * Conventional
-    * Railgun
-    * Missile
-  * Other
-    * ???
+* Energy
+  * Pulse laser
+  * Heavy laser
+  * Particle beam
+* Ballistic
+  * Conventional
+  * Railgun
+  * Missile
+* Other
+  * ???
 
 Shield: Active, require energy to use  
 Armor: Passive, may apply penalties  
