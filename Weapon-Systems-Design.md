@@ -1,5 +1,7 @@
 #\~\~\*\~\~OUT OF DATE DUE TO PROTOTYPE 2B\~\~\*\~\~
 
+https://docs.google.com/spreadsheets/d/1wz37VMb7BVhZxaj74H-5hHxpV6BuN1IaN86HDdW-r2U/edit#gid=0
+
 ##Usage Mechanics
 Usage mechanics should be tied to the weapon system subtype across all factions. Factions might have slightly different interpretation of each subtype, but they should have strong thematic association through mechanics.
 
