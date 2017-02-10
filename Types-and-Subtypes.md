@@ -22,6 +22,13 @@ Either may have rings.
 ###Anomaly
 Anomaly - *tons of different effects here; this is a catch-all type, but especially good for science i think?*  
 
+##Capital Ship
+
+Tank  
+Support  
+Striker  
+Goose
+
 ##Asset
 
 Ship
