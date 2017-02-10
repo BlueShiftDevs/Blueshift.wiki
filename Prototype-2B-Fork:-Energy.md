@@ -158,37 +158,44 @@ Energy is abbreviated with the % symbol: %3 is three energy
 ##Fleets
 ##Capital Ships
 ####**Control Ship**  
-*[Hull 12][Control 2][Reactor 1]*  
+*[Hull 10][Control 2][Reactor 1]*  
+*[Support]*  
 >If you control this location, your opponent may not exploit it.  
 >Activate, %2: Deploy an asset, reducing the cost by your control here.  
 >Activate, %1: Deal 1 DMG.  
 
 ####**Scout Ship**  
 *[Hull 8][Control 0][Reactor 0]*  
+*[Striker]*  
 >Explore -> Gain %2.  
 >Maneuver -> %1: Increase your distance by 1.  
 >Activate, %2: Deal 2 DMG.
 
 ####**Guardian Ship** 
-*[Hull 10][Control 1][Reactor 2]*  
->When an asset here is damaged -> %X: Prevent X damage and this takes X damage.  
+*[Hull 12][Control 1][Reactor 2]*  
+*[Tank]*  
+>When an asset here is damaged, you may spend any combination of % and hull to prevent that much damage.  
+>Deploy -> Gain %1.
 >Activate, %2: Deal 1 DMG, or 2 DMG to an asset.
 
 ####**Mining Ship**  
 *[Hull 10][Control 1][Reactor 1]*  
+*[Goose]*  
 >Cycle -> %2, discard one card: Exploit.  
 >Exploit -> Gain $1.  
->Activate, %2: Deal 1 DMG and gain $1.  
+>Activate, %2: Deal 1 DMG then gain $1.  
 
 ####**Construction Ship**  
-*[Hull 14][Control 2][Reactor 1]*  
+*[Hull 12][Control 2][Reactor 1]*  
+*[Support]*  
 >Your hand size is increased by 2.  
 >Deploy -> %1: Draw a card.  
 >Activate: Deploy an asset from your discard.  
 
 ####**Repair Ship**  
 *[Hull 8][Control 1][Reactor 2]*  
->Cycle -> %1: Remove 1 damage from up to two targets here.  
+*[Tank]*
+>Cycle -> %2: Remove 1 damage from up to two targets here.  
 >Activate, BRN, %1: Remove BRN damage from a target here.   
 >Activate, %2: Deal 1 DMG, or 2 DMG if the target has no DMG.
 
