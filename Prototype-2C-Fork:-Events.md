@@ -19,9 +19,9 @@ One per location is unnecessary with 2-per deck limit. If needed in rare circums
 #Card Rewrites
 ###Event Card Template
 ####**Card Name**  
-*[Icon, Cost X (E1, E2, E3)]*  
+*[Icon $X (%1 %2 %3)][Burn X][Max X (Default 2)]*  
 *[TYPE: Subtypes]*  
-*[Burn X][Max X (Default 2)]*  
+*[Dev notes]*  
 >Card Text.
 
 ###Neutral
