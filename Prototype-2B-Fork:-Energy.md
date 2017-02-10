@@ -205,43 +205,34 @@ Energy is abbreviated with the % symbol: %3 is three energy
 ##Events
 
 ####**Reactor to Max**  
-*[A M][Burn 1]*  
-*[Cost 0]*  
->Play when you activate a capital ship.
->
->The capital ship gains %3 and takes 1 DMG.
+*[A $0 (%0)][Burn 1]*  
+*[EVENT: Order]*  
+*[Enhancement]*  
+>Chosen capital ship gains %3 and takes 1 DMG, then activate.
 
 ####**Orbital Prospecting**  
-*[A E][Burn 2]*  
-*[Cost 1]*  
->Play when you explore a non-anomaly.
->
->Place 2 exploit tokens on the explored location.
+*[M $0 (%1)][Burn 2]*  
+*[EVENT: Job]*  
+*[Enhancement]*  
+>Maneuver to a small or medium signal, then place two exploit tokens there.
 
 ####**Dividends**  
-*[E][Burn 3]*  
-*[Cost 10]*  
->Play when the maintenance phase begins.  
->
+*[E $10][Burn 3]*  
+*[EVENT: Commercial]*  
+*[Replacement]*
 >Gain $15.
 
 ####**Energy Trading**  
-*[A E M][Burn 1]*  
-*[Cost 0]*  
->Play when you reveal your strategy. 
->
->X cannot be greater than the number of cards in your hand.
->
->Remove up to %X from capital ships you control, and gain that many $.
+*[E $0][Burn 1]*  
+*[EVENT: Commercial]*  
+*[Replacement]*  
+>Remove up to %2 from capital ships you control, and gain that many $.
 
 ####**Repurpose**  
-*[E M][Burn 2]*  
-*[Cost X]*  
->Play when you reveal your strategy. 
->
->X cannot be greater than the number of cards in your hand.
->
->Distribute %X among your capital ships.
+*[E $2][Burn 1]*  
+*[EVENT: Commercial]*  
+*[Replacement]*  
+>Place %2 on each capital ship you control.
 
 ##Upgrades
 
