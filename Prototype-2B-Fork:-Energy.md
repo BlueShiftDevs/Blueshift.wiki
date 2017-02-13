@@ -82,74 +82,87 @@ Energy is abbreviated with the % symbol: %3 is three energy
 ##Locations  
 
 ####**Palladium-107 Asteroid**  
+*[Location: Asteroid]*  
 *[Exploit 3][Control 1][Small]*  
 >Exploit: Gain $2.  
 >Exploit -> %1: Gain $1.
 
 ####**Ferrous Asteroid**  
+*[Location: Asteroid]*  
 *[Exploit 3][Control 1][Small]*  
 >Exploit: Gain $3.  
 >Exploit -> $1: Remove 2 DMG from a target here.  
 >Exploit -> $1: Remove 1 DMG from a target here.
 
 ####**Hazardous Debris**  
+*[Location: Debris]*  
 *[Exploit 2][Control 1][Small]*  
 >Exploit: Gain $2.  
 >Exploit -> Exploiting ship takes 1 DMG: Gain $2.  
 >Exploit -> Exploiting ship takes 1 DMG: Gain $1.
 
 ####**Uranium Asteroid**  
+*[Location: Asteroid]*  
 *[Exploit 3][Control 2][Small]*  
 >Exploit: Gain $3.  
 >Exploit -> $1: Gain %2.  
 >Exploit -> $1: Gain %1.
 
 ####**Volcanic Planet**  
+*[Location: Terrestrial Planet]*  
 *[Exploit 5][Control 3][Medium]*  
 >Explore -> Gain %1 and draw a card.  
 >Exploit, $3: Gain $5, then take 1 DMG if you do not control this.  
 >Exploit, $1: Gain %2.    
 
 ####**Garden Planet**  
+*[Location: Terrestrial Planet]*  
 *[Exploit 4][Control 3][Medium]*  
 >Explore -> Discard a crew on the exploring ship: Place one VP on the exploring ship.  
 >Exploit: Gain $1 or %1, then draw one card.  
 >Cycle -> If you control this, gain $1 for each installation you control here.
 
 ####**Metallic Planet**  
+*[Location: Terrestrial Planet]*  
 *[Exploit 4][Control 2][Medium]*  
 >Explore -> Place two cards from your discard into your hand.  
 >Exploit: Gain $2. If you control this location, you may choose not to remove an exploit counter.
 
 ####**Massive Giant**  
+*[Location: Gas Giant]*  
 *[Exploit 5][Control 1][Large]*  
 >Exploit, $2: Gain %4, then the exploiting ship takes DMG equal to your control here.  
 >Deplete -> Draw three cards.
 
 ####**Ringed Giant**  
+*[Location: Gas Giant]*  
 *[Exploit 5][Control 1][Large]*  
 >Exploit, $3: Gain $4 and draw a card.  
 >Exploit: Gain %2.  
 >Deplete -> Gain $4 or %4.
 
 ####**Ice Giant**  
+*[Location: Ice Giant]*  
 *[Exploit 5][Control 2][Large]*  
 >Exploit, $1: Gain %3.  
 >Deplete -> $2: Gain %4.
 
 ####**Hyperspace Conduit Remnant**  
+*[Location: Alien Anomaly]*  
 *[Exploit 1][Control 4][Anomaly]*  
 >You may only exploit this location if you control it.  
 >Assets may not be played here.  
 >Exploit: Place 1 VP on the exploiting ship, then draw two cards.
 
 ####**Exotic Cloud**  
+*[Location: Natural Anomaly]*  
 *[Exploit 2][Control 1][Anomaly]*  
 >This can only be exploited by capital ships that started the cycle here.  
 >Exploit -> Gain %3.
 >Cycle -> If not depleted, deal 4 DMG to each target here, then each player places 1 VP on one capital ship here.  
 
 ####**White Hole**  
+*[Location: Natural Anomaly]*  
 *[Exploit 2][Control 1][Anomaly]*  
 >Cycle -> Each capital ship here must pay %1 or maneuver to an adjacent location.  
 >Activate, %1: Draw three cards and discard a card.   
@@ -201,6 +214,176 @@ Energy is abbreviated with the % symbol: %3 is three energy
 
 ##Strategies
 ##Assets
+
+###Neutral
+####**Solar Collector**
+*[ASSET: Satellite]*   
+*[A M][Burn 1][Cost 0]*  
+*[Hull 2]*    
+>Cargo 4.
+>Cycle -> Store %1. Unload.
+
+###Synedrion
+####**OCF-27 "Sentinel"**  
+*[ASSET: Station]*   
+*[A E][Burn 2][Cost 3]*  
+*[Hull 3][Control 1]*  
+>Arrival -> Deal 1 DMG to hostile arriving ship.  
+>Cycle -> Deal 1 DMG.  
+(OCF = Orbital Combat Facility)
+
+####**OCF-36A "Stargazer" **  
+*[ASSET: Station]*   
+*[A M][Burn 2][Cost 4]*  
+*[Hull 5][Control 1]*  
+>Activate, BRN: Deal BRN DMG. 
+(OCF = Orbital Combat Facility)
+
+####**OLF-15 "Insangoma"**  
+*[ASSET: Station]*   
+*[E M][Burn 1][Cost 2]*  
+*[Hull 5]*  
+>Activate, BRN: Remove BRN DMG from a card at this location.  
+(OCF = Orbital Logistics Facility)
+
+####**! Highcastle**  
+*[ASSET: Installation]*   
+*[A E M][Burn 3][Max 1][Cost 3]*  
+*[Hull 6][Control 2]*  
+>Terrestrial only.  
+>Your opponent must pay %1 to attack installations here.
+>Cycle -> Remove 2 DMG from this.  
+
+####**Type-4 Civilian Habitation**  
+*[ASSET: Installation]*   
+*[A M][Burn 1][Max 3][Cost 1]*  
+*[Hull 4][Control 1]*  
+>Terrestrial only.  
+>Cycle -> If you control this location, gain $1.
+
+####**Type-8 Palatial Habitation**  
+*[ASSET: Installation]*   
+*[A E][Burn 2][Max 3][Cost 1]*  
+*[Hull 4][Control 1]*  
+>Asteroid or Terrestrial only.  
+>Cycle -> If you control this location and it is not depleted, gain $2.  
+
+---
+RESUME HERE
+---
+
+**Skyhook**  
+*[ASSET: Station]*   
+ASSET:     
+[][][]  
+[][cost 4][hull 4]  
+At the start of your turn, 
+When you Exploit, gain 2 resources.  
+
+**!Podsvetie**  
+ASSET: Installation  
+[][][]  
+[][][hull 10][control 2]  
+Podsvetie can have up to two non-engine upgrades attached to it.  
+When you would kill a non-squad crew that your opponent controls, you may instead place it beneath Podsvetie and place 1 VP on Podsvetie.
+
+###Independents
+####**^ Exploit Asset A**  
+*[E M][Burn 2][Max 2]*  
+*[Cost 1][Hull 3]*  
+>Giant only.  
+>
+>Exploit -> Place 1 TKN on this.  
+>
+>When this has 2 TKN on it, it is worth 1 VP.
+
+####**Exploit Asset B**  
+*[A, E][Burn 1][Max 2]*  
+*[Cost 2][Hull 4]*  
+>Cargo 10.  
+>
+>Activate, OFF, $2: Exploit, store $5 or draw two cards.
+
+####**Exploit/Control Asset**  
+*[A, E][Burn 1][Max 2]*  
+*[Cost 2][Hull 4][Control 1]*  
+>Cargo 8.
+>
+>Activate, OFF: Exploit if you control this location.  
+>Cycle -> Store $2. Unload.
+
+####**Cargo Asset A**  
+*[A, M][Burn 1][Max 2]*  
+*[Cost 1][Hull 2]*  
+>Cargo 3. 
+>  
+>Cycle -> Move this up to distance 3. Unload.
+
+####**Cargo Asset B**  
+*[A, M][Burn 1][Max 2]*  
+*[Cost 2][Hull 4]*  
+>Cargo 5.  
+>
+>Cycle -> Move this up to distance 2. Unload.
+
+####**Collector Asset A**  
+*[A, E][Burn 2][Max 2]*  
+*[Cost 0][Hull 3]*  
+>Cargo 6. 
+>
+>Cycle -> Store $1. If this location is a Giant, store $1. Unload.
+
+####**Collector Asset B**  
+*[E, M][Burn 1][Max 2]*  
+*[Cost 1][Hull 3]*  
+>Cargo 4, or Cargo 8 if this location is an Asteroid.
+>
+>Cycle -> $2: Store $4. Unload.
+
+####**!Trade Asset**  
+*[A, E, M][Burn 2][Max 1]*  
+*[Cost 3][Hull 6][Control 1]*  
+>Cargo 10.
+>
+>Cycle -> Play a cargo asset from discard. Unload.  
+
+**Magnetic Raker**  
+ASSET: Station  
+[][]  
+[][cost 3][hull 2]  
+Deploy only at a **rocky** or **asteroid** location.  
+At the start of the turn, place $3 on Magnetic Raker.
+
+**Reclaimer**  
+ASSET: Ship - Mining  
+[][]  
+[][][hull 5]  
+At the start of the turn, gain 1 Resource if there is a face down card at this location. -- Seems underpowered, especially given cost.  
+At the start of the turn, if this location is **debris**, gain 1 Resource. --This almost never happens, seems way underpowered.  
+
+**!The Moby** -- UPDATE ME  
+ASSET: Ship - Cargo  
+[][][]  
+[][hull 6]  
+When your turn begins, you may Burn and move Moby Dick up to PWR distance.  
+Activate: Remove any number of resources from an Asset you control at this location and place them on Moby Dick.  
+Activate: Use only when a capital ship you control occupies this location. Take any number of resources from Moby Dick.  
+
+**Pelican Class Hauler**  
+ASSET: Ship - Cargo  
+[][][]  
+[][hull 4]  
+When your turn begins, you may move Pelican Class Hauler to any location occupied by an installation or station asset you control.  
+When your turn ends, if this location is occupied by a capital ship you control, you may take any number of resources from Pelican Class Hauler.  
+Activate, Burn: Remove PWR resources from any Assets you control at this location and place them on Pelican Class Hauler.  
+
+###Technozealots
+**[Von Neumann Probe](http://futurism.com/von-neumann-probe/)** 
+[][]  
+[power][cost 3][hull 1]  
+ASSET: Ship - Drone  
+Activate: Move Von Neumann Probe to an adjacent, unexplored location and explore it. Search your deck for a copy of Von Neumann Probe and place it on top of your deck. -- Should this be rewritten to use end of turn rules instead? Given you know your top card now, should the power be 1, 2, or 3?  
+
 ##Crew
 ##Events
 
