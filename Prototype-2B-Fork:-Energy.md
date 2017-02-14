@@ -432,16 +432,7 @@ Activate: Move Von Neumann Probe to an adjacent, unexplored location and explore
 >Place %2 on each capital ship you control.
 
 ##Upgrades
-
-####**Exploration Upgrade**
-*[M][Burn 2]*  
-*[Cost 1]*  
->Explore -> Gain $1.
->
->When all locations have been explored, Exploration Upgrade has 1 Control.
-
 ###Energy Creation  
-
 ####**Microfusion Reactor**
 *[A M][Burn 2]*  
 *[Cost 4]*  
@@ -482,9 +473,16 @@ Activate: Move Von Neumann Probe to an adjacent, unexplored location and explore
 >
 >Attack -> %4, OFF: Deal 3 DMG.
 
+####**Mining Laser**  
+*[M][Burn 1]*  
+*[Cost 5]*  
+>Activate, OFF -> Exploit, shuffle one card from discard into deck.  
+>
+>Activate, %2, OFF, BRN -> Deal BRN DMG.
+
 ###Particle Beam
 
-
+:(
 
 ###Plasma
 
@@ -520,7 +518,7 @@ Activate: Move Von Neumann Probe to an adjacent, unexplored location and explore
 >
 >Attack -> X ammo: Deal 2 DMG to up to X targets.
 
-####Experimental Weapons
+###Experimental Weapons
 
 ####**Glimpse of Infinity**
 *[A, E, M][Burn 1]*  
@@ -539,6 +537,21 @@ Activate: Move Von Neumann Probe to an adjacent, unexplored location and explore
 *[Cost 2]*  
 >When damaged -> %2: Reduce the damage by 1.
 
+####**Shield Upgrade A**  
+*[A, M][Burn 1]*  
+*[Cost 3]*  
+>When damaged -> %2: Prevent up to 3 DMG, OFF.
+
+####**Cargo Defense System**   
+*[A, M][Burn 3]*  
+*[Cost 1]*  
+>When damaged -> $2: Prevent 1 DMG. Resolve this effect as many times as you wish.
+
+####**Shield Upgrade C**  
+*[A][Burn 2]*  
+*[Cost 3]*  
+>Prevent 2 DMG if you OFF another upgrade on this ship.
+
 ###Armor
 
 ####**Polarized Armor**  
@@ -554,3 +567,26 @@ Activate: Move Von Neumann Probe to an adjacent, unexplored location and explore
 >Has 4 ballistic armor.
 >
 >Maneuvering this ship costs an additional %1.
+
+###Misc Upgrades
+####**Exploration Upgrade**
+*[M][Burn 2]*  
+*[Cost 1]*  
+>Explore -> Gain $1.  
+>
+>When all locations have been explored, Exploration Upgrade has 1 Control.
+
+####**Survey Scanner**  
+*[E, M][Burn 1]*  
+*[Cost 2]*  
+>Exploit -> Gain $1.
+
+####**Thermal Conductor**  
+*[E, M][Burn 1]*  
+*[Cost 1]*  
+>Exploit -> Gain %1.
+
+####**Tractor Beam Upgrade**  
+*[E, M][Burn 3]*  
+*[Cost 1]*  
+>Maneuver -> All assets you control at the destination may unload.
