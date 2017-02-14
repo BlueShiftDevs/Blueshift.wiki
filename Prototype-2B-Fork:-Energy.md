@@ -73,7 +73,7 @@ Weapon subtypes lean towards certain mechanics, though they are not strictly tie
 **Energy Based Weapons**  
 * Pulse lasers: Cheap to install, low % to fire, low damage.  
 * Beam lasers: Medium to high % to fire, medium damage.  
-* Particle Accelerators: High $ to install, high % to fire, high damage.  
+* Particle-beam: High $ to install, high % to fire, high/variable (BRN) damage.  
 
 **Ballistic Weapons**  
 * Conventional: Cannons/machine guns/turrets/gatling, low to medium $ to install, $ to fire, low damage. Need to be loaded during cycle.  
