@@ -1,4 +1,5 @@
->Definitely out of date. Especially pre-event rewriting.
+>Definitely out of date. Especially pre-event rewriting.  
+>Detailed descriptions of most things handled [here](https://github.com/FarCryFromHuman/Blueshift/wiki/Prototype-2B-Fork:-Energy)
 
 Major subtypes and their mechanical implementations can go here for now
 
@@ -76,4 +77,5 @@ Weapon
 
 Shield: Active, require energy to use  
 Armor: Passive, may apply penalties  
-Facility
+Energy Creation: Creates more energy per cycle  
+Facility: All other effects, i.e. more efficient mining, explore bonuses, cargo trade effects
