@@ -399,6 +399,12 @@ ASSET: Ship - Drone
 Activate: Move Von Neumann Probe to an adjacent, unexplored location and explore it. Search your deck for a copy of Von Neumann Probe and place it on top of your deck. -- Should this be rewritten to use end of turn rules instead? Given you know your top card now, should the power be 1, 2, or 3?  
 
 ##Crew
+
+####**! Chief Ka**
+*[A E][Burn 3]*  
+*[Cost 2]*  
+>Increase any capacity on upgrades attached to this ship by 1.
+
 ##Events
 
 ####**Reactor to Max**  
@@ -436,11 +442,20 @@ Activate: Move Von Neumann Probe to an adjacent, unexplored location and explore
 ####**Microfusion Reactor**
 *[A M][Burn 2]*  
 *[Cost 4]*  
->Capacity 4.
->
->% on this can be used to pay for activate effects on this ship and its upgrades.
->
+>Capacity 4.  
 >Cycle -> Store %1.
+
+####**Mass Reactor**
+*[A M][Burn 2]*  
+*[Cost 3]*  
+>Capacity 3.  
+>Cycle -> $1: Store %2.
+
+####**Combustion Capacitor**
+*[E M][Burn 2]*  
+*[Cost 1]*  
+>Capacity 3.  
+>Activate, $2 -> Store %3.
 
 ###Pulse Laser
 
@@ -461,7 +476,6 @@ Activate: Move Von Neumann Probe to an adjacent, unexplored location and explore
 *[A, E, M][Burn 1][Max 3]*  
 *[Cost 4]*  
 >Reduce the cost of other Raptor Arrays installed on this ship by 2.  
->
 >Attack -> %1: Deal 1 DMG.  
 
 ###Beam Laser
@@ -469,43 +483,38 @@ Activate: Move Von Neumann Probe to an adjacent, unexplored location and explore
 ####**Auto-targeting Heavy Laser**
 *[A, E, M][Burn 1]*  
 *[Cost 5]*  
->Activate, %2: Attack, dealing 1 DMG.
->
+>Activate, %2: Attack, dealing 1 DMG.  
 >Attack -> %4, OFF: Deal 3 DMG.
 
 ####**Mining Laser**  
 *[M][Burn 1]*  
 *[Cost 5]*  
->Activate, OFF -> Exploit, shuffle one card from discard into deck.  
->
->Activate, %2, OFF, BRN -> Deal BRN DMG.
+>Activate, OFF: Exploit, shuffle one card from discard into deck.  
+>Activate, %2, OFF, BRN: Attack, dealing BRN DMG.
 
 ###Particle Beam/Plasma
 
 ####**Disruptor**
 *[A, E, M][Burn 1]*  
 *[Cost 5]*  
->Activate, %3, BRN -> Deal BRN DMG.
->
->Attack -> %4, OFF, BRN -> Deal BRN DMG.
+>Activate, %3, BRN: Attack, dealing BRN DMG.  
+>Attack -> %4, OFF, BRN: Deal BRN DMG.
 
 ####**Particle Beam**
 *[A, E, M][Burn 1]*  
 *[Cost 4]*  
->Activate, %3, BRN -> Deal BRN DMG.
+>Activate, %3, BRN: Attack, dealing BRN DMG.
 
 ####**Ion Cannons**
 *[A, E, M][Burn 1]*  
 *[Cost 4]*  
->Attack -> %3, BRN: Deal BRN DMG.
->
->When damaged by missiles -> %2: Prevent the damage.
+>Attack -> %3, BRN: Deal BRN DMG.  
+>Damaged by missiles -> %2: Prevent the damage.
 
 ####**Plasma Cannon**
 *[A, E, M][Burn 1]*  
 *[Cost 3]*  
->Attack -> %3, BRN: Deal BRN DMG.
->
+>Attack -> %3, BRN: Deal BRN DMG.  
 >Cycle -> %1: Deal 1 DMG.
 
 ###Conventional Ballistics
@@ -513,8 +522,7 @@ Activate: Move Von Neumann Probe to an adjacent, unexplored location and explore
 ####**Vulcan Cannon**
 *[A, E, M][Burn 1]*  
 *[Cost 0]*  
->Cycle -> $2: Place 2 ammo on this
->
+>Cycle -> $2: Place 2 ammo on this.  
 >Attack -> 1 ammo: Deal 1 DMG.
 
 ###Magnetic Ballistics
@@ -529,8 +537,7 @@ Activate: Move Von Neumann Probe to an adjacent, unexplored location and explore
 ####**Missile Battery**
 *[A, E, M][Burn 1]*  
 *[Cost 6]*  
->Has 6 ammo.
->
+>Has 6 ammo.  
 >Attack -> X ammo: Deal 2 DMG to up to X targets.
 
 ###Experimental Weapons
@@ -539,10 +546,8 @@ Activate: Move Von Neumann Probe to an adjacent, unexplored location and explore
 *[A, E, M][Burn 1]*  
 *[Cost 4]*  
 *[Event]
->You may play this when you Activate. Attach this to the active ship's location.
->
->Has 3 charges.
->
+>You may play this when you Activate. Attach this to the active ship's location.  
+>Has 3 charges.  
 >Cycle -> 1 charge: Deal 4 DMG or remove 1 exploit token. Move this to an adjacent explored location.  
 
 ###Shields
@@ -550,37 +555,35 @@ Activate: Move Von Neumann Probe to an adjacent, unexplored location and explore
 ####**Ambient Field**
 *[M][Burn 3]*  
 *[Cost 2]*  
->When damaged -> %2: Reduce the damage by 1.
+>Damaged -> %2: Prevent 1 DMG.
 
 ####**Shield Upgrade A**  
 *[A, M][Burn 1]*  
 *[Cost 3]*  
->When damaged -> %2: Prevent up to 3 DMG, OFF.
+>Damaged -> %2, OFF: Prevent 3 DMG.
 
 ####**Cargo Defense System**   
 *[A, M][Burn 3]*  
 *[Cost 1]*  
->When damaged -> $2: Prevent 1 DMG. Resolve this effect as many times as you wish.
+>Damaged -> $2: Prevent 1 DMG. Resolve this effect as many times as you wish.
 
 ####**Shield Upgrade C**  
 *[A][Burn 2]*  
 *[Cost 3]*  
->When damaged -> Prevent 2 DMG if you OFF another upgrade on this ship.
+>Damaged -> OFF another upgrade on this ship: Prevent 2 DMG.
 
 ###Armor
 
 ####**Polarized Armor**  
 *[A, E, M][Burn 1]*  
 *[Cost 2]*  
->Has 2 armor.
->  
->When damaged by energy -> %1: Reduce damage by 1. 
+>Has 2 armor.  
+>Damaged by energy -> %1: Prevent 1 DMG. 
 
 ####**Ablative Plating**  
 *[A, E, M][Burn 1]*  
 *[Cost 3]*  
->Has 4 ballistic armor.
->
+>Has 4 ballistic armor.  
 >Maneuvering this ship costs an additional %1.
 
 ###Misc Upgrades
@@ -588,7 +591,6 @@ Activate: Move Von Neumann Probe to an adjacent, unexplored location and explore
 *[M][Burn 2]*  
 *[Cost 1]*  
 >Explore -> Gain $1.  
->
 >When all locations have been explored, Exploration Upgrade has 1 Control.
 
 ####**Survey Scanner**  
