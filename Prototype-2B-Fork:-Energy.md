@@ -489,6 +489,11 @@ Activate: Move Von Neumann Probe to an adjacent, unexplored location and explore
 >
 >Attack -> %4, OFF, BRN -> Deal BRN DMG.
 
+####**Particle Beam**
+*[A, E, M][Burn 1]*  
+*[Cost 4]*  
+>Activate, %3, BRN -> Deal BRN DMG.
+
 ####**Ion Cannons**
 *[A, E, M][Burn 1]*  
 *[Cost 4]*  
