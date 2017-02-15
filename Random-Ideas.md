@@ -25,3 +25,5 @@ Neat browncoat fleet effect: Destroy an asset and play a new one at the same loc
 Teapot zealot ship https://en.wikipedia.org/wiki/Russell's_teapot
 
 Railgun named EPL-527 https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#Cloudflare
+
+MARAUDER (Magnetically accelerated ring to achieve ultrahigh directed energy and radiation) https://en.wikipedia.org/wiki/MARAUDER
