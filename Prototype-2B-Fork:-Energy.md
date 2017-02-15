@@ -480,16 +480,26 @@ Activate: Move Von Neumann Probe to an adjacent, unexplored location and explore
 >
 >Activate, %2, OFF, BRN -> Deal BRN DMG.
 
-###Particle Beam
+###Particle Beam/Plasma
 
-:(
+####**Disruptor**
+*[A, E, M][Burn 1]*  
+*[Cost 5]*  
+>Activate, %3, BRN -> Deal BRN DMG.
+>
+>Attack -> %4, OFF, BRN -> Deal BRN DMG.
 
-###Plasma
+####**Ion Cannons**
+*[A, E, M][Burn 1]*  
+*[Cost 4]*  
+>Attack -> %3, BRN: Deal BRN DMG.
+>
+>When damaged by missiles -> %2: Prevent the damage.
 
 ####**Plasma Cannon**
 *[A, E, M][Burn 1]*  
 *[Cost 3]*  
->Attack -> %3: Deal 2 DMG.
+>Attack -> %3, BRN: Deal BRN DMG.
 >
 >Cycle -> %1: Deal 1 DMG.
 
@@ -550,7 +560,7 @@ Activate: Move Von Neumann Probe to an adjacent, unexplored location and explore
 ####**Shield Upgrade C**  
 *[A][Burn 2]*  
 *[Cost 3]*  
->Prevent 2 DMG if you OFF another upgrade on this ship.
+>When damaged -> Prevent 2 DMG if you OFF another upgrade on this ship.
 
 ###Armor
 
