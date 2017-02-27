@@ -10,6 +10,7 @@
  - (B) John Henry II
  - (T) Angel of Entropy
  - (T) Everybody Wants Some
+ - (T) Shibboleth
 * Locations
 
 Fleet Cards:
