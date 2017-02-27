@@ -226,6 +226,18 @@ Energy is abbreviated with the % symbol: %3 is three energy
 >Activate, BRN, %1: Remove BRN damage from a target here.   
 >Activate, %2: Deal 1 DMG, or 2 DMG if the target has no DMG.
 
+####**Modular Ship "Loose Coupling"**  
+*[Hull 10][Control 1][Reactor 1]*  
+*[Striker]*  
+>When a weapon with an activate effect is installed, increase both control and reactor.  
+>Activate: Install a weapon with an activate effect, reducing the cost by $3.
+
+####**I wanted to name you Argo or Aquila but Star Citizen already has those**  
+*[Hull 8][Control 1][Reactor 1]*  
+*[Striker]*  
+>This ship may move diagonally as well as adjacent.  
+>???
+
 ##Strategies
 ##Assets
 
@@ -404,6 +416,11 @@ Activate: Move Von Neumann Probe to an adjacent, unexplored location and explore
 *[A E][Burn 3]*  
 *[Cost 2]*  
 >Increase any capacity on upgrades attached to this ship by 1.
+
+####**! Merchant Captain Faris al-Ard**
+*[][Burn ]*  
+*[Cost 1]*  
+>Cycle -> Discard an installed upgrade: Gain 4$.
 
 ##Events
 
