@@ -7,6 +7,7 @@
 Shared by all: cost, burn, name, faction, type, subtypes, effects  
 Control can be on: crew, upgrades, assets  
 Hull can be on: upgrades, assets  
+Special names can be on: crew, upgrades, assets
 Icons can be on: crew, upgrades, assets  
 Energy cost is only on events  
 
