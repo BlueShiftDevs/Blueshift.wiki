@@ -3,6 +3,13 @@
 >Upgrades have all text on top half and go halfway above capital ships, while crew have text on bottom half to be on bottom of ship.  
 >Strats, yo. Not even here.
 
+>Still me just writing notes to myself instead of updating this horrible mess
+Shared by all: cost, burn, name, faction, type, subtypes, effects
+Control can be on: crew, upgrades, assets
+Hull can be on: upgrades, assets
+Icons can be on: crew, upgrades, assets
+Energy cost is only on events
+
 ##Templating
 
 **CARD NAME**: FACTION TYPE - SUBTYPES, ICONS, power POWER, cost COST, TEXT, hull HULL
