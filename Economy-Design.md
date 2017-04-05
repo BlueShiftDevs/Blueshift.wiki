@@ -1,77 +1,105 @@
-#\~\~\*\~\~OUT OF DATE\~\~\*\~\~
+###Economy
+'Economy' describes the various methods through which the player can acquire the revenue he needs to win the game. There are different revenue types that have varying degrees of importance to each strategy:
 
-###What should resources be used for?
+* Card Draw: Card draw is useful to most if not all strategies. More cards means more options and in most cases allows a player to establish a dominating board state faster.
+* Resource Gain: Resources are needed to play most cards, and frequently needed to pay for card effects. Some decks may run resource-light, while some may need massive amounts of resources to remain effective.
+* Energy Gain: Energy is needed to use most abilities on capital ships, including firing weapons and powering shields. Some decks may hardly use energy at all, while some may only need energy on one or two capital ships, and few may even needs lots of energy across all three capital ships.
+* Action Acceleration: Effects that provide extra actions on top of those already provided by strategy cards can have wildly varying value based on both players' board states, and whether the extra actions are actually useful. They are, however, rarely useless, and can in the right circumstances be so powerful that they are game-deciding.
 
-####Playing cards
-Right now cards cost 0-3. Is it ok to go much higher? I think it likely is.
+###Economy Models
+'Economy models' are the raw mechanics through which the above revenue types are accrued. These models do not have to be distinct, but clear, discrete examples of each are given. Many of the models typically associate a cost and/or limitation with its gain; this is both for mechanical balance as well as thematic association.
 
-####Activate
-Most activate effects don't cost resources; I think maybe they should? Activate effects can be limited by the following:
+####Exploitation
+The first and most easily available economy model is accessed by using the Exploit action on a location with remaining exploits. This is an abstraction of quick, dirty, and potentially dangerous harvesting of the most easily accessible resources at a location. Thematic examples include surface mineral deposits, asteroid strip-mining, and storm-skimming. The major limitation of the exploitation model is that it is limited to the number of exploits remaining on a location; once all tokens are gone the location is considered depleted and can no longer be exploited.
 
-* Counters on card
-* "once per turn"
-* narrow target options (only wing assets, etc)
-* specific, potentially rare conditions (must have lost an asset)
-* additional costs (sacrifice, etc)
-* resource cost
+#####Base Examples
+**Generic Asteroid**  
+*[Location: Asteroid]*  
+*[Exploit 3][Control 1][Small]*  
+>Exploit: Gain $2.  
 
-Should resource cost be common for Activates, and on which kinds of Activate effects? I think if its too prevalent on damage effects, the game would become too much about economy, but that might be false. Trading high amounts of resources for victory points from Activate effects seems reasonable.  Activate effects that depend on tokens might need higher play costs, especially if the tokens are rechargeable.
+#####Variation - Exploit Triggers
 
-Effects that have high flexibility should have some mixture of per-instance resource Activate cost, high play cost, and low throughput. 
+In this example, there are two triggered effects that can be paid when this location is exploited. This mechanic is common to asteroid locations, and allows a player to invest resources of one type to get resources of another, improving the efficiency of a single exploit action for an increased cost.
 
-Can always curve problem cards down by adding hull str.
+**Uranium Asteroid**  
+*[Location: Asteroid]*  
+*[Exploit 3][Control 2][Small]*  
+>Exploit: Gain $3.  
+>Exploit -> $1: Gain %2.  
+>Exploit -> $1: Gain %1.
 
-###How should resources be earned?
+#####Variation - Cycle and Explore Triggers
 
-####Per Turn
-Should players earn resources each turn automatically? Should all fleet ids have a VP mechanic and a resource mechanic?
+In this example, players who control this location benefit from its cycle effect. This mechanic is common to terrestrial planet locations, and provides action-free 'drip' economy to players who invest in establishing and maintaining control at these locations.
 
-####Trade lane model
-Assets that generate resources and store them, can be picked up and transferred via cargo ships or picked up by capitals. Uneven but steady income stream that can be disrupted by blowing up assets. Moderate action cost (loading and unloading can be Activate effects).
+In addition, the first player to explore this location has the one-time opportunity to resolve an additional effect.
 
-*Silverback Freighter*  
-ASSET: Ship - Cargo  
-At the start of the turn, if you have a capital ship at this location, you may take any number of resources from Silverback Freighter.   
-Activate, Burn: Move Silverback Freighter to a location up to PWR distance away.
+####**Garden Planet**  
+*[Location: Terrestrial Planet]*  
+*[Exploit 4][Control 3][Medium]*  
+>Explore -> Discard a crew on the exploring ship: Place one VP on the exploring ship.  
+>Exploit: Gain $1 or %1, then draw one card.  
+>Cycle -> If you control this, gain $1 for each installation you control here.
 
-*Atmospheric Scraper*  
-ASSET: Satellite  
-At the start of the turn, place 2 resources on Atmospheric Scraper.  
-At the start of the turn, move any number of resources on Atmospheric Scraper to an asset you control. 
+####Taxation
 
-####Mining model
-Trades Activates for Exploits and earns bonus resources; good money on demand but limited by location exploit limits and cards in hand. Hard to disrupt but high action cost.
+The taxation model requires players to establish a presence on a location via control or some other persistent mechanic and up-front resource investment. Once accomplished, taxation model cards typically provide their gains once a cycle. If the state of the persistent mechanic changes (ie: control of the location is lost), taxation income typically ceases to function.
 
-*Core Borer*  
-ASSET: Installation  
-Activate, Burn: Exploit and gain PWR $.  
+#####Base Examples
 
-*Dynamic Refinery* 
-UPGRADE: System  
-Activate: Exploit and place one token on Dynamic Refinery.  
-Activate, all tokens: Gain $ equal to twice the tokens spent.
+**Type-4 Civilian Habitation**  
+*[ASSET: Installation]*   
+*[A M][Burn 1][Max 3][Cost 1]*  
+*[Hull 4][Control 1]*  
+>Terrestrial only.  
+>Cycle -> If you control this location, gain $1.
 
-####Taxation model
-Installations earn resources every turn but only if owner controls the location. Can disrupt by destroying installations (hardest assets to destroy) or by wresting control of locations. Slowest but most consistent and lowest action cost economy (drip econ).
+####Trade
 
-*Equatorial Outpost*  
-ASSET: Installation - Civilian 
-At the start of the turn, if you control this location, gain $1.  
-When a player destroys Equatorial Outpost, he loses 1 VP from his fleet.
+The trade model utilizes two pieces: location-locked assets that generate and store resources, and movable 'cargo' assets that transport and deliver resources. The generator assets function without the cargo assets, but capital ships must move to the asset's location to collect its resources. Cargo assets allow resources to be collected remotely, albeit with a delay and with vulnerability in transit. There is also a 'sweet spot' that players should attempt to hit with the generator assets; they produce each cycle but it typically costs an Activate to unload their resources. The trade model tends to be the highest-yield long-term economy model.
 
-*Frontier Fort*  
-ASSET: Installation - Military  
-At the start of the turn, place 1 token on Frontier Fort.  
-Frontier Fort grants +1 control for each token on it.
+#####Base Examples
 
-####Job model
-Events with special requirements to play that earn resources (blowing up enemy assets for bounty, exhausting locations, exploring locations, etc). Low action cost but difficult to play and limited by what cards show up in hand. Allows for extreme burst and unexpected plays.
+**Helium-3 Refinery**  
+*[ASSET: Station]*  
+*[A E][Burn 1]*  
+*[Cost 1][Hull 4]*  
+>Gas giant only. Cargo 10.  
+>Activate, OFF: Unload.  
+>Cycle -> Store %3.
 
-*The Rich Get Richer*  
-EVENT  
-[Cost 10]  
-Play only if you gained any amount of VP this turn. Gain $15.  
+**Warbler-class Freighter**  
+*[ASSET: Ship - Trader]*
+*[A, M][Burn 1]*  
+*[Cost 0][Hull 2]*  
+>Cycle -> Move this up to distance 3. Unload.
 
-*System Mapping*  
-EVENT: Job  
-Play only if you explored two locations this turn. Gain $6.
+####Discoveries
+The discovery model cards are played to a location, and are effectively a separate pool of exploit opportunities added to the location. Examples include underground caches of valuable minerals, pockets of rare gasses, or temporary electrical storms. These take Exploit actions to relieve of their resources, and can be coupled with Exploit triggers on their hosting location. This makes them action expensive, but otherwise very efficient. Again, they have the limitation imposed by the exploitation model; once depleted, they cannot be exploited. They are also vulnerable to use by other players, since they are controlled by whichever player controls the hosting location.
+
+#####Base Examples
+
+**Irradiated Mountain Cores**  
+*[ASSET: Discovery]*
+*[E M][Burn 1]*  
+*[Cost 0]*  
+>Has 4 exploits. Terrestrial only.   
+>The player controlling this location controls this.  
+>Exploit: Gain %2 and $2.
+
+####Events
+The event model allows players to gain burst economy from hand. These cards typically have a very high gain for their cost, but only resolve once to offset the gain. A deck that relies solely on event economy will be powerful as long as they can draw cards and fulfill their play costs, but will fall behind and struggle to recover later into the game. Event economy should typically supplement other econ options.
+
+#####Base Examples
+
+####**Dividends**  
+*[E $10][Burn 3]*  
+*[EVENT: Commercial]*  
+>Gain $15.
+
+####**Scheming**  
+*[E $0][Burn 1]*  
+*[EVENT: Plot]*  
+>Draw 3 cards.  
+>Your opponent may draw up to three cards; gain $1 for each card your opponent drew.
