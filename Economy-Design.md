@@ -44,7 +44,7 @@ In addition, the first player to explore this location has the one-time opportun
 
 ## Taxation
 
-The taxation model requires players to establish a presence on a location via control or some other persistent mechanic and up-front resource investment. Once accomplished, taxation model cards typically provide their gains once a cycle. If the state of the persistent mechanic changes (ie: control of the location is lost), taxation income typically ceases to function.
+The taxation model requires players to establish a presence on a location via control or some other persistent mechanic and up-front resource investment. Once accomplished, taxation model cards typically provide their gains once per cycle. If the state of the persistent mechanic changes (ie: control of the location is lost), taxation income typically ceases to function.
 
 ### Base Examples
 
@@ -73,6 +73,7 @@ The trade model utilizes two pieces: location-locked assets that generate and st
 *[ASSET: Ship - Trader]*
 *[A, M][Burn 1]*  
 *[Cost 0][Hull 2]*  
+>Cargo 4.
 >Cycle -> Move this up to distance 3. Unload.
 
 ## Discoveries
