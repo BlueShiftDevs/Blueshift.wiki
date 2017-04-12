@@ -1,10 +1,10 @@
 [Neutral](#neutral)  
 [Synedrion](#synedrion)  
 [Independents](#independents)  
-[Teachnozealots](#technozealots)  
+[Teachnozealots](#technozealots)
 
-###Neutral
-####**Engineering Crew**  
+### Neutral
+#### **Engineering Crew**  
 *[E][Burn 1][Max 2]*  
 *[Cost 2]*  
 >Cycle -> $1: Remove 1 DMG from this ship.
@@ -14,20 +14,20 @@
 **! Reznus Graves, Bounty Hunter**  
 Deactivate an enemy crew until bounty paid
 
-###Synedrion
-####**! Victory Crew**  
+### Synedrion
+#### **! Victory Crew**  
 *[A E M][Burn 2][Max 1]*  
 *[Cost 3][Control 1]*
 >Merit 3.
 >  
 >Cycle -> If you control this location and it is not depleted, Victory Crew earns 1 VP.
 
-####**! Gunner Crew**  
+#### **! Gunner Crew**  
 *[A M][Burn 2][Max 1]*  
 *[Cost 4]*  
 >When you would deal DMG to a capital ship, OFF: Destroy one (weapon) upgrade.
 
-####**!Science Crew**  
+#### **!Science Crew**  
 *[A][Burn 2]*  
 *[Cost 3]*  
 >X -> If this location is terrestrial, you may choose not to remove an exploit counter.
@@ -88,13 +88,13 @@ Play only at a location you control. Play on an opponent's capital ship.
 The first time each turn your opponent would gain any resources at this location, place 1 resource on Fugitive Noble.  
 When Fugitive Noble is killed, take all resources from him.
 
-###Independents
-####**!Merchant Crew**  
+### Independents
+#### **!Merchant Crew**  
 *[E, M][Burn 2][Max 1]*  
 *[Cost 2]*  
 >When you play an event, reduce the cost by $1.
 
-####**Mining Crew**  
+#### **Mining Crew**  
 *[A, M][Burn 2]*  
 *[Cost 2]*  
 >X -> Off: Draw 1 card.
@@ -106,7 +106,7 @@ CREW: Officer - Veteran
 When you play a weapons system upgrade, you may attach it to a ship asset you control at this location that has no upgrades.
 
 
-###Technozealots
+### Technozealots
 **! FEDAFA**  
 CREW: AI  
 At the beginning of the turn, choose an **officer** or **AI**. FEDAFA gains the contents of its text box until the end of the turn. All text that would refer to the owner of the text box refers to FEDAFA instead.
