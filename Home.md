@@ -1,4 +1,6 @@
---------------OUT OF DATE AND USELESS AT THE MOMENT-------------
+--April Update: Looks like they changed how the wiki markdown language works, and it seems to have broken everywhere we used # for headers.--
+
+--------------OUT OF DATE AND USELESS AT THE MOMENT-------------  
 ---I MEAN REALLY IT DOESN'T EVEN LINK TO THE OTHER PAGES---
 
 ![Boys in Blue](https://i.redditmedia.com/o3GMN9vyffObV55uGYO8enfA_9pj6NJkyoCbpsIsbBA.jpg?w=640&s=e59be6a19e1c9eb6270a7a01a64c8583)  
