@@ -3,11 +3,11 @@
 [Independents](#independents)  
 [Teachnozealots](#technozealots)  
 
-###Neutral
+### Neutral
 ???
 
-###Synedrion
-####**Control Ship**  
+### Synedrion
+#### **Control Ship**  
 *[Hull 12][Control 2]*  
 >If you control this location, your opponent may not exploit it.
 >
@@ -15,7 +15,7 @@
 >
 >Activate, $1: Deal 1 DMG.  
 
-####**Scout Ship**  
+#### **Scout Ship**  
 *[Hull 8][Control 1]*  
 >Explore -> Gain $1.  
 >
@@ -25,7 +25,7 @@
 >
 >Activate, TKN: Deal 2 DMG.
 
-####**Guardian Ship** 
+#### **Guardian Ship** 
 *[Hull 10][Control 1]*  
 >When a friendly Asset at this location takes DMG, you may prevent that DMG and have this take the DMG instead.  
 
@@ -95,8 +95,8 @@
 >**System - Weapon - Energy**  
 >Activate, Burn: Deal PWR damage split as you choose among any **ships** or **squadrons**.
 
-###Independents
-####**Mining Ship**  
+### Independents
+#### **Mining Ship**  
 *[Hull 10][Control 1]*  
 >Cycle -> BRN: If BRN card has an exploit icon, exploit.
 > 
@@ -104,7 +104,7 @@
 >
 >Activate, TKN: Deal 1 DMG and gain $1.  
 
-####**Construction Ship**  
+#### **Construction Ship**  
 *[Hull 14][Control 2]*  
 >Your hand size is increased by 2.
 >
@@ -112,7 +112,7 @@
 >
 >Activate, X TKN: Deploy an asset. X is the cost of the asset.
 
-####**Repair Ship**  
+#### **Repair Ship**  
 *[Hull 8][Control 1]*  
 >Cycle -> Remove 1 damage from up to two cards you control here or place 1 TKN on this.
 >
@@ -120,5 +120,5 @@
 >
 >Activate, TKN: Deal 1 DMG, or 2 DMG if the target has no DMG.
 
-###Technozealots
+### Technozealots
 
