@@ -3,13 +3,13 @@
 [Independents](#independents)  
 [Teachnozealots](#technozealots)  
 
-####**Control Fleet**  
+#### **Control Fleet**  
 *[Strategy 3/6][Fleet 45]*
 >Cycle -> If you control the most locations, place 1 VP on this.
 >
 >Reduce the cost of the first asset you play each cycle by $1.
 
-####**Exploration Fleet**  
+#### **Exploration Fleet**  
 *[Strategy 3/6][Fleet 45]*
 >Explore -> OFF: Gain $2.
 >
@@ -17,7 +17,7 @@
 >
 >When a capital ship would take DMG from a location, $X: Prevent X DMG.
 
-####**Colonization Fleet**  
+#### **Colonization Fleet**  
 *[Strategy 3/6][Fleet 45]*
 >Explore -> OFF: Draw 2 cards.
 >
@@ -25,13 +25,13 @@
 >
 >Cycle -> Place 1 VP on an **installation** you control without any VP.
 
-####**Deplete Fleet**  
+#### **Deplete Fleet**  
 *[Strategy 3/6][Fleet 45]*
 >Deplete -> OFF: Place 2 VP.
 >
 >Exploit -> BRN, OFF: Gain BRN $. 
 
-###Synedrion
+### Synedrion
 
 **G.R.A.I.L.**  (yes this name is horrible, don't worry I'll change it)  
 [draw 5][reserve 2][infrastructure 5][deck 45]  
@@ -42,7 +42,7 @@
 *Phase 2*
 >If you control at least 1 exhausted location at the end of your turn, place 1 VP on G.R.A.I.L.
 
-###Independents
+### Independents
 
 **Jim's Planet Cracking Service**  
 *We Grind Your Crust To Make Our Bread*  
@@ -57,7 +57,7 @@
 *Franchising*  
 >For each flipped over location on the board, you gain +1 Infrastructure.
 
-###Technozealots
+### Technozealots
 
 **Vanguard of the Youthful Mind**  
 [draw 7][reserve 0][infrastructure 4][deck 50]  
