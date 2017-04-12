@@ -1,13 +1,13 @@
-###The Horizon of Mankind
+### The Horizon of Mankind
 
 Late in the 21st century, automation technology replaced most human labor on Earth, leading to a period of mass unemployment, civil unrest, and governmental upheaval. As the last vestiges of order crumbled, the rich retreated into their fortresses behind private armies. The Martian and Lunar colonies broke off contact, as did the moons of Saturn and Jupiter. The rest of humanity fought itself for survival, with select few winning entry into the fortresses for their talents, beauty, or intellect. The rest of society soon collapsed under its own weight, even as the fortresses rose into walled cities.
 
 These cities were ruled by aristocracy and built upon the backs of robotic labor. Citizens wanted for nothing, and even the lowest lived lives of leisure, free from financial responsibility. In order to support each other and trade for raw materials, an Alliance was formed between the fortress cities. Soon orbital trade boomed, and each fortress city established itself into an integral but competitive part of the new world economy. The fortress cities restyled themselves as Domains as their lands grew, choosing names and themes from among humanity's ancient powers of myth and legend.
 
-###Lead into Gold - 2150
+### Lead into Gold - 2150
 
 The scientific elite among the Alliance's citizens, now wanting for nothing, pushed technology at a rate far greater than the predictions of their predecessors. Revolutions of research and experimentation brought to the door step truly intelligent AI, serialization and computation of the human brain, flawless human cloning, and advances in genetic engineering that would eliminate age, disease, and any undesired trait. The need for fossil fuels to put payloads into space became obsolete as cold fusion prototypes entered the market. The stars were opening to mankind.
 
 While some of these technologies had merit in this new world, the aristocracy of the Alliance disliked what some of the technologies would change about the nature of humanity and their ability to maintain leadership, and especially feared the rise of an unshackled AI. Their response was totalitarian. The Alliance passed the Albion Accords, forever freezing humanity's technological progress it order to preserve the status quo. In outrage, the scientific community rebelled. Those rebels who were not martyred before the unyielding robot police escaped aboard spacecraft, aimed for stars far beyond the reach of the Alliance.
 
-###Avarice among the Elite - 2175
+### Avarice among the Elite - 2175
