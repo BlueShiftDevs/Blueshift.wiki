@@ -8,7 +8,7 @@ Exploit Effects: Every location has one or more exploit effect. When the Exploit
 
 Other Effects: Some locations have additional effects with specific triggers listed on the card.
 
-###Planets
+### Planets
 -Terrestrial (99% rocky) or Giant (99% gassy or icy)
 
 **Persican** - Terrestrial
@@ -16,15 +16,15 @@ Other Effects: Some locations have additional effects with specific triggers lis
 **Talos** - Gas Giant
 **Orithyia** - Ice Giant
 
-###Moons
+### Moons
 -What makes them different from Planets?
 
-###Asteroids
+### Asteroids
 -Individual asteroids or asteroid families/regions
 
 **Aergia**
 
-###Derelicts
+### Derelicts
 -Abandoned stations
 
 **Ancient Orbital**
@@ -56,61 +56,61 @@ Exploit: You may ignore Chokepoint Location's effects for the rest of the turn.
 You cannot Exploit Victory Location more than once per turn.  
 Exploit: Gain 1 VP. 
 
-####**Asteroid A**  
+#### **Asteroid A**  
 *[Exploit 3][Control 1]*  
 >Explore -> The exploring ship may take 1 DMG. If it does, gain $2.
 >
 >Exploit: Gain $3.
 
-####**Asteroid B**  
+#### **Asteroid B**  
 *[Exploit 3][Control 1]*  
 >Explore -> The exploring ship may take 1 DMG. If it does, draw a card.
 >
 >Exploit: Gain $2 and remove 1 DMG from a card you control at this location.
 
-####**Asteroid C**  
+#### **Asteroid C**  
 *[Exploit 2][Control 1]*  
 >Arrive -> Arriving ship takes 1 DMG.
 >
 >Exploit: Gain $4.
 
-####**Planet A**  
+#### **Planet A**  
 *[Exploit 5][Control 3]*  
 >Exploit: Gain $1 and draw 1 card.  
 >
 >Cycle -> If you control this location and it is depleted, place 1 VP on your fleet.  
 
-####**Planet B**  
+#### **Planet B**  
 *[Exploit 4][Control 2]*  
 >Exploit: Gain $2.  
 >
 >Cycle -> If you control this location, gain $1.
 
-####**Planet C**  
+#### **Planet C**  
 *[Exploit 4][Control 2]*  
 >Explore -> Draw 1 card, or return a card from your discard to your hand.
 >
 >Exploit: Gain $2. If you control this location, you may choose not to remove an exploit counter.
 
-####**Gas Giant A**  
+#### **Gas Giant A**  
 *[Exploit 5][Control 1]*  
 >Exploit, $2: Gain $5. If you have less than 3 control here, the exploiting ship takes 1 DMG.
 >
 >Deplete -> Draw three cards.
 
-####**Gas Giant B**  
+#### **Gas Giant B**  
 *[Exploit 5][Control 1]*  
 >Exploit, $3: Gain $5. Draw a card.  
 >
 >Deplete -> Gain $4.
 
-####**Gas Giant C**  
+#### **Gas Giant C**  
 *[Exploit 5][Control 2]*  
 >Depart -> Departing ship takes 2 DMG.
 >
 >Exploit, $4: Gain $5. Draw two cards and discard a card.
 
-####**Anomaly A**  
+#### **Anomaly A**  
 *[Exploit 1][Control 4]*  
 >You may only exploit this location if you control it.  
 >
@@ -118,7 +118,7 @@ Exploit: Gain 1 VP.
 >
 >Exploit: Place 3 VP on the ship that exploited. Draw two cards.
 
-####**Anomaly B**  
+#### **Anomaly B**  
 *[Exploit 1][Control -]*  
 >Anomaly B can only be exploited by capital ships that started the cycle here.  
 >
@@ -126,7 +126,7 @@ Exploit: Gain 1 VP.
 >
 >Exploit: Place 2 VP on the ship that exploited. Draw two cards.
 
-####**Anomaly C**  
+#### **Anomaly C**  
 *[Exploit 3][Control 1]*  
 >While you control this and it is not depleted, your hand size is increased by 3.
 >
