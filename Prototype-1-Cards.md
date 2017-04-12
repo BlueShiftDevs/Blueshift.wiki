@@ -1,6 +1,6 @@
-Matt's right we need basic shit first what am I even thinking
+>Matt's right we need basic shit first what am I even thinking
 
-###LOCATIONS
+### LOCATIONS
 
 **Resource Location**  
 [exploit 5]  
@@ -27,7 +27,7 @@ Exploit: You may ignore Chokepoint Location's effects for the rest of the turn.
 You cannot Exploit Victory Location more than once per turn.  
 Exploit: Gain 1 VP. 
 
-###FLEETS
+### FLEETS
 
 **Basic Fleet A**  
 [draw 5][reserve 2][infrastructure 4][deck 45]  
@@ -49,7 +49,7 @@ Exploit: Gain 1 VP.
 >The first time you play an Upgrade each turn, reduce the cost by 1.  
 
 
-###CAPITAL SHIPS  
+### CAPITAL SHIPS  
 
 **Guardian Ship**  
 [hull 12][command 3][logistics 2]  
@@ -134,7 +134,7 @@ Exploit: Gain 1 VP.
 >Activate: Deal 2 unpreventable damage to an Upgrade or system.  
 >Activate, 1 token: Choose an Upgrade. It's text box is blank for the rest of the turn.
 
-###ASSETS
+### ASSETS
 
 **Mining Asset**  
 [Activate][Exploit]  
@@ -163,7 +163,7 @@ Activate, Burn, $1: Deal PWR damage.
 [cost 2][power 2][hull 2]  
 Activate, Burn, $2: Remove PWR damage from a target you control.
 
-###CREW
+### CREW
 
 **! Victory Crew**  
 [Exploit][Maneuver]  
@@ -190,7 +190,7 @@ Activate, $2: Exploit twice.  If this location is now exhausted, kill Exploit Cr
 [cost 0][power 1]  
 Activate, Burn, kill Engineer Crew: Remove PWR damage split among any targets you control.  
 
-###EVENTS
+### EVENTS
 
 **Movement Event**  
 [Activate]  
@@ -217,7 +217,7 @@ Play only if you destroyed an Asset your opponent controlled this turn. Place 2 
 [cost 2][power 3]  
 Exploit. If exploiting your location caused it to become exhausted, place 2 VP on your fleet card.  
 
-###UPGRADES
+### UPGRADES
 
 **Multi-attack Weapon Upgrade**  
 [Activate][Maneuver]  
