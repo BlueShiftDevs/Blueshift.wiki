@@ -1,44 +1,44 @@
 [Neutral](#neutral)  
 [Synedrion](#synedrion)  
 [Independents](#independents)  
-[Teachnozealots](#technozealots)  
+[Teachnozealots](#technozealots)
 
-###Neutral
-####**Weapon Upgrade A**  
+### Neutral
+#### **Weapon Upgrade A**  
 *[A E][Burn 3][Max 2]*  
 *[Cost 2][Hull 3]*
 >Attack -> TKN: Deal 1 DMG.
 >
 >Cycle -> $2: Place 4 TKN on Weapon Upgrade A.
 
-####**Weapon Upgrade B**  
+#### **Weapon Upgrade B**  
 *[E M][Burn 1][Max 2]*  
 *[Cost 1][Hull 2]*  
 >Attack -> $3, OFF: Deal 2 DMG.
 
-####**Weapon Upgrade C**  
+#### **Weapon Upgrade C**  
 *[A M][Burn 3][Max 2]*  
 *[Cost 2][Hull 4]*  
 >Activate, BRN, OFF: Deal BRN DMG. 
 
-####**Weapon Upgrade D**  
+#### **Weapon Upgrade D**  
 *[E M][Burn 2][Max 2]*  
 *[Cost 2][Hull 3]*  
 >Activate, $1, OFF: Deal 3 DMG to an asset. 
 
-####**Shield Upgrade A**  
+#### **Shield Upgrade A**  
 *[A, M][Burn 1][Max 2]*  
 *[Cost 3]*  
 >Prevent up to 3 DMG, OFF.
 >
 >You must pay $3 as an additional cost to ON this.
 
-####**Shield Upgrade B**   
+#### **Shield Upgrade B**   
 *[A, M][Burn 3][Max 2]*  
 *[Cost 1]*  
 >Prevent 1 DMG if you pay $3.
 
-####**Shield Upgrade C**  
+#### **Shield Upgrade C**  
 *[A][Burn 2][Max 2]*  
 *[Cost 3]*  
 >Prevent 2 DMG if you OFF another upgrade on this ship.
@@ -53,8 +53,8 @@ Activate: Maneuver. You may take up to 2 unpreventable damage. If you do, draw c
 [power 1][cost 5]  
 Activate, Burn, $2: In Burn turns, an asset is destroyed/vs/selected asset take 2DMG unpreventable each turn. -- Is this underpowered? To answer we'll need to know average station hull and average damage per activate and per $, paired with how much benefit the opponent gets while the station is still active.
 
-###Synedrion
-####**Exploration Upgrade**  
+### Synedrion
+#### **Exploration Upgrade**  
 *[M][Burn 2][Max 2]*  
 *[Cost 1]*
 > Explore -> Gain $1.  
@@ -68,19 +68,19 @@ When your turn begins, deal 1 damage to 2 different targets.
 Activate: Deal 1 damage.  
 Activate, Burn: Deal PWR damage. 
 
-###Independents
-####**Exploit Upgrade**  
+### Independents
+#### **Exploit Upgrade**  
 *[E, M][Burn 1][Max 2]*  
 *[Cost 2]*  
 >Exploit -> Gain $1.
 
-####**Exploit/Weapon Upgrade**  
+#### **Exploit/Weapon Upgrade**  
 *[M][Burn 1][Max 2]*  
 *[Cost 2]*  
 >Activate, OFF -> Exploit, shuffle one card from discard into deck.  
 >Activate, $2, OFF, BRN -> Deal BRN DMG.
 
-####**Tractor Beam Upgrade**  
+#### **Tractor Beam Upgrade**  
 *[E, M][Burn 3][Max 2]*  
 *[Cost 1]*  
 >Maneuver -> All assets you control at the destination may unload.
@@ -98,7 +98,7 @@ UPGRADE: System - Weapon - Energy
 Activate: Exploit. Shuffle one card from your discard pile into your deck.  
 Activate, Burn: Deal 2 damage.
 
-###Technozealots
+### Technozealots
 **Solid State Buffer** (Trek reference)  
 [][][]  
 [][cost 3]    
