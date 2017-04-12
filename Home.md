@@ -4,7 +4,7 @@
 ![3D printed action tokens](http://i.imgur.com/sMINTHJ.jpg) ![Economy cubes](http://i.imgur.com/jVimrGO.jpg)  
 (Top: 3D printed action tokens. Bottom: Tokens for resources, energy, exploits, victory points, ammo)
 
-Status: Nearing completion of prototype 2C. We are almost ready to use the new database website. A couple more playtests and we'll move on to prototype 3.
+**Status: Nearing completion of prototype 2C. We are almost ready to use the new database website. A couple more playtests and we'll move on to prototype 3.**
 
 ## Card Types  
 
