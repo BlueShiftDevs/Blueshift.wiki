@@ -1,4 +1,4 @@
-##New/Updated Keywords and Symbols  
+## New/Updated Keywords and Symbols  
 **Friendly**: Targeting filter that selects only entities controlled by the resolving player.  
 **Hostile**: Targeting filter that selects only entities controlled by the resolving player's opponent.  
 **This**: Self-referential keyword. Refers to the card that owns has the text containing **this**.  
@@ -6,8 +6,8 @@
 **!**: Unique. Only one card by this name may be in play at once. Should this apply to both players or be per player?  
 **^**: One per location. Only one card by this name may be in play at this location. Should this apply to both players or be per player?
 
-##Locations
-###Asteroids
+## Locations
+### Asteroids
 * Asteroids generally provide high income per exploit with a low number of exploits
 * Asteroids generally have low control values
 * Asteroids might have Explore effects that allow ships to optionally take damage for some positive effect (contention here)
@@ -18,8 +18,8 @@
 >
 >Installations here gain +2 hull.
 
-##Assets
-###Installations
+## Assets
+### Installations
 * Installations represent manned, often fortified and/or significantly populated presences on the surface of locations
 * Income effects on installations should trigger during Maintenance (I think this feels thematic, and lets them always trigger at least once)
 * Installations make heavy use of **^**; this is to ensure that players have to spread out and put them on different locations
@@ -66,7 +66,7 @@ ASSET: Installation
 ASSET: Installation  
 >The control bonus from this applies to all adjacent locations.
 
-###Stations  
+### Stations  
 * Stations represent a manned orbital presence around a location
 * Stations can enhance capital ship actions at their locations
 * Stations can also commonly have Activate effects, most of which should have OFF costs  
@@ -81,7 +81,7 @@ ASSET: Station
 ASSET: Station  
 >Activate, OFF: Exploit.
 
-###Satellites  
+### Satellites  
 * Satellites represent unmanned orbital objects around a location
 * Satellites normally have passive effects and/or cycle trigger effects
 * Satellites accumulate resources that need to be gathered by assets/cap ships
@@ -97,7 +97,7 @@ ASSET: Satellite
 >
 >Maintenance -> Collect and/or transfer. 
 
-###Cargo Ships
+### Cargo Ships
 * Cargo ships represent freighters and merchantmen 
 * Allow players to create a high-yield but easily disruptable resource pipeline
 * Cargo ships can always store $
@@ -121,7 +121,7 @@ ASSET: Ship - Cargo
 >
 >Maintenance -> Move this up to distance 1, then collect and/or transfer.
 
-###Wings
+### Wings
 * Wings represent small craft like fighters and bombers
 * They use a return to hand mechanic to simulate flying sorties
 * Return to hand normally occurs on start of Deployment phase, so they are vulnerable for a whole turn
@@ -150,7 +150,7 @@ ASSET: Wing - Bomber
 >
 >Deployment -> If there is a capital ship or hangar here, return this to your hand, otherwise discard it.
 
-###Military Ships
+### Military Ships
 * These come in several classes, and move with capital ships
 * Some can attack on arrival (corvette)
 * Some attack when friendly capital ships attack (frigate)
