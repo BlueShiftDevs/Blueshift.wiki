@@ -1,19 +1,20 @@
-**Prototype 1**  
+**Prototype 1** (Complete)  
 * Test the basic concept
 * Is it fun?
 * Is it understandable?
 * Settle on major system revisions
 
-**Prototype 2**  
+**Prototype 2** (Complete)  
 * Finalize core rules
 * Finalize card type mechanics
 * Sort out cost equations
 * Create set of basic triggers
 
-**Prototype 2B**
+**Prototype 2B/C** (In progress)
 * Resource/energy rewrite
 * Event rewrite
 * Weapon subtypes
+* Functional database and card entry website
 
 **Prototype 3**  
 * Create set of major subtypes and associated mechanics
