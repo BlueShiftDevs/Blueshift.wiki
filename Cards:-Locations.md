@@ -1,3 +1,5 @@
+>Prototype 2 is updating locations, see here: https://github.com/BlueShiftDevs/Blueshift/wiki/Prototype-2B-Fork:-Energy#location-types-and-resourcesenergy
+
 Locations are physical locations in space of strategic importance. Locations can be planets, asteroid families, comets, abandoned stations, stars, or blackholes.
 
 Name: The name of this location. Examples include "Alien Derelict," "Persican V," "The Mankali Belt".
