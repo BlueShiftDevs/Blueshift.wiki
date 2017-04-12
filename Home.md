@@ -4,6 +4,9 @@
 ![Boys in Blue](https://i.redditmedia.com/o3GMN9vyffObV55uGYO8enfA_9pj6NJkyoCbpsIsbBA.jpg?w=640&s=e59be6a19e1c9eb6270a7a01a64c8583)  
 (beautiful placeholder banner)
 
+![3D printed action tokens](http://i.imgur.com/sMINTHJ.jpg) ![Economy cubes](http://i.imgur.com/jVimrGO.jpg)  
+(Left: 3D printed action tokens. Right: Tokens for resources, energy, exploits, victory points, ammo)
+
 ## Card Types  
 
 ### Capital Ships (placeholder examples)
