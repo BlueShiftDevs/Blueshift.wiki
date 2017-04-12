@@ -5,7 +5,7 @@
 (beautiful placeholder banner)
 
 ![3D printed action tokens](http://i.imgur.com/sMINTHJ.jpg) ![Economy cubes](http://i.imgur.com/jVimrGO.jpg)  
-(Left: 3D printed action tokens. Right: Tokens for resources, energy, exploits, victory points, ammo)
+(Left/Top: 3D printed action tokens. Right/Bottom: Tokens for resources, energy, exploits, victory points, ammo)
 
 ## Card Types  
 
