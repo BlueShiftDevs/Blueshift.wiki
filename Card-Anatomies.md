@@ -1,3 +1,12 @@
+>Everything is so out of date I'm posting the layout samples I made to shame the other images here  
+
+![](http://i.imgur.com/JIcmdxs.png)  
+(Crew card layout sample)
+
+![](http://i.imgur.com/WSg1Fqu.png)  
+(Event card layout sample)
+
+
 >Horribly out of date.  
 >Asset text is on bottom half so top half is covered by location.  
 >Upgrades have all text on top half and go halfway above capital ships, while crew have text on bottom half to be on bottom of ship.  
