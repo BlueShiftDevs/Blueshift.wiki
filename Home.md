@@ -1,27 +1,33 @@
-#\~\~\*\~\~OUT OF DATE AND USELESS AT THE MOMENT\~\~\*\~\~
+--------------OUT OF DATE AND USELESS AT THE MOMENT-------------
 
-![Boys in Blue](https://i.redditmedia.com/o3GMN9vyffObV55uGYO8enfA_9pj6NJkyoCbpsIsbBA.jpg?w=640&s=e59be6a19e1c9eb6270a7a01a64c8583)
+![Boys in Blue](https://i.redditmedia.com/o3GMN9vyffObV55uGYO8enfA_9pj6NJkyoCbpsIsbBA.jpg?w=640&s=e59be6a19e1c9eb6270a7a01a64c8583)  
+(beautiful placeholder banner)
 
-##Card Types
-* Capital Ships
+## Card Types  
+
+### Capital Ships
  - (A) U.E.A. Thunderbolt
  - (A) U.E.A. Nationalism (Nationalist?)
  - (B) Bootstrapper
  - (B) John Henry II
- - (T) Angel of Entropy
- - (T) Everybody Wants Some
+ - (T) Angel of Entropy  
  - (T) Shibboleth
-* Locations
 
-Fleet Cards:
+### Locations:
+* Asteroids
+* Terrestrials
+* Gas/Ice Giants
+* Anomalies
+
+### Fleet Cards:
 *   Assets
 *   Crew
 *   Events
 *   Upgrades
 
-##Card Subtypes
+### Card Subtypes
 
-##Factions
+### Factions (with placeholder names)
 * Alliance/Federation/Synedrion
 * Browncoats/Independents
 * Technozealots
