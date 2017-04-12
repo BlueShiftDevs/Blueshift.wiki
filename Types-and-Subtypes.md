@@ -3,34 +3,34 @@
 
 Major subtypes and their mechanical implementations can go here for now
 
-##Location
+## Location
 
-###Small
+### Small
 Asteroids  
 Moon  
 Debris fields
 
-###Medium
+### Medium
 Terrestrial
 * Rocky
 * Earth-like
 
-###Giant
+### Giant
 Gas giants  
 Ice giants  
 Either may have rings.  
 
-###Anomaly
+### Anomaly
 Anomaly - *tons of different effects here; this is a catch-all type, but especially good for science i think?*  
 
-##Capital Ship
+## Capital Ship
 
 Tank  
 Support  
 Striker  
 Goose
 
-##Asset
+## Asset
 
 Ship
 * Wing - At the end of your turn, you may return [card name] to your hand.
@@ -42,14 +42,14 @@ Satellite
 Station  
 Installation
 
-##Crew
+## Crew
 
 Character? (covers cards that aren't officers but are single entities - see Morgana)
 Officer  
 Squad: Combat based  
 Team: Utility based (science research team, engineering crew)
 
-##Event
+## Event
 
 Order  
 Job  
@@ -61,7 +61,7 @@ Types
 * Replacement: these events will not give the player an action back, instead having a powerful, unique effect
 * Tempo: these events will grant at least two actions, typically with an additional cost
 
-##Upgrades
+## Upgrades
 
 Weapon  
 * Energy
