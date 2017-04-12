@@ -20,7 +20,7 @@ Special names can be on: crew, upgrades, assets
 Icons can be on: crew, upgrades, assets  
 Energy cost is only on events  
 
-##Templating
+## Templating
 
 **CARD NAME**: FACTION TYPE - SUBTYPES, ICONS, power POWER, cost COST, TEXT, hull HULL
 
@@ -36,7 +36,7 @@ Energy cost is only on events
 
 These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 
-#Location
+# Location
 ![](http://i.imgur.com/GufJEPe.png)
   
 1. Name
@@ -46,7 +46,7 @@ These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 5. Flavor Text
 6. Exploitation Counters
 
-#Capital Ship
+# Capital Ship
 ![](http://i.imgur.com/vgK0JwQ.png)
   
 1. Name
@@ -59,7 +59,7 @@ These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 8. Flavor Text
 9. Art (spans entire card behind everything, flip side is full card art)
 
-#Fleet
+# Fleet
 ![](http://i.imgur.com/Tx7lHxS.png)
 
 1. Name
@@ -72,7 +72,7 @@ These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 8. Infrastructure
 9. Deck Limit
 
-#Asset
+# Asset
 ![](http://i.imgur.com/1La0pjR.png)
 
 1. Name
@@ -86,7 +86,7 @@ These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 9. Flavor text
 10. Infrastructure Cost
 
-#Crew
+# Crew
 ![](http://i.imgur.com/ObiNsXI.png)
 
 1. Name with Unique symbol
@@ -99,7 +99,7 @@ These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 8. Flavor text
 9. Crew Cost
 
-#Event
+# Event
 ![](http://i.imgur.com/czhtVjf.png)
 
 1. Name
@@ -111,7 +111,7 @@ These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 7. Text box
 8. Flavor Text
 
-#Upgrade
+# Upgrade
 ![](http://i.imgur.com/VTO18gT.png)
 
 1. Name
