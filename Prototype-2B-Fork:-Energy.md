@@ -258,7 +258,7 @@ Energy is abbreviated with the % symbol: %3 is three energy
 >Cycle -> Deal 1 DMG.  
 (OCF = Orbital Combat Facility)
 
-#### **OCF-36A "Stargazer" **  
+#### **OCF-36A "Stargazer"**  
 *[ASSET: Station]*   
 *[A M][Burn 2][Cost 4]*  
 *[Hull 5][Control 1]*  
