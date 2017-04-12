@@ -277,7 +277,7 @@ Energy is abbreviated with the % symbol: %3 is three energy
 *[A E M][Burn 3][Max 1][Cost 3]*  
 *[Hull 6][Control 2]*  
 >Terrestrial only.  
->Your opponent must pay %1 to attack installations here.
+>Your opponent must pay %1 to attack installations here.  
 >Cycle -> Remove 2 DMG from this.  
 
 #### **Type-4 Civilian Habitation**  
