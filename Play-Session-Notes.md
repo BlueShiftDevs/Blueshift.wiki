@@ -1,4 +1,4 @@
-###Session 5: 1/19/17  
+### Session 5: 1/19/17  
 Austin vs Chase  
 Prototype 2 
 
@@ -12,7 +12,7 @@ Prototype 2
 * Potential control balance issues, unsure if it's the player or the deck balance, but Control Fleet had no control.
 * Definitely need more control in Control Fleet's options
 
-###Session 4: 12/14/16  
+### Session 4: 12/14/16  
 Austin vs Matt W  
 Prototype 2 
 
@@ -32,7 +32,7 @@ Prototype 2
 * change scout ship to use weapon once per maneuver
 * add armor upgrades?
 
-###Session 3: 12/7/16  
+### Session 3: 12/7/16  
 Austin vs Matt W  
 Prototype 2 
 
@@ -108,7 +108,7 @@ Cycle 2 Deployment
 
 --end log took to long to write--
 
-###Session 2: 12/2/16  
+### Session 2: 12/2/16  
 Matt L vs Matt W  
 Prototype 2  
 
