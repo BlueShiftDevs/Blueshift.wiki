@@ -1,14 +1,19 @@
->How do we not have a page for this yet?
-
 # Synedrion
+
+A group of...
 
 <img src="http://vignette3.wikia.nocookie.net/elite-dangerous/images/f/f6/Aisling_Duval_portrait.jpg/revision/latest?cb=20150529154413" height="400">
 
 # Independents
 
+Lorem ipsum dolor sit amet...
+
 <img src="http://netdna.walyou.netdna-cdn.com/wp-content/uploads//2011/09/Captain-Mal.jpg" height="400">
 
 # Technozealots
+
+All hail the singularity!
+I didn't ask for this.
 
 <img src="https://fsmedia.imgix.net/b3/e3/9f/c7/92b8/40ea/9166/ac3949ddf2f7/ghost-in-thell-facepng.png" height="400">
 
