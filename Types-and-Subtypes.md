@@ -1,9 +1,13 @@
 >Definitely out of date. Especially pre-event rewriting.  
->Detailed descriptions of most things handled [here](https://github.com/FarCryFromHuman/Blueshift/wiki/Prototype-2B-Fork:-Energy)
+>Detailed descriptions of most things handled [here](https://github.com/FarCryFromHuman/Blueshift/wiki/Prototype-2B-Fork:-Energy)  
+>Location update from p2 https://github.com/BlueShiftDevs/Blueshift/wiki/Prototype-2B-Fork:-Energy#location-types-and-resourcesenergy  
+>Weapon updates from p2 https://github.com/BlueShiftDevs/Blueshift/wiki/Prototype-2B-Fork:-Energy#weapon-tendencies
 
 Major subtypes and their mechanical implementations can go here for now
 
 ## Location
+
+https://github.com/BlueShiftDevs/Blueshift/wiki/Prototype-2B-Fork:-Energy#location-types-and-resourcesenergy  
 
 ### Small
 Asteroids  
@@ -62,6 +66,8 @@ Types
 * Tempo: these events will grant at least two actions, typically with an additional cost
 
 ## Upgrades
+
+https://github.com/BlueShiftDevs/Blueshift/wiki/Prototype-2B-Fork:-Energy#weapon-tendencies  
 
 Weapon  
 * Energy
