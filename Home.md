@@ -1,11 +1,12 @@
 --------------OUT OF DATE AND USELESS AT THE MOMENT-------------
+---I MEAN REALLY IT DOESN'T EVEN LINK TO THE OTHER PAGES---
 
 ![Boys in Blue](https://i.redditmedia.com/o3GMN9vyffObV55uGYO8enfA_9pj6NJkyoCbpsIsbBA.jpg?w=640&s=e59be6a19e1c9eb6270a7a01a64c8583)  
 (beautiful placeholder banner)
 
 ## Card Types  
 
-### Capital Ships
+### Capital Ships (placeholder examples)
  - (A) U.E.A. Thunderbolt
  - (A) U.E.A. Nationalism (Nationalist?)
  - (B) Bootstrapper
