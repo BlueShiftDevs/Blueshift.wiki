@@ -1,1 +1,1 @@
-*please fill out this field*
+https://github.com/BlueShiftDevs/Blueshift/issues
