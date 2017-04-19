@@ -36,6 +36,24 @@ Energy cost is only on events
 
 These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 
+# Icons
+
+* Activate
+* Exploit
+* Maneuver
+* Burn
+* Burn marker
+* Burn pips
+* Resource
+* Energy
+* Hull
+* Control
+* Reactor
+* Unique?
+* One per?
+* Cycle
+* Trigger
+
 # Location
 ![](http://i.imgur.com/GufJEPe.png)
   
