@@ -38,9 +38,9 @@ These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 
 # Icons
 
-* Activate
-* Exploit
-* Maneuver
+* Activate (action)
+* Exploit (action)
+* Maneuver (action)
 * Burn
 * Burn marker
 * Burn pips
@@ -53,6 +53,8 @@ These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 * One per?
 * Cycle
 * Trigger
+* Exploit (stat)
+* Depleted
 
 # Location
 ![](http://i.imgur.com/GufJEPe.png)
