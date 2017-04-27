@@ -12,6 +12,6 @@ http://www.projectrho.com/public_html/rocket/spacewardetect.php#id--Strategic_Co
 Sweet ship designs
 http://imgur.com/gallery/U6WJO
 
-Card design
+Card design  
 http://illuminatinggames.blogspot.com/2011/11/communication-design-in-boardgames.html  
 http://danielsolisblog.blogspot.com/2011/11/5-graphic-design-and-typography-tips.html
