@@ -263,6 +263,85 @@ One per location is unnecessary with 2-per deck limit. If needed in rare circums
 
 # Decks
 
+#### Control Deck  
+
+<table>
+<th colspan="3">Control Deck</th>
+<tr>
+<td style="vertical-align:top">
+FLEET (1)  
+
+Control Fleet   
+</td>
+<td colspan="2" style="vertical-align:top">
+SHIPS (3)  
+
+Scout Ship  
+Control Ship  
+Guardian Ship  
+</td>
+</tr>
+<tr>
+<td style="vertical-align:top">
+STRATEGIES (6) --UPDATE--  
+
+Commercialization Strategy  
+Maneuver Strategy  
+Recruit Strategy  
+Repair Strategy  
+Trade Summit Strategy  
+War Room Strategy  
+</td>
+<td style="vertical-align:top">
+ASSETS (11)  
+
+1x Exploit Asset A  
+2x Exploit Asset B  
+2x Exploit/Control Asset  
+2x Cargo Asset A  
+1x Cargo Asset B  
+2x Collector Asset B  
+1x Trade Asset  
+</td>
+<td style="vertical-align:top">
+EVENTS (8)
+
+2x Mining Event A  
+2x Mining Event B  
+1x Mining Event C  
+1x Prosperity Event A  
+1x Prosperity Event B  
+1x Replenish Event  
+</td>
+</tr>
+<tr>
+<td style="vertical-align:top">
+LOCATIONS (5)  
+
+Asteroid A  
+Asteroid B  
+Asteroid C  
+Gas Giant B  
+Gas Giant C  
+</td>
+<td style="vertical-align:top">
+CREW (3)  
+
+1x Merchant Crew  
+2x Mining Crew  
+</td>
+<td style="vertical-align:top">
+UPGRADES (8)  
+
+2x Exploit Upgrade  
+2x Shield Upgrade B  
+1x Shield Upgrade C  
+2x Exploit/Weapon Upgrade  
+1x Tractor Beam Upgrade  
+</td>
+</tr>
+<table>
+
 #### Mining Deck  
 
 <table>
