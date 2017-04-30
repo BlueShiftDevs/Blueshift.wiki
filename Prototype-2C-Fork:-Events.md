@@ -188,7 +188,7 @@ One per location is unnecessary with 2-per deck limit. If needed in rare circums
 #### **Human Shield**  
 *[M][Burn 1]*  
 *[Cost 0][EVENT: Tactic][Replacement]*  
->Attach this to a station you control. Prevent all damage to your ships at this location.
+>Attach this to a station. Prevent all damage to your ships at this location.
 >
 >Cycle -> Discard this.
 
