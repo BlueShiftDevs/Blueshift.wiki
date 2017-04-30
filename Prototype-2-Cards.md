@@ -208,7 +208,7 @@ Forms of [Effect]:
 *[Strategy 3/6][Fleet 45]*
 >Cycle -> If you control the most locations, place 1 VP on this.
 >
->Reduce the cost of the first asset you play each cycle by $1.
+>Reduce the cost of the first asset you deploy each cycle by $1.
 
 #### **Exploration Fleet**  
 *[Strategy 3/6][Fleet 45]*
