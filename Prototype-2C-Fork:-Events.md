@@ -375,6 +375,7 @@ War Room Strategy
 ASSETS (11)  
 
 1x Exploit Asset A  
+
 2x Exploit Asset B  
 2x Exploit/Control Asset  
 2x Cargo Asset A  
@@ -391,17 +392,19 @@ EVENTS (8)
 1x Prosperity Event A  
 1x Prosperity Event B  
 1x Replenish Event  
+1x Prosperity  
+1x Wheeling and Dealing
 </td>
 </tr>
 <tr>
 <td style="vertical-align:top">
 LOCATIONS (5)  
 
-Asteroid A  
-Asteroid B  
-Asteroid C  
-Gas Giant B  
-Gas Giant C  
+Palladium-107 Asteroid  
+Hazardous Debris  
+Uranium Asteroid  
+White Hole  
+Ringed Giant  
 </td>
 <td style="vertical-align:top">
 CREW (3)  
