@@ -97,9 +97,9 @@ Energy is abbreviated with the % symbol: %3 is three energy
 
 #### **Palladium-107 Asteroid**  
 *[Location: Asteroid]*  
-*[Exploit 3][Control 1][Small]*  
+*[Exploit 2][Control 1][Small]*  
 >Exploit: Gain $2.  
->Exploit -> %1: Gain $1.
+>Exploit -> %2: Gain $2.
 
 #### **Ferrous Asteroid**  
 *[Location: Asteroid]*  
