@@ -375,25 +375,22 @@ War Room Strategy
 ASSETS (11)  
 
 1x Exploit Asset A  
-
 2x Exploit Asset B  
 2x Exploit/Control Asset  
 2x Cargo Asset A  
 1x Cargo Asset B  
 2x Collector Asset B  
-1x Trade Asset  
+1x Pelican Class Hauler  
 </td>
 <td style="vertical-align:top">
-EVENTS (8)
+EVENTS (8)  
 
-2x Mining Event A  
-2x Mining Event B  
-1x Mining Event C  
-1x Prosperity Event A  
-1x Prosperity Event B  
-1x Replenish Event  
+2x Rare Minerals  
+2x Supply and Demand  
+1x Overtime  
 1x Prosperity  
-1x Wheeling and Dealing
+1x Wheeling and Dealing  
+1x Replenish Event  
 </td>
 </tr>
 <tr>
