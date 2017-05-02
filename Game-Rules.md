@@ -166,6 +166,7 @@ Assets are deployed to locations. A player may deploy an asset to any location t
 
 ## Deck Building  
 
+*Fill it with nothing but crew, you'll do fine. Who doesn't love a party ship?*
 
 VERSION 0.2
 ---
