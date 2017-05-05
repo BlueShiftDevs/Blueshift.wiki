@@ -412,10 +412,13 @@ CREW (3)
 <td style="vertical-align:top">
 UPGRADES (8)  
 
-2x Exploit Upgrade  
-2x Shield Upgrade B  
-1x Shield Upgrade C  
-2x Exploit/Weapon Upgrade  
+1x Polarized Armor  
+1x Survey Scanner  
+1x Thermal Conductor  
+1x Ambient Field  
+1x Cargo Defense System  
+1x Combustion Reactor  
+1x Disruptor  
 1x Tractor Beam Upgrade  
 </td>
 </tr>
