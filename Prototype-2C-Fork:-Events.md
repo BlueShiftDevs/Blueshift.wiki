@@ -368,7 +368,7 @@ Commercialization Strategy
 Maneuver Strategy  
 Recruit Strategy  
 Repair Strategy  
-Trade Summit Strategy  
+Deplete Strategy  
 War Room Strategy  
 </td>
 <td style="vertical-align:top">
