@@ -1,3 +1,11 @@
+## Cards
+[System Changes](#system-changes)  
+[Events and Crew](#neutral)   
+
+## Decklists
+[Control Deck](#control-deck)  
+[Mining Deck](#mining-deck)
+
 # System Changes
 ### Events replace actions
 Instead of events having a triggering play condition, they replace whatever action type they have assigned. When a player takes an action, he may choose to take the action as normal, or play an event matching the action from hand, paying its cost.
