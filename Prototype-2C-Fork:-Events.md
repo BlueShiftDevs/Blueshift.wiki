@@ -350,76 +350,76 @@ UPGRADES (8)
 <td style="vertical-align:top">
 FLEET (1)  
 
-Deplete Fleet   
+[Deplete Fleet](http://blueshiftcards.azurewebsites.net/cards/Details/0163)  
 </td>
 <td colspan="2" style="vertical-align:top">
 SHIPS (3)  
 
-Mining Ship  
-Construction Ship  
-Repair Ship  
+[Mining Ship](http://blueshiftcards.azurewebsites.net/cards/Details/0032)  
+[Construction Ship](http://blueshiftcards.azurewebsites.net/cards/Details/0033)  
+[Repair Ship](http://blueshiftcards.azurewebsites.net/cards/Details/0034)  
 </td>
 </tr>
 <tr>
 <td style="vertical-align:top">
 STRATEGIES (6) --UPDATE--  
 
-Commercialization Strategy  
-Maneuver Strategy  
-Recruit Strategy  
-Repair Strategy  
-Deplete Strategy  
-War Room Strategy  
+[Commercialization Strategy](http://blueshiftcards.azurewebsites.net/cards/Details/0178)  
+[Maneuver Strategy](http://blueshiftcards.azurewebsites.net/cards/Details/0175)  
+[Recruit Strategy](http://blueshiftcards.azurewebsites.net/cards/Details/0170)  
+[Repair Strategy](http://blueshiftcards.azurewebsites.net/cards/Details/0174)  
+[Deplete Strategy](http://blueshiftcards.azurewebsites.net/cards/Details/0172)  
+[War Room Strategy](http://blueshiftcards.azurewebsites.net/cards/Details/0176)  
 </td>
 <td style="vertical-align:top">
 ASSETS (11)  
 
-1x Exploit Asset A  
-2x Exploit Asset B  
-2x Exploit/Control Asset  
-2x Cargo Asset A  
-1x Cargo Asset B  
-2x Collector Asset B  
-1x Pelican Class Hauler  
+[1x Exploit Asset A](http://blueshiftcards.azurewebsites.net/cards/Details/0040)  
+[2x Exploit Asset B](http://blueshiftcards.azurewebsites.net/cards/Details/0041)  
+[2x Exploit/Control Asset](http://blueshiftcards.azurewebsites.net/cards/Details/0042)  
+[2x Cargo Asset A](http://blueshiftcards.azurewebsites.net/cards/Details/0043)  
+[1x Cargo Asset B](http://blueshiftcards.azurewebsites.net/cards/Details/0044)  
+[2x Collector Asset B](http://blueshiftcards.azurewebsites.net/cards/Details/0046)  
+[1x Pelican Class Hauler](http://blueshiftcards.azurewebsites.net/cards/Details/0051)  
 </td>
 <td style="vertical-align:top">
 EVENTS (8)  
 
-2x Rare Minerals  
-2x Supply and Demand  
-1x Overtime  
-1x Prosperity  
-1x Wheeling and Dealing  
-1x Replenish Event  
+[2x Rare Minerals](http://blueshiftcards.azurewebsites.net/cards/Details/0131)  
+[2x Supply and Demand](http://blueshiftcards.azurewebsites.net/cards/Details/0132)  
+[1x Overtime](http://blueshiftcards.azurewebsites.net/cards/Details/0133)  
+[1x Prosperity](http://blueshiftcards.azurewebsites.net/cards/Details/0134)  
+[1x Wheeling and Dealing](http://blueshiftcards.azurewebsites.net/cards/Details/0135)  
+[1x Unexpected Discovery](http://blueshiftcards.azurewebsites.net/cards/Details/0122)  
 </td>
 </tr>
 <tr>
 <td style="vertical-align:top">
 LOCATIONS (5)  
 
-Palladium-107 Asteroid  
-Hazardous Debris  
-Uranium Asteroid  
-White Hole  
-Ringed Giant  
+[Palladium-107 Asteroid](http://blueshiftcards.azurewebsites.net/cards/Details/0001)  
+[Hazardous Debris](http://blueshiftcards.azurewebsites.net/cards/Details/0016)  
+[Uranium Asteroid](http://blueshiftcards.azurewebsites.net/cards/Details/0017)  
+[White Hole](http://blueshiftcards.azurewebsites.net/cards/Details/0026)  
+[Ringed Giant](http://blueshiftcards.azurewebsites.net/cards/Details/0022)  
 </td>
 <td style="vertical-align:top">
 CREW (3)  
 
-1x Merchant Crew  
-2x Mining Crew  
+[1x Merchant Captain Faris al-Ard](http://blueshiftcards.azurewebsites.net/cards/Details/0061)  
+[2x Mining Crew](http://blueshiftcards.azurewebsites.net/cards/Details/0194)  
 </td>
 <td style="vertical-align:top">
 UPGRADES (8)  
 
-1x Polarized Armor  
-1x Survey Scanner  
-1x Thermal Conductor  
-1x Ambient Field  
-1x Cargo Defense System  
-1x Combustion Reactor  
-1x Disruptor  
-1x Tractor Beam Upgrade  
+[1x Polarized Armor](http://blueshiftcards.azurewebsites.net/cards/Details/0100)  
+[1x Survey Scanner](http://blueshiftcards.azurewebsites.net/cards/Details/0103)  
+[1x Thermal Conductor](http://blueshiftcards.azurewebsites.net/cards/Details/0104)  
+[1x Ambient Field](http://blueshiftcards.azurewebsites.net/cards/Details/0096)  
+[1x Cargo Defense System](http://blueshiftcards.azurewebsites.net/cards/Details/0098)  
+[1x Combustion Capacitor](http://blueshiftcards.azurewebsites.net/cards/Details/0082)  
+[1x Auto-targeting Heavy Laser](http://blueshiftcards.azurewebsites.net/cards/Details/0086)  
+[1x Tractor Beam Upgrade](http://blueshiftcards.azurewebsites.net/cards/Details/0105)  
 </td>
 </tr>
 <table>
