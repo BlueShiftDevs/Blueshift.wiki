@@ -8,7 +8,7 @@ Symbol: ...
 
 <img src="http://vignette3.wikia.nocookie.net/elite-dangerous/images/f/f6/Aisling_Duval_portrait.jpg/revision/latest?cb=20150529154413" height="400">
 
-# Independents
+# Independents (Independent Allied Colonists)
 
 The Independents have no internal affiliations, and are only united in their disdain for the Synedrion. The Synedrion's wealth and attitude are principles foreign to the hard-working, self-sacrificing, rough-and tumble colonists, traders, mercenaries and pirates that make up the Independents. Independents are always self-governing, providing frontier law over rules set down by anyone else. They maintain a rugged existence in any pocket of space not patrolled by the Synedrion, and often fight border skirmishes to ensure their sovereign territory is not annexed. 
 
