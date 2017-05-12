@@ -40,32 +40,32 @@ A game of Blueshift takes place over several alternating turn-like structures ca
 Cycles begin with the strategy phase, proceed to the action phase and then the deployment phase, and end with a maintenance phase. After the last step of the maintenance phase is reached, a new cycle begins with a new strategy phase. Cycles continue until one player achieves one of the victory conditions, at which point the game immediately ends.
 Within each phase are a number of sequential steps. Each step should be executed in order as described. Once the final step of a phase is executed, that phase ends and the next immediately begins, followed by its first step.  
 
-### Strategy Phase  
+#### Strategy Phase  
 * Select and reveal strategies
 * Determine initiative and choose first player
 * Reveal triggers resolve  
 The strategy phase is a critical planning phase; selecting a strategy determines much of a player’s course for the rest of the cycle. Strategies provide the player with the actions they can take during the action phase, and typically come paired with a powerful, game-changing effect that will alter how one or both players play the cycle.  
 
-### Select and reveal strategies  
+##### Select and reveal strategies  
 Each player picks up their strategy deck and selects one strategy card in secret. Once both players have selected, they reveal their strategy cards simultaneously. Each player places his strategy card on their strategy discard pile face up, potentially over any previously selected strategy cards. The new strategy cards are now active and any previous strategy cards are no longer active.  
 
-### Determine initiative and choose first player  
+##### Determine initiative and choose first player  
 Each player burns cards equal to the burn value in the upper right of their active strategy. The player with the highest burn value has initiative and must choose which player is the first player for this cycle. The first player will go first in each phase, and will have priority when reveal and cycle triggers resolve. If players tie when burning for initiative, players continue to burn cards simultaneously until the tie is broken.  
 
-### Reveal triggers resolve  
+##### Reveal triggers resolve  
 Many strategy cards (and some other cards) feature “Reveal” triggers. These effects resolve now, according to priority.   
 
-### Action Phase  
+#### Action Phase  
 * Take action tokens
 * Alternate taking actions and playing events  
 
 The action phase is when players take actions, and often when most conflict in the game occurs. Players will take turns activating devastating weapons systems, maneuvering their capital ships to both new and old locations, and exploiting the natural resources of locations. Players can supplement these basic actions with event cards for many surprising effects.
 There are three types of actions: Activate, Exploit, and Maneuver. There is also a wildcard mechanic, which allows players to use cards from their hand to potentially take any of the three actions. The individual actions are detailed later; this section covers the execution of the action phase.  
 
-#### Take action tokens  
+##### Take action tokens  
 Each player takes a number of action tokens from their pools equal to the number of action icons (Activate, Exploit, Maneuver and Wildcard) displayed on their active strategy. Each player should spin their action tokens so that the top of each token displays the icon of the corresponding action icon on that player’s strategy. For wildcard action icons, the tokens may be flipped over to show a wildcard icon.  
 
-#### Alternate taking actions and playing events  
+##### Alternate taking actions and playing events  
 Starting with the first player, each player takes turns taking a single action. To take an action, a player must first spend an action token displaying the appropriate icon by returning it to the supply; the player then resolves the entire action, and play passes to the other player.  
 
 Wildcard action tokens are used differently than normal action tokens. When a player spends a wildcard icon to take an action, they must space a card from their hand in addition to returning the token to the supply. They may then take one of the actions corresponding to the action icons in the spaced card’s action tray. If a player has no cards in hand, he may not use wildcard action tokens.  
@@ -76,15 +76,16 @@ If a player does not wish to take any action, or cannot take any action (typical
 
 Unused action tokens should remain where they are; they will be used in the maintenance phase.
 
-### Deployment Phase  
+#### Deployment Phase  
 * Alternate deployments
 The deployment phase is when players build their forces. Players will take turns placing assets on locations, recruiting new crew to their capital ships, and augmenting their capital ships with powerful upgrades.  
 
-#### Alternate deployments  
+##### Alternate deployments  
 Starting with the first player, each player takes turns deploying cards. To deploy a card, a player must first pay the card’s resource cost and all additional costs, if any. The player must also fulfill all play conditions on the event, if any. Once all these requirements are met, the player deploys the card to a valid destination, placing the card on top of the destination card. All deploy triggers on the card resolve, if any. Play then passes to the other player.
 If a player does not wish to deploy, or cannot deploy (typically because the player has no cards remaining in hand or cannot afford to deploy), he must pass. Once a player passes, the other player may deploy as many cards as they wish, in order, until they must pass as well. Once both players have passed, the deployment phase ends.  
 
-### Maintenance Phase  
+#### Maintenance Phase  
+* Recurring effects resolve
 * Cycle triggers resolve
 * Bring offline cards online
 * Draw cards and reform decks
@@ -92,20 +93,23 @@ If a player does not wish to deploy, or cannot deploy (typically because the pla
 * Reset strategies  
 The maintenance phase is when players will reap the benefits of any cycle triggers they control, as well as refill their hands and reset their strategy decks. It is also the last phase of the cycle, signaling a new cycle upon its completion.  
 
-#### Cycle triggers resolve  
+##### Recurring effects resolve
+Many cards have recurring effects as part of their stat block sections. These effects take place now, according to resolution priority. Typically these effects can be resolved simultaneously, but in any case in which timing matters, resolve the effects according to priority. Common recurring effects include placing energy on capital ships equal to their reactor scores and resources/energy on assets that produce them.
+
+##### Cycle triggers resolve  
 Many cards feature “Cycle” triggers. These effects resolve now, according to priority.   
 
-#### Bring offline cards online  
+##### Bring offline cards online  
 Some effects in the game may cause cards to be “brought offline.” Offline cards are turned sideways to indicate their offline state, and the textboxes of offline cards are treated as blank. At this step, all offline cards belonging to both players are now brought online, and turned back to their normal orientations.  
 
-#### Draw cards and reform decks  
+##### Draw cards and reform decks  
 Each player draws two cards from their fleet deck and places them in their hand. Each player then draws additional cards equal to the number of remaining action tokens they have, if any, and returns all action tokens to the pool.
 If at any time a player has no cards remaining in their fleet deck, they should shuffle their discard pile and place it face down; it is now the fleet deck and the discard pile is empty. This commonly happens during the maintenance phase but can happen at any point during the game when a player draws cards.  
 
-#### Discard down to max hand size  
+##### Discard down to max hand size  
 Each player must discard cards until they have cards in their hands equal to their hand size (printed on their fleet ID card). If a player had fewer cards in hand than their hand size, they do not discard.  
 
-#### Reset strategies  
+##### Reset strategies  
 If a player has strategy cards in their strategy discard pile greater than or equal to their strategy reset value (printed on their fleet ID card), they place their strategy discard pile on top of their strategy deck. The discarded strategies are now available for play again, as normal.  
  
 ### Actions  
@@ -128,14 +132,14 @@ If the player has no active capital ships (ie: at the start of the game), the pl
 ### Effects  
 Most game mechanics that are not detailed in the Cycle rules above are “effects” printed on cards as text. Effects come in several varieties, and are resolved according to a specific “priority,” determined contextually by the game state. Effects can also be conditional, meaning they are only in effect or resolved when their condition is met.  
 
-### Effect Varieties  
+#### Effect Varieties  
 Effects come in three varieties:  passive, triggered, and abilities. Passive effects are “always on.” If a passive effect has a condition, it is only active when the condition is fulfilled. The major exception is when a card is offline: when offline, a card’s text box is treated as blank, and any passive effects on it are inactive and should not be resolved or applied.  
 
 Triggered effects are resolved once each time their trigger occurs. Most triggers are built into the game’s core framework, with the most common being the “cycle” trigger. Details and timing of specific triggers can be found in the rules appendix. Some triggers are unique and not detailed explicitly in the appendix, but instead explicitly explain the trigger in the effect text.  
 
 Abilities are effects tied to the usage of an Activate or Exploit action, and thus fall into two categories: Activate abilities and Exploit abilities. Any effect with an Activate icon as part of its cost is an Activate ability, and any effect with an Exploit icon as part of its cost is an Exploit ability. These effects are resolved when chosen for resolution as part of their corresponding action.  
 
-### Priority  
+#### Priority  
 Whenever more than one effect needs to be resolved at the same time (ie: when a trigger is met), they resolve in a specific order:
 * All effects controlled by the active player, in an order of their choosing
 * All effects controlled by the other player, in an order of their choosing
@@ -151,7 +155,7 @@ When an effect is preceded by costs, all costs must be paid before the effect ca
 #### Resolution  
 To resolve an effect, the controlling player follows all instructions on the listed effect, in order. Unless stated, all parts of an effect must be resolved. Some or all parts of an effect pay apply conditionally; respect all conditions for each part the effect to which they apply. The combined resolution of all effect parts is referred to as the resolution window.  
 
-#### Nested resolution  
+##### Nested resolution  
 If, while resolving an effect, a trigger that would cause one or more other effects to resolve is met, pause resolution of the current effect. Resolve all effects from the resulting trigger, according to priority. Once complete, finish resolving the current effect.
 
 ## Cards and Card Types  
@@ -163,6 +167,37 @@ Assets are deployed to locations. A player may deploy an asset to any location t
 ### Upgrades
 
 ### Crew
+
+## Miscellaneous Rules and Keywords
+### Attacks, Targeting, Damage and Hull
+Some effects may use the keyword Attack. To resolve an attack, the resolving player chooses any card of his choice occupying the location where the attack is resolving that has a hull strength value. The chosen card is the target of the attack. The attack will deal damage as part of its effect; place this many damage tokens on the target. If a card ever has damage tokens on it equal to or exceeding its hull strength, it is immediately destroyed.
+
+### Destroy and Kill
+A card can become destroyed in two ways:
+* Directly, through effects that specifically state to destroy cards
+* When it accumulates damage tokens equal to or exceeding its hull strength  
+
+When a card is destroyed, it is immediately spaced (placed in its owner's discard pile). Some effects may use the verbiage 'kill' instead of 'destroy.' Kill effects may only target Crew type cards, but are otherwise mechanically identical to destroy effects. Crew cannot be targeted by destroy effects; only kill effects.  
+
+### Ammo and Armor
+Some cards mention Ammo or Armor in their textboxes, followed by a value in parentheses. When this card is deployed or played, place resource tokens on it equal to the Ammo or Armor number; these tokens are now ammo or armor tokens, respectively.  
+
+Any effect that requires any amount of ammo as part of its cost must pay this cost from ammo on the card the effect belongs to. If the cost cannot be paid the effect cannot be resolved, as normal.  
+
+Any time a card would be dealt damage, its owner may instead remove armor tokens from the targeted card or any attached cards; one damage is prevented for each armor token removed.
+
+### Cargo, Store and Unload
+Some cards mention Cargo in their textboxes, followed by a value in parentheses. These cards also have a recurring effect that produces resources and/or energy. When an effect would place resources or energy on a card with Cargo, it cannot place resources or energy past the Cargo amount; any extra is lost. If a card has the Cargo keyword with no number associated with it, it has infinite capacity and can always have more resources/energy placed on it. 
+
+Effects that place resources or energy on a card use the Store keyword, associated with an amount of resources/energy to place. To resolve Store, place resources/energy equal to the listed amount from the game pool onto the card targeted by the Store effect. If no card is targeted, the card with the effect is the target.  
+
+Some cards have the keyword Unload as part of an effect. To resolve Unload, take any amount of resources and/or energy from the card with the effect and move them to any other card(s) you control at the same location with the Cargo keyword, splitting the resources/energy as you see fit among eligible cards. If you control any capital ships at the location where the effect is resolving, you may move any amount of unloaded resources directly to your bank, and any amount of unloaded energy to capital ships of your choice at the location.
+
+### Move and Distance  
+Some effects have the Move keyword with an associated number or specified destination. To resolve Move, take the card targeted by the effect and place it at any explored location no more than the Move value's distance from the location it used to occupy, or if a destination is specified, place it on a location that fits the specification.
+
+Distance is the number of moves it would take to get from a location to another location by the shortest route possible. Moves, like maneuvers, are always orthogonal. If an effect would maneuver a capital ship a specific distance, or increases the distance of a maneuver, resolve the maneuver as normal, except you may choose any location no more than the distance value from the starting location. 
+
 
 ## Deck Building  
 
