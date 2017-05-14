@@ -70,6 +70,9 @@ These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 * Depleted
 
 # Location
+<img src="http://i.imgur.com/7UtqnvI.png" height="400">  
+<img src="http://i.imgur.com/aNg8mNF.png" height="400">  
+
 ![](http://i.imgur.com/GufJEPe.png)
   
 1. Name
@@ -80,6 +83,8 @@ These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 6. Exploitation Counters
 
 # Capital Ship
+<img src="http://i.imgur.com/cHn4gni.png" height="400">  
+
 ![](http://i.imgur.com/vgK0JwQ.png)
   
 1. Name
@@ -93,6 +98,8 @@ These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 9. Art (spans entire card behind everything, flip side is full card art)
 
 # Fleet
+<img src="http://i.imgur.com/oaZmxe5.png" height="400">  
+
 ![](http://i.imgur.com/Tx7lHxS.png)
 
 1. Name
@@ -104,6 +111,24 @@ These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 7. Reserve
 8. Infrastructure
 9. Deck Limit
+
+# Strategy
+<img src="http://i.imgur.com/fpMRXoS.png" height="400">
+
+# Deck Cards (Crew, Event, Asset, Upgrade)
+<img src="http://i.imgur.com/iQ1wakP.png" height="800">
+
+1. Name
+2. Title
+3. Resource cost
+4. Type
+5. Subtypes
+6. Effects
+7. Faction icon
+8. Action icons
+9. Burn icons
+10. Hull
+11. Control
 
 # Asset
 ![](http://i.imgur.com/1La0pjR.png)
