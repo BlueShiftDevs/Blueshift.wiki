@@ -1,12 +1,5 @@
 >Everything is so out of date I'm posting the layout samples I made to shame the other images here  
 
-![](http://i.imgur.com/JIcmdxs.png)  
-(Crew card layout sample)
-
-![](http://i.imgur.com/WSg1Fqu.png)  
-(Event card layout sample)
-
-
 >Horribly out of date.  
 >Asset text is on bottom half so top half is covered by location.  
 >Upgrades have all text on top half and go halfway above capital ships, while crew have text on bottom half to be on bottom of ship.  
@@ -19,6 +12,26 @@ Hull can be on: upgrades, assets
 Special names can be on: crew, upgrades, assets
 Icons can be on: crew, upgrades, assets  
 Energy cost is only on events  
+
+<img src="http://i.imgur.com/KRnwx44.png" height="400">
+
+<img src="http://i.imgur.com/xPaySYZ.png" height="400">
+
+<img src="http://i.imgur.com/aAUwKW1.png" height="400">
+
+<img src="http://i.imgur.com/DAxZXzU.png" height="400">
+
+<img src="http://i.imgur.com/oaZmxe5.png" height="400">
+
+<img src="http://i.imgur.com/cHn4gni.png" height="400">
+
+<img src="http://i.imgur.com/glsB9uB.png" height="400">
+
+<img src="http://i.imgur.com/fpMRXoS.png" height="400">
+
+<img src="http://i.imgur.com/7UtqnvI.png" height="400">
+
+<img src="http://i.imgur.com/aNg8mNF.png" height="400">
 
 ## Templating
 
