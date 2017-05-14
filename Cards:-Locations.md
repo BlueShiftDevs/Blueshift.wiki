@@ -13,10 +13,10 @@ Other Effects: Some locations have additional effects with specific triggers lis
 ### Planets
 -Terrestrial (99% rocky) or Giant (99% gassy or icy)
 
-**Persican** - Terrestrial
-**Eleos** - Terrestrial, Earth like
-**Talos** - Gas Giant
-**Orithyia** - Ice Giant
+- **Persican** - Terrestrial
+- **Eleos** - Terrestrial, Earth like
+- **Talos** - Gas Giant
+- **Orithyia** - Ice Giant
 
 ### Moons
 -What makes them different from Planets?
