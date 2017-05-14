@@ -1,18 +1,5 @@
 >Everything is so out of date I'm posting the layout samples I made to shame the other images here  
 
->Horribly out of date.  
->Asset text is on bottom half so top half is covered by location.  
->Upgrades have all text on top half and go halfway above capital ships, while crew have text on bottom half to be on bottom of ship.  
->Strats, yo. Not even here.
-
->Still me just writing notes to myself instead of updating this horrible mess  
-Shared by all: cost, burn, name, faction, type, subtypes, effects  
-Control can be on: crew, upgrades, assets  
-Hull can be on: upgrades, assets  
-Special names can be on: crew, upgrades, assets
-Icons can be on: crew, upgrades, assets  
-Energy cost is only on events  
-
 <img src="http://i.imgur.com/KRnwx44.png" height="400">
 
 <img src="http://i.imgur.com/xPaySYZ.png" height="400">
@@ -82,6 +69,8 @@ These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 5. Flavor Text
 6. Exploitation Counters
 
+Locations have their effect text duplicated so neither player is at a disadvantage.
+
 # Capital Ship
 <img src="http://i.imgur.com/cHn4gni.png" height="400">  
 
@@ -129,6 +118,8 @@ These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 9. Burn icons
 10. Hull
 11. Control
+Note: Energy cost not yet on events, sorry
+**_Card effect descriptions (cycle, triggers, costs) will be described elsewhere._**
 
 # Asset
 ![](http://i.imgur.com/1La0pjR.png)
@@ -144,6 +135,8 @@ These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 9. Flavor text
 10. Infrastructure Cost
 
+Assets keep the relevant information on the bottom half so they can be attached to locations and not crowd the play area.
+
 # Crew
 ![](http://i.imgur.com/ObiNsXI.png)
 
@@ -157,17 +150,7 @@ These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 8. Flavor text
 9. Crew Cost
 
-# Event
-![](http://i.imgur.com/czhtVjf.png)
-
-1. Name
-2. Cost
-3. Action Icons (Activate and Maneuver)
-4. Power
-5. Classic Art
-6. Type and Subtypes
-7. Text box
-8. Flavor Text
+Like assets, the relevant information for a crew in play is on the bottom half so they can be played halfway under capital ships and not crowd the play area. In rare cases, they may also be played on locations.
 
 # Upgrade
 ![](http://i.imgur.com/VTO18gT.png)
@@ -181,3 +164,17 @@ These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 7. Text box
 8. Flavor Text
 9. Upgrade Cost (this should totally be a hexagon symbol to be consistent with the capital ship example... will fix this later)
+
+The opposite of crew, upgrades have their information on the top half of the card so they can be played halfway above capital ships.
+
+# Event
+![](http://i.imgur.com/czhtVjf.png)
+
+1. Name
+2. Cost
+3. Action Icons (Activate and Maneuver)
+4. Power
+5. Classic Art
+6. Type and Subtypes
+7. Text box
+8. Flavor Text
