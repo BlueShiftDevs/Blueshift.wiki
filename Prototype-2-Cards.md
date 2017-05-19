@@ -608,62 +608,70 @@ Forms of [Effect]:
 <tr>
 <td style="vertical-align:top">
 FLEET (1)  
-[Control Fleet](# control-fleet)   
+
+Control Fleet   
 </td>
 <td colspan="2" style="vertical-align:top">
 SHIPS (3)  
-[Control Ship](# control-ship)  
-[Guardian Ship](# guardian-ship)  
-[Scout Ship](# scout-ship)  
+
+Control Ship  
+Guardian Ship  
+Scout Ship  
 </td>
 </tr>
 <tr>
 <td style="vertical-align:top">
 STRATEGIES (6)  
-[Assault Strategy](# assault-strategy)  
-[Maneuver Strategy](# maneuver-strategy)  
-[Recruit Strategy](# recruit-strategy)  
-[Refit Strategy](# refit-strategy)  
-[Repair Strategy](# repair-strategy)  
-[War Room Strategy](# war-room-strategy)  
+
+Assault Strategy  
+Maneuver Strategy  
+Recruit Strategy  
+Refit Strategy  
+Repair Strategy  
+War Room Strategy  
 </td>
 <td style="vertical-align:top">
 ASSETS (9)  
-1x [Control Asset](#-control-asset)  
-2x [Damage Asset](# damage-asset)  
-3x [Tax Asset A](#-tax-asset-a)  
-3x [Tax Asset B](#-tax-asset-b)  
+
+1x Control Asset  
+2x Damage Asset  
+3x Tax Asset A  
+3x Tax Asset B  
 </td>
 <td style="vertical-align:top">
 EVENTS (7)  
-2x [Attack Event](# attack-event)  
-2x [Coolant Event](# coolant-event)  
-1x [Maneuver Event A](# maneuver-event-a)  
-2x [Repair Event](# repair-event)  
+
+2x Attack Event  
+2x Coolant Event  
+1x Maneuver Event A  
+2x Repair Event  
 </td>
 </tr>
 <tr>
 <td style="vertical-align:top">
 LOCATIONS (5)  
-[Planet A](# planet-a)  
-[Planet B](# planet-b)  
-[Planet C](# planet-c)  
-[Gas Giant A](# gas-giant-a)  
-[Anomaly A](# anomaly-a)  
+
+Planet A  
+Planet B  
+Planet C  
+Gas Giant A  
+Anomaly A  
 </td>
 <td style="vertical-align:top">
 CREW (4)  
-2x [Engineering Crew](# engineering-crew)  
-1x [Science Crew](#-science-crew)  
-1x [Victory Crew](#-victory-crew)  
+
+2x Engineering Crew  
+1x Science Crew  
+1x Victory Crew  
 </td>
 <td style="vertical-align:top">
 UPGRADES (10)  
-2x [Exploration Upgrade](# exploration-upgrade)   
-2x [Shield Upgrade A](# shield-upgrade-a)  
-2x [Weapon Upgrade A](# weapon-upgrade-a)  
-2x [Weapon Upgrade B](# weapon-upgrade-b)  
-2x [Weapon Upgrade C](# weapon-upgrade-c)  
+
+2x Exploration Upgrade   
+2x Shield Upgrade A  
+2x Weapon Upgrade A  
+2x Weapon Upgrade B  
+2x Weapon Upgrade C  
 </td>
 </tr>
 <table>
@@ -675,66 +683,74 @@ UPGRADES (10)
 <tr>
 <td style="vertical-align:top">
 FLEET (1)  
-[Deplete Fleet](# deplete-fleet)   
+
+Deplete Fleet   
 </td>
 <td colspan="2" style="vertical-align:top">
 SHIPS (3)  
-[Mining Ship](# mining-ship)  
-[Construction Ship](# construction-ship)  
-[Repair Ship](# repair-ship)  
+
+Mining Ship  
+Construction Ship  
+Repair Ship  
 </td>
 </tr>
 <tr>
 <td style="vertical-align:top">
-STRATEGIES (6) --UPDATE--  
-[Commercialization Strategy](# commercialization-strategy)  
-[Maneuver Strategy](# maneuver-strategy)  
-[Recruit Strategy](# recruit-strategy)  
-[Repair Strategy](# repair-strategy)  
-[Trade Summit Strategy](# trade-summit-strategy)  
-[War Room Strategy](# war-room-strategy)  
+STRATEGIES (6)  
+ 
+Commercialization Strategy  
+Maneuver Strategy  
+Recruit Strategy  
+Repair Strategy  
+Trade Summit Strategy  
+War Room Strategy  
 </td>
 <td style="vertical-align:top">
 ASSETS (11)  
-1x [Exploit Asset A](#-exploit-asset-a)  
-2x [Exploit Asset B](# exploit-asset-b)  
-2x [Exploit/Control Asset](# exploitcontrol-asset)  
-2x [Cargo Asset A](# cargo-asset-a)  
-1x [Cargo Asset B](# cargo-asset-b)  
-2x [Collector Asset B](# collector-asset-b)  
-1x [Trade Asset](#-trade-asset)  
+
+1x Exploit Asset A  
+2x Exploit Asset B  
+2x Exploit/Control Asset  
+2x Cargo Asset A  
+1x Cargo Asset B  
+2x Collector Asset B  
+1x Trade Asset  
 </td>
 <td style="vertical-align:top">
 EVENTS (8)  
-2x [Mining Event A](# mining-event-a)  
-2x [Mining Event B](# mining-event-b)  
-1x [Mining Event C](# mining-event-c)  
-1x [Prosperity Event A](# prosperity-event-a)  
-1x [Prosperity Event B](# prosperity-event-b)  
-1x [Replenish Event](# replenish-event)  
+
+2x Mining Event A  
+2x Mining Event B  
+1x Mining Event C  
+1x Prosperity Event A  
+1x Prosperity Event B  
+1x Replenish Event  
 </td>
 </tr>
 <tr>
 <td style="vertical-align:top">
 LOCATIONS (5)  
-[Asteroid A](# asteroid-a)  
-[Asteroid B](# asteroid-b)  
-[Asteroid C](# asteroid-c)  
-[Gas Giant B](# gas-giant-b)  
-[Gas Giant C](# gas-giant-c)  
+
+Asteroid A  
+Asteroid B  
+Asteroid C  
+Gas Giant B  
+Gas Giant C  
 </td>
 <td style="vertical-align:top">
 CREW (3)  
-1x [Merchant Crew](# merchant-crew)  
-2x [Mining Crew](# mining-crew)  
+
+1x Merchant Crew  
+2x Mining Crew  
 </td>
 <td style="vertical-align:top">
 UPGRADES (8)  
-2x [Exploit Upgrade](# exploit-upgrade)  
-2x [Shield Upgrade B](# shield-upgrade-b)  
-1x [Shield Upgrade C](# shield-upgrade-c)  
-2x [Exploit/Weapon Upgrade](# exploitweapon-upgrade)  
-1x [Tractor Beam Upgrade](# tractor-beam-upgrade)  
+
+2x Exploit Upgrade  
+2x Shield Upgrade B  
+1x Shield Upgrade C  
+2x Exploit/Weapon Upgrade  
+1x Tractor Beam Upgrade  
 </td>
 </tr>
 <table>
