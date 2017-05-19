@@ -311,15 +311,12 @@ ASSETS (9)
 1x Energy Matrix  
 </td>
 <td style="vertical-align:top">
-EVENTS (?)
+EVENTS (7)
 
-Unexpected Discovery  
-Conservation Study  
-Gravity Assist/Full Burn  
-Reactor to Max  
-Full Power to Weapons!  
-Logistical Ramifications  
-Manifest Destiny  
+2x Aristocratic Privilege  
+2x Reactor to Max  
+2x Logistical Ramifications  
+1x Manifest Destiny  
 </td>
 </tr>
 <tr>
