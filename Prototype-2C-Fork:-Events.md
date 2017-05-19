@@ -332,17 +332,17 @@ Hyperspace Conduit Remnant
 <td style="vertical-align:top">
 CREW (4)  
 
-1x Victory Crew  
-1x Science Crew  
-2x Engineering Crew
+1x Charlemagne Antioch III  
+1x Therese Trastamara  
+2x Academy Engineers
 </td>
 <td style="vertical-align:top">
 UPGRADES (10)  
 
-2x Exploration Upgrade  
-2x Shield Upgrade A  
+2x System Codex  
+2x Flash Deflector  
 2x Mass Reactor  
-2x Railgun B  
+2x HOLEPUNCHLOL  
 2x Hellion Laser  
 </td>
 </tr>
