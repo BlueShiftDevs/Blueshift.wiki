@@ -279,71 +279,71 @@ One per location is unnecessary with 2-per deck limit. If needed in rare circums
 <td style="vertical-align:top">
 FLEET (1)  
 
-[Control Fleet]()   
+[Control Fleet](http://blueshiftcards.azurewebsites.net/cards/Details/0160)   
 </td>
 <td colspan="2" style="vertical-align:top">
 SHIPS (3)  
 
-[Scout Ship]()  
-[Control Ship]()  
-[Guardian Ship]()  
+[Scout Ship](http://blueshiftcards.azurewebsites.net/cards/Details/0030)  
+[Control Ship](http://blueshiftcards.azurewebsites.net/cards/Details/0002)  
+[Guardian Ship](http://blueshiftcards.azurewebsites.net/cards/Details/0031)  
 </td>
 </tr>
 <tr>
 <td style="vertical-align:top">
 STRATEGIES (6)  
 
-[Assault Strategy]()  
-[Commercialization Strategy]()  
-[Maneuver Strategy]()  
-[Recruit Strategy]()  
-[Refit Strategy]()  
-[War Room Strategy]()  
+[Skies on Fire](http://blueshiftcards.azurewebsites.net/cards/Details/0171)  
+[Commercialization](http://blueshiftcards.azurewebsites.net/cards/Details/0178)  
+[Sychronized Maneuvers](http://blueshiftcards.azurewebsites.net/cards/Details/0175)  
+[Headhunting](http://blueshiftcards.azurewebsites.net/cards/Details/0170)  
+[Fleetwide Refit](http://blueshiftcards.azurewebsites.net/cards/Details/0173)  
+[War Room](http://blueshiftcards.azurewebsites.net/cards/Details/0176)  
 </td>
 <td style="vertical-align:top">
 ASSETS (9)  
 
-[1x OCF-27 "Sentinel"]()  
-[1x OCF-36A "Stargazer"]()   
-[1x Highcastle]()  
-[3x Type-4 Civilian Habitation]()  
-[2x Type-8 Palatial Habitation]()  
-[1x Energy Matrix]()  
+[1x OCF-27 "Sentinel"](http://blueshiftcards.azurewebsites.net/cards/Details/0004)  
+[1x OCF-36A "Stargazer"](http://blueshiftcards.azurewebsites.net/cards/Details/0005)   
+[1x Highcastle](http://blueshiftcards.azurewebsites.net/cards/Details/0007)  
+[3x Type-4 Civilian Habitation](http://blueshiftcards.azurewebsites.net/cards/Details/0008)  
+[2x Type-8 Palatial Habitation](http://blueshiftcards.azurewebsites.net/cards/Details/0009)  
+[1x Energy Matrix](http://blueshiftcards.azurewebsites.net/cards/Details/0003)  
 </td>
 <td style="vertical-align:top">
 EVENTS (7)
 
-[2x Aristocratic Privilege]()  
-[2x Reactor to Max]()  
-[2x Logistical Ramifications]()  
-[1x Manifest Destiny]()  
+[2x Aristocratic Privilege](http://blueshiftcards.azurewebsites.net/cards/Details/0148)  
+[2x Reactor to Max](http://blueshiftcards.azurewebsites.net/cards/Details/0070)  
+[2x Logistical Ramifications](http://blueshiftcards.azurewebsites.net/cards/Details/0123)  
+[1x Manifest Destiny](http://blueshiftcards.azurewebsites.net/cards/Details/0124)  
 </td>
 </tr>
 <tr>
 <td style="vertical-align:top">
 LOCATIONS (5)  
 
-[Garden Planet]()  
-[Metallic Planet]()  
-[Volcanic Planet]()  
-[Ringed Giant]()  
-[Hyperspace Conduit Remnant]()  
+[Garden Planet](http://blueshiftcards.azurewebsites.net/cards/Details/0019)  
+[Metallic Planet](http://blueshiftcards.azurewebsites.net/cards/Details/0020)  
+[Volcanic Planet](http://blueshiftcards.azurewebsites.net/cards/Details/0018)  
+[Ringed Giant](http://blueshiftcards.azurewebsites.net/cards/Details/0022)  
+[Hyperspace Conduit Remnant](http://blueshiftcards.azurewebsites.net/cards/Details/0024)  
 </td>
 <td style="vertical-align:top">
 CREW (4)  
 
-[1x Charlemagne Antioch III]()  
-[1x Therese Trastamara]()  
-[2x Academy Engineers]()
+[1x Charlemagne Antioch III](http://blueshiftcards.azurewebsites.net/cards/Details/0190)  
+[1x Therese Trastamara](http://blueshiftcards.azurewebsites.net/cards/Details/0193)  
+[2x Academy Engineers](http://blueshiftcards.azurewebsites.net/cards/Details/0192)
 </td>
 <td style="vertical-align:top">
 UPGRADES (10)  
 
-[2x System Codex]()  
-[2x Flash Deflector]()  
-[2x Mass Reactor]()  
-[2x HOLEPUNCHLOL]()  
-[2x Hellion Laser]()  
+[2x System Codex](http://blueshiftcards.azurewebsites.net/cards/Details/0102)  
+[2x Flash Deflector](http://blueshiftcards.azurewebsites.net/cards/Details/0097)  
+[2x Mass Reactor](http://blueshiftcards.azurewebsites.net/cards/Details/0081)  
+[2x HOLEPUNCHLOL](http://blueshiftcards.azurewebsites.net/cards/Details/0106)  
+[2x Hellion Laser](http://blueshiftcards.azurewebsites.net/cards/Details/0084)  
 </td>
 </tr>
 <table>
