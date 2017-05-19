@@ -382,7 +382,7 @@ ASSETS (11)
 
 [1x Storm Skimmer](http://blueshiftcards.azurewebsites.net/cards/Details/0040)  
 [2x Orbital Refinery](http://blueshiftcards.azurewebsites.net/cards/Details/0041)  
-[2x Dreamcatcherl Asset](http://blueshiftcards.azurewebsites.net/cards/Details/0042)  
+[2x Dreamcatcher](http://blueshiftcards.azurewebsites.net/cards/Details/0042)  
 [2x E-85 Crawler](http://blueshiftcards.azurewebsites.net/cards/Details/0043)  
 [2x ZK Boomerang](http://blueshiftcards.azurewebsites.net/cards/Details/0044)  
 [2x Drop Fracker](http://blueshiftcards.azurewebsites.net/cards/Details/0046)  
