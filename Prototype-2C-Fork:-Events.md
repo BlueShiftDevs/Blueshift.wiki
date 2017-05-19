@@ -291,61 +291,65 @@ Guardian Ship
 </tr>
 <tr>
 <td style="vertical-align:top">
-STRATEGIES (6) --UPDATE--  
+STRATEGIES (6)  
 
+Assault Strategy  
 Commercialization Strategy  
 Maneuver Strategy  
 Recruit Strategy  
-Repair Strategy  
-Trade Summit Strategy  
+Refit Strategy  
 War Room Strategy  
 </td>
 <td style="vertical-align:top">
-ASSETS (11)  
+ASSETS (9)  
 
-1x Exploit Asset A  
-2x Exploit Asset B  
-2x Exploit/Control Asset  
-2x Cargo Asset A  
-1x Cargo Asset B  
-2x Collector Asset B  
-1x Trade Asset  
+1x OCF-27 "Sentinel"  
+1x OCF-36A "Stargazer"   
+1x Highcastle  
+3x Type-4 Civilian Habitation  
+2x Type-8 Palatial Habitation  
+1x Energy Matrix  
 </td>
 <td style="vertical-align:top">
-EVENTS (8)
+EVENTS (?)
 
-2x Mining Event A  
-2x Mining Event B  
-1x Mining Event C  
-1x Prosperity Event A  
-1x Prosperity Event B  
-1x Replenish Event  
+Unexpected Discovery  
+Conservation Study  
+Gravity Assist/Full Burn  
+Reactor to Max  
+Full Power to Weapons!  
+Logistical Ramifications  
+Manifest Destiny  
 </td>
 </tr>
 <tr>
 <td style="vertical-align:top">
 LOCATIONS (5)  
 
-Asteroid A  
-Asteroid B  
-Asteroid C  
-Gas Giant B  
-Gas Giant C  
+Garden Planet  
+Metallic Planet  
+Volcanic Planet  
+Ringed Giant  
+Hyperspace Conduit Remnant  
 </td>
 <td style="vertical-align:top">
-CREW (3)  
+CREW (4)  
 
-1x Merchant Crew  
-2x Mining Crew  
+1x Victory Crew  
+1x Science Crew  
+2x Engineering Crew
 </td>
 <td style="vertical-align:top">
-UPGRADES (8)  
+UPGRADES (10)  
 
-2x Exploit Upgrade  
-2x Shield Upgrade B  
-1x Shield Upgrade C  
-2x Exploit/Weapon Upgrade  
-1x Tractor Beam Upgrade  
+2x Exploration Upgrade  
+2x Shield Upgrade A  
+1x Microfusion Reactor  
+1x Mass Reactor  
+1x Railgun  
+1x Missile Battery  
+1x Plasma Cannon  
+1x Hellion Laser  
 </td>
 </tr>
 <table>
@@ -370,7 +374,7 @@ SHIPS (3)
 </tr>
 <tr>
 <td style="vertical-align:top">
-STRATEGIES (6) --UPDATE--  
+STRATEGIES (6)  
 
 [Commercialization Strategy](http://blueshiftcards.azurewebsites.net/cards/Details/0178)  
 [Maneuver Strategy](http://blueshiftcards.azurewebsites.net/cards/Details/0175)  
@@ -386,9 +390,8 @@ ASSETS (11)
 [2x Exploit Asset B](http://blueshiftcards.azurewebsites.net/cards/Details/0041)  
 [2x Exploit/Control Asset](http://blueshiftcards.azurewebsites.net/cards/Details/0042)  
 [2x Cargo Asset A](http://blueshiftcards.azurewebsites.net/cards/Details/0043)  
-[1x Cargo Asset B](http://blueshiftcards.azurewebsites.net/cards/Details/0044)  
+[2x Cargo Asset B](http://blueshiftcards.azurewebsites.net/cards/Details/0044)  
 [2x Collector Asset B](http://blueshiftcards.azurewebsites.net/cards/Details/0046)  
-[1x Pelican Class Hauler](http://blueshiftcards.azurewebsites.net/cards/Details/0051)  
 </td>
 <td style="vertical-align:top">
 EVENTS (8)  
