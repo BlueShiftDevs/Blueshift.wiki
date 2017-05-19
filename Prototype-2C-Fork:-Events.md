@@ -370,22 +370,22 @@ SHIPS (3)
 <td style="vertical-align:top">
 STRATEGIES (6)  
 
-[Commercialization Strategy](http://blueshiftcards.azurewebsites.net/cards/Details/0178)  
-[Maneuver Strategy](http://blueshiftcards.azurewebsites.net/cards/Details/0175)  
-[Recruit Strategy](http://blueshiftcards.azurewebsites.net/cards/Details/0170)  
-[Repair Strategy](http://blueshiftcards.azurewebsites.net/cards/Details/0174)  
-[Deplete Strategy](http://blueshiftcards.azurewebsites.net/cards/Details/0172)  
-[War Room Strategy](http://blueshiftcards.azurewebsites.net/cards/Details/0176)  
+[Headhunting](http://blueshiftcards.azurewebsites.net/cards/Details/0170)  
+[Market Advantage](http://blueshiftcards.azurewebsites.net/cards/Details/0172)  
+[Maintenance Protocol](http://blueshiftcards.azurewebsites.net/cards/Details/0174)  
+[Sychronized Maneuvers](http://blueshiftcards.azurewebsites.net/cards/Details/0175)  
+[War Room](http://blueshiftcards.azurewebsites.net/cards/Details/0176)  
+[Commercialization](http://blueshiftcards.azurewebsites.net/cards/Details/0178)    
 </td>
 <td style="vertical-align:top">
 ASSETS (11)  
 
-[1x Exploit Asset A](http://blueshiftcards.azurewebsites.net/cards/Details/0040)  
-[2x Exploit Asset B](http://blueshiftcards.azurewebsites.net/cards/Details/0041)  
-[2x Exploit/Control Asset](http://blueshiftcards.azurewebsites.net/cards/Details/0042)  
-[2x Cargo Asset A](http://blueshiftcards.azurewebsites.net/cards/Details/0043)  
-[2x Cargo Asset B](http://blueshiftcards.azurewebsites.net/cards/Details/0044)  
-[2x Collector Asset B](http://blueshiftcards.azurewebsites.net/cards/Details/0046)  
+[1x Storm Skimmer](http://blueshiftcards.azurewebsites.net/cards/Details/0040)  
+[2x Orbital Refinery](http://blueshiftcards.azurewebsites.net/cards/Details/0041)  
+[2x Dreamcatcherl Asset](http://blueshiftcards.azurewebsites.net/cards/Details/0042)  
+[2x E-85 Crawler](http://blueshiftcards.azurewebsites.net/cards/Details/0043)  
+[2x ZK Boomerang](http://blueshiftcards.azurewebsites.net/cards/Details/0044)  
+[2x Drop Fracker](http://blueshiftcards.azurewebsites.net/cards/Details/0046)  
 </td>
 <td style="vertical-align:top">
 EVENTS (8)  
@@ -412,7 +412,7 @@ LOCATIONS (5)
 CREW (3)  
 
 [1x Merchant Captain Faris al-Ard](http://blueshiftcards.azurewebsites.net/cards/Details/0061)  
-[2x Mining Crew](http://blueshiftcards.azurewebsites.net/cards/Details/0194)  
+[2x Jawbreakers](http://blueshiftcards.azurewebsites.net/cards/Details/0194)  
 </td>
 <td style="vertical-align:top">
 UPGRADES (8)  
@@ -424,7 +424,7 @@ UPGRADES (8)
 [1x Cargo Defense System](http://blueshiftcards.azurewebsites.net/cards/Details/0098)  
 [1x Combustion Capacitor](http://blueshiftcards.azurewebsites.net/cards/Details/0082)  
 [1x Auto-targeting Heavy Laser](http://blueshiftcards.azurewebsites.net/cards/Details/0086)  
-[1x Tractor Beam Upgrade](http://blueshiftcards.azurewebsites.net/cards/Details/0105)  
+[1x Tractor Beam](http://blueshiftcards.azurewebsites.net/cards/Details/0105)  
 </td>
 </tr>
 <table>
