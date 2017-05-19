@@ -341,12 +341,9 @@ UPGRADES (10)
 
 2x Exploration Upgrade  
 2x Shield Upgrade A  
-1x Microfusion Reactor  
-1x Mass Reactor  
-1x Railgun  
-1x Missile Battery  
-1x Plasma Cannon  
-1x Hellion Laser  
+2x Mass Reactor  
+2x Railgun B  
+2x Hellion Laser  
 </td>
 </tr>
 <table>
