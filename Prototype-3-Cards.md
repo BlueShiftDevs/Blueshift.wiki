@@ -1,3 +1,11 @@
+## Mechanics Changes
+Upgrades are primarily played face down unless they are being used immediately. When a face down upgrade is going to be used, the user must pay the install cost immediately, or else it remains face down. Once a card is flipped face up, it stays face up unless by the effects of another card. The owner of the upgrade wants it to remain face up so they don't have to pay the install cost again. This adds a layer of strategy and bluffing between players, as a ship loaded up with face down upgrades from a player with a heap of resources can be intimidating, but may well be a bluff. This also allows for scanning effects on upgrades or stock capital ships to peak at face down upgrades, meaning upgrades shouldn't be shuffled around. Crew will remain always face up. Upgrades now have a number of ways to be denied:
+* Forced OFF (even if they aren't normally OFFable)
+* Destroyed / sent to discard
+* Returned to owner's hand (can't be played again until build phase or by effects of another card)
+* Returned to top of owner's deck (unlikely?)
+* Flipped face down again
+
 ## New/Updated Keywords and Symbols  
 **Friendly**: Targeting filter that selects only entities controlled by the resolving player.  
 **Hostile**: Targeting filter that selects only entities controlled by the resolving player's opponent.  
