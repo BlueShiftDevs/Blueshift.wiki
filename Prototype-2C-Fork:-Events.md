@@ -279,71 +279,71 @@ One per location is unnecessary with 2-per deck limit. If needed in rare circums
 <td style="vertical-align:top">
 FLEET (1)  
 
-Control Fleet   
+[Control Fleet]()   
 </td>
 <td colspan="2" style="vertical-align:top">
 SHIPS (3)  
 
-Scout Ship  
-Control Ship  
-Guardian Ship  
+[Scout Ship]()  
+[Control Ship]()  
+[Guardian Ship]()  
 </td>
 </tr>
 <tr>
 <td style="vertical-align:top">
 STRATEGIES (6)  
 
-Assault Strategy  
-Commercialization Strategy  
-Maneuver Strategy  
-Recruit Strategy  
-Refit Strategy  
-War Room Strategy  
+[Assault Strategy]()  
+[Commercialization Strategy]()  
+[Maneuver Strategy]()  
+[Recruit Strategy]()  
+[Refit Strategy]()  
+[War Room Strategy]()  
 </td>
 <td style="vertical-align:top">
 ASSETS (9)  
 
-1x OCF-27 "Sentinel"  
-1x OCF-36A "Stargazer"   
-1x Highcastle  
-3x Type-4 Civilian Habitation  
-2x Type-8 Palatial Habitation  
-1x Energy Matrix  
+[1x OCF-27 "Sentinel"]()  
+[1x OCF-36A "Stargazer"]()   
+[1x Highcastle]()  
+[3x Type-4 Civilian Habitation]()  
+[2x Type-8 Palatial Habitation]()  
+[1x Energy Matrix]()  
 </td>
 <td style="vertical-align:top">
 EVENTS (7)
 
-2x Aristocratic Privilege  
-2x Reactor to Max  
-2x Logistical Ramifications  
-1x Manifest Destiny  
+[2x Aristocratic Privilege]()  
+[2x Reactor to Max]()  
+[2x Logistical Ramifications]()  
+[1x Manifest Destiny]()  
 </td>
 </tr>
 <tr>
 <td style="vertical-align:top">
 LOCATIONS (5)  
 
-Garden Planet  
-Metallic Planet  
-Volcanic Planet  
-Ringed Giant  
-Hyperspace Conduit Remnant  
+[Garden Planet]()  
+[Metallic Planet]()  
+[Volcanic Planet]()  
+[Ringed Giant]()  
+[Hyperspace Conduit Remnant]()  
 </td>
 <td style="vertical-align:top">
 CREW (4)  
 
-1x Charlemagne Antioch III  
-1x Therese Trastamara  
-2x Academy Engineers
+[1x Charlemagne Antioch III]()  
+[1x Therese Trastamara]()  
+[2x Academy Engineers]()
 </td>
 <td style="vertical-align:top">
 UPGRADES (10)  
 
-2x System Codex  
-2x Flash Deflector  
-2x Mass Reactor  
-2x HOLEPUNCHLOL  
-2x Hellion Laser  
+[2x System Codex]()  
+[2x Flash Deflector]()  
+[2x Mass Reactor]()  
+[2x HOLEPUNCHLOL]()  
+[2x Hellion Laser]()  
 </td>
 </tr>
 <table>
