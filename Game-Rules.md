@@ -44,6 +44,7 @@ Within each phase are a number of sequential steps. Each step should be executed
 * Select and reveal strategies
 * Determine initiative and choose first player
 * Reveal triggers resolve  
+
 The strategy phase is a critical planning phase; selecting a strategy determines much of a player’s course for the rest of the cycle. Strategies provide the player with the actions they can take during the action phase, and typically come paired with a powerful, game-changing effect that will alter how one or both players play the cycle.  
 
 ##### Select and reveal strategies  
