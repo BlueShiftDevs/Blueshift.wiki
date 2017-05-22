@@ -1,15 +1,30 @@
 # VERSION 0.3 (CURRENT - INCOMPLETE)
 
-[](#)  
-[](#)  
-[](#)  
-[](#)  
-[](#)  
-[](#)  
-[](#)  
-[](#)  
-[](#)  
-[](#)  
+[Game Components](#game-components)  
+[How to Win](#how-to-win)  
+[How to Play](#how-to-play)  
+- [Game Setup](#game-setup)
+- [Cycles and Cycle Phases](#cycles-and-cycle-phases)
+  - [Strategy Phase](#strategy-phase)
+  - [Action Phase](#action-phase)
+  - [Deployment Phase](#deployment-phase)
+  - [Maintenance Phase](#maintenance-phase)
+- [Actions](#actions)
+    - [Activate](#activate)
+    - [Exploit](#exploit)
+    - [Maneuver](#Maneuver)
+- [Effects](#effects)
+    - [Effect Varieties](#effect-varieties)
+    - [Priority](#priority)
+    - [Costs](#costs)
+    - [Resolution](#resolution)
+[Cards and Card Types](#cards-and-card-types)  
+  - [Assets](#assets)
+  - [Events](#events)
+  - [Upgrades](#upgrades)
+  - [Crew](#crew)
+[Miscellaneous Rules and Keywords](#miscellaneous-rules-and-keywords)  
+[Deck Building](#deck-building)  
 
 ## Overview  
 Blueshift is a competitive space strategy game played between two players. Each player attempts to explore a newly discovered system, exploiting its resources, expanding onto its worlds, and potentially exterminating enemy forces.
@@ -293,25 +308,7 @@ Various tokens required for play, all included with the base set. These include:
 #### Hull and Damage
 #### Prevention Effects
 
----
 # VERSION 0.1 (OUTDATED)
----
-### Table of Contents:  
-####[Deck Building](# deck-building)  
-####[Locations](# locations)  
-####[Capital ships](# capital-ships)  
-####[Fleets](# fleets)  
-####[Play Cards](# play-cards)  
-* [Assets](# assets)  
-* [Crew](# crew)  
-* [Events](# events)  
-* [Upgrades](# upgrades)    
-
-####[How to Play](# how-to-play)  
-[](#)  
-[](#)  
-
-# Deck Building
 
 # Card Types
 ### Locations
