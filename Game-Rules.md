@@ -1,5 +1,16 @@
 # VERSION 0.3 (CURRENT - INCOMPLETE)
 
+[](#)  
+[](#)  
+[](#)  
+[](#)  
+[](#)  
+[](#)  
+[](#)  
+[](#)  
+[](#)  
+[](#)  
+
 ## Overview  
 Blueshift is a competitive space strategy game played between two players. Each player attempts to explore a newly discovered system, exploiting its resources, expanding onto its worlds, and potentially exterminating enemy forces.
 A single game is played over several cycles using an alternating play mechanic that keeps both players engaged in the action. Outside of games, players can customize their fleets, selecting capital ships and fleet goals that define their capabilities and building fleet decks that support their desired strategies.  
