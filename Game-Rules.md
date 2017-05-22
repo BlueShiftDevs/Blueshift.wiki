@@ -1,7 +1,5 @@
 # VERSION 0.3 (CURRENT - INCOMPLETE)
-TODO: Update store and unload with trade keyword.  
-TODO: Update damage tokens to reflect hull slider instead.
----
+
 ## Overview  
 Blueshift is a competitive space strategy game played between two players. Each player attempts to explore a newly discovered system, exploiting its resources, expanding onto its worlds, and potentially exterminating enemy forces.
 A single game is played over several cycles using an alternating play mechanic that keeps both players engaged in the action. Outside of games, players can customize their fleets, selecting capital ships and fleet goals that define their capabilities and building fleet decks that support their desired strategies.  
@@ -178,7 +176,7 @@ Crew are similar to utility upgrades. They may have passive or active effects.
 
 ## Miscellaneous Rules and Keywords
 ### Attacks, Targeting, Damage and Hull
-Some effects may use the keyword Attack. To resolve an attack, the resolving player chooses any card of his choice occupying the location where the attack is resolving that has a hull strength value. The chosen card is the target of the attack. The attack will deal damage as part of its effect; place this many damage tokens on the target. If a card ever has damage tokens on it equal to or exceeding its hull strength, it is immediately destroyed.
+Some effects may use the keyword Attack. To resolve an attack, the resolving player chooses any card of his choice occupying the location where the attack is resolving that has a hull strength value. The chosen card is the target of the attack. The attack will deal damage as part of its effect; place this many damage tokens on the target. If a card ever has damage tokens on it equal to or exceeding its hull strength, it is immediately destroyed. Cards may use a hull tracker and slider instead of needing damage tokens.
 
 ### Destroy and Kill
 A card can become destroyed in two ways:
@@ -194,12 +192,10 @@ Any effect that requires any amount of ammo as part of its cost must pay this co
 
 Any time a card would be dealt damage, its owner may instead remove armor tokens from the targeted card or any attached cards; one damage is prevented for each armor token removed.
 
-### Cargo, Store and Unload
+### Cargo and Trade
 Some cards mention Cargo in their textboxes, followed by a value in parentheses. These cards also have a recurring effect that produces resources and/or energy. When an effect would place resources or energy on a card with Cargo, it cannot place resources or energy past the Cargo amount; any extra is lost. If a card has the Cargo keyword with no number associated with it, it has infinite capacity and can always have more resources/energy placed on it. 
 
-Effects that place resources or energy on a card use the Store keyword, associated with an amount of resources/energy to place. To resolve Store, place resources/energy equal to the listed amount from the game pool onto the card targeted by the Store effect. If no card is targeted, the card with the effect is the target.  
-
-Some cards have the keyword Unload as part of an effect. To resolve Unload, take any amount of resources and/or energy from the card with the effect and move them to any other card(s) you control at the same location with the Cargo keyword, splitting the resources/energy as you see fit among eligible cards. If you control any capital ships at the location where the effect is resolving, you may move any amount of unloaded resources directly to your bank, and any amount of unloaded energy to capital ships of your choice at the location.
+The Trade keyword is found on these cards, requiring either a Cycle trigger or an Activate action. Trade allows the user to move any combination of resources and energy at that location between assets. If you control any capital ships at the location where the effect is resolving, you may move any amount of unloaded resources directly to your bank, and any amount of unloaded energy to capital ships of your choice at the location.
 
 ### Move and Distance  
 Some effects have the Move keyword with an associated number or specified destination. To resolve Move, take the card targeted by the effect and place it at any explored location no more than the Move value's distance from the location it used to occupy, or if a destination is specified, place it on a location that fits the specification.
@@ -212,7 +208,7 @@ Distance is the number of moves it would take to get from a location to another 
 *Fill it with nothing but crew, you'll do fine. Who doesn't love a party ship?*
 
 # VERSION 0.2
----
+
 ## Game Components
 The following components, per player, are needed to play Blue Shift
 ### Fleet
