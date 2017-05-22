@@ -1,4 +1,6 @@
 # VERSION 0.3 (CURRENT - INCOMPLETE)
+TODO: Update store and unload with trade keyword.
+TODO: Update damage tokens to reflect hull slider instead.
 ---
 ## Overview  
 Blueshift is a competitive space strategy game played between two players. Each player attempts to explore a newly discovered system, exploiting its resources, expanding onto its worlds, and potentially exterminating enemy forces.
