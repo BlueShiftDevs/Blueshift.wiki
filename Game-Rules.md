@@ -167,11 +167,14 @@ If, while resolving an effect, a trigger that would cause one or more other effe
 ### Assets  
 Assets are deployed to locations. A player may deploy an asset to any location they control, or any location occupied by a capital ship they control.  
 
-### Events
+### Events  
+Events take the place of actions, replacing or enhancing them.
 
-### Upgrades
+### Upgrades  
+Upgrades are modifications to a ship. They may be shields, armor, weapons, reactors, or utilities. Shields block damage when you pay for their effects. Armor blocks a specified amount of damage and then is spaced. Weapons cost an activate to use an attack, or trigger on the activation of an attack from the same ship. Reactors give extra energy during the maintenance phase. Utilities do a lot of things, such as give extra resources or energy when exploiting.
 
-### Crew
+### Crew  
+Crew are similar to utility upgrades. They may have passive or active effects.
 
 ## Miscellaneous Rules and Keywords
 ### Attacks, Targeting, Damage and Hull
