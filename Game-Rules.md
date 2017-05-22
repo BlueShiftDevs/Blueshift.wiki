@@ -9,20 +9,24 @@
   - [Action Phase](#action-phase)
   - [Deployment Phase](#deployment-phase)
   - [Maintenance Phase](#maintenance-phase)
+
 - [Actions](#actions)
     - [Activate](#activate)
     - [Exploit](#exploit)
     - [Maneuver](#Maneuver)
+
 - [Effects](#effects)
     - [Effect Varieties](#effect-varieties)
     - [Priority](#priority)
     - [Costs](#costs)
     - [Resolution](#resolution)
+
 [Cards and Card Types](#cards-and-card-types)  
   - [Assets](#assets)
   - [Events](#events)
   - [Upgrades](#upgrades)
   - [Crew](#crew)
+
 [Miscellaneous Rules and Keywords](#miscellaneous-rules-and-keywords)  
 [Deck Building](#deck-building)  
 
