@@ -78,7 +78,8 @@ If a player does not wish to take any action, or cannot take any action (typical
 Unused action tokens should remain where they are; they will be used in the maintenance phase.
 
 #### Deployment Phase  
-* Alternate deployments
+* Alternate deployments  
+
 The deployment phase is when players build their forces. Players will take turns placing assets on locations, recruiting new crew to their capital ships, and augmenting their capital ships with powerful upgrades.  
 
 ##### Alternate deployments  
