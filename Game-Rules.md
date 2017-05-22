@@ -1,5 +1,5 @@
 # VERSION 0.3 (CURRENT - INCOMPLETE)
-TODO: Update store and unload with trade keyword.
+TODO: Update store and unload with trade keyword.  
 TODO: Update damage tokens to reflect hull slider instead.
 ---
 ## Overview  
