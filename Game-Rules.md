@@ -180,7 +180,7 @@ A card can become destroyed in two ways:
 * Directly, through effects that specifically state to destroy cards
 * When it accumulates damage tokens equal to or exceeding its hull strength  
 
-When a card is destroyed, it is immediately spaced (placed in its owner's discard pile). Some effects may use the verbiage 'kill' instead of 'destroy.' Kill effects may only target Crew type cards, but are otherwise mechanically identical to destroy effects. Crew cannot be targeted by destroy effects--only kill effects.  
+When a card is destroyed, it is immediately spaced (placed in its owner's discard pile). When a capital ship is destroyed, all cards attached to it are spaced and the capital ship card is flipped over. Some effects may use the verbiage 'kill' instead of 'destroy.' Kill effects may only target Crew type cards, but are otherwise mechanically identical to destroy effects. Crew cannot be targeted by destroy effects--only kill effects.  
 
 ### Ammo and Armor
 Some cards mention Ammo or Armor in their textboxes, followed by a value in parentheses. When this card is deployed or played, place resource tokens on it equal to the Ammo or Armor number; these tokens are now ammo or armor tokens, respectively.  
