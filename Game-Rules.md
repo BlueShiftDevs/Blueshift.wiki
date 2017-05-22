@@ -208,7 +208,7 @@ Distance is the number of moves it would take to get from a location to another 
 
 *Fill it with nothing but crew, you'll do fine. Who doesn't love a party ship?*
 
-VERSION 0.2
+# VERSION 0.2
 ---
 ## Game Components
 The following components, per player, are needed to play Blue Shift
@@ -284,7 +284,7 @@ Various tokens required for play, all included with the base set. These include:
 #### Prevention Effects
 
 ---
-VERSION 0.1 (OUTDATED)
+# VERSION 0.1 (OUTDATED)
 ---
 ### Table of Contents:  
 ####[Deck Building](# deck-building)  
