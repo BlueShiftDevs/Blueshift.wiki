@@ -83,16 +83,17 @@ Unused action tokens should remain where they are; they will be used in the main
 The deployment phase is when players build their forces. Players will take turns placing assets on locations, recruiting new crew to their capital ships, and augmenting their capital ships with powerful upgrades.  
 
 ##### Alternate deployments  
-Starting with the first player, each player takes turns deploying cards. To deploy a card, a player must first pay the card’s resource cost and all additional costs, if any. The player must also fulfill all play conditions on the event, if any. Once all these requirements are met, the player deploys the card to a valid destination, placing the card on top of the destination card. All deploy triggers on the card resolve, if any. Play then passes to the other player.
+Starting with the first player, each player takes turns deploying cards. To deploy a card, a player must first pay the card’s resource cost and all additional costs, if any. The player must also fulfill all play conditions on the event, if any. Once all these requirements are met, the player deploys the card to a valid destination, placing the card under the target in a way the text is still visible. Assets go below locations. Crew go below capital ships while upgrades go above capital ships. All deploy triggers on the card resolve, if any. Play then passes to the other player.
 If a player does not wish to deploy, or cannot deploy (typically because the player has no cards remaining in hand or cannot afford to deploy), he must pass. Once a player passes, the other player may deploy as many cards as they wish, in order, until they must pass as well. Once both players have passed, the deployment phase ends.  
 
 #### Maintenance Phase  
 * Recurring effects resolve
 * Cycle triggers resolve
 * Bring offline cards online
-* Draw cards and reform decks
 * Discard down to max hand size
+* Draw cards and reform decks
 * Reset strategies  
+
 The maintenance phase is when players will reap the benefits of any cycle triggers they control, as well as refill their hands and reset their strategy decks. It is also the last phase of the cycle, signaling a new cycle upon its completion.  
 
 ##### Recurring effects resolve
@@ -104,12 +105,12 @@ Many cards feature “Cycle” triggers. These effects resolve now, according to
 ##### Bring offline cards online  
 Some effects in the game may cause cards to be “brought offline.” Offline cards are turned sideways to indicate their offline state, and the textboxes of offline cards are treated as blank. At this step, all offline cards belonging to both players are now brought online, and turned back to their normal orientations.  
 
+##### Discard down to max hand size  
+Each player must discard cards until they have cards in their hands equal to their hand size. The default is five, but fleet IDs or capital ships may change this. If a player had fewer cards in hand than their hand size, they do not discard.
+
 ##### Draw cards and reform decks  
 Each player draws two cards from their fleet deck and places them in their hand. Each player then draws additional cards equal to the number of remaining action tokens they have, if any, and returns all action tokens to the pool.
-If at any time a player has no cards remaining in their fleet deck, they should shuffle their discard pile and place it face down; it is now the fleet deck and the discard pile is empty. This commonly happens during the maintenance phase but can happen at any point during the game when a player draws cards.  
-
-##### Discard down to max hand size  
-Each player must discard cards until they have cards in their hands equal to their hand size (printed on their fleet ID card). If a player had fewer cards in hand than their hand size, they do not discard.  
+If at any time a player has no cards remaining in their fleet deck, they should shuffle their discard pile and place it face down; it is now the fleet deck and the discard pile is empty. This commonly happens during the maintenance phase but can happen at any point during the game when a player draws cards.    
 
 ##### Reset strategies  
 If a player has strategy cards in their strategy discard pile greater than or equal to their strategy reset value (printed on their fleet ID card), they place their strategy discard pile on top of their strategy deck. The discarded strategies are now available for play again, as normal.  
