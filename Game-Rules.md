@@ -11,23 +11,29 @@
   - [Maintenance Phase](#maintenance-phase)
 
 - [Actions](#actions)
-    - [Activate](#activate)
-    - [Exploit](#exploit)
-    - [Maneuver](#Maneuver)
+  - [Activate](#activate)
+  - [Exploit](#exploit)
+  - [Maneuver](#Maneuver)
 
 - [Effects](#effects)
-    - [Effect Varieties](#effect-varieties)
-    - [Priority](#priority)
-    - [Costs](#costs)
-    - [Resolution](#resolution)
+  - [Effect Varieties](#effect-varieties)
+  - [Priority](#priority)
+  - [Costs](#costs)
+  - [Resolution](#resolution)
 
 [Cards and Card Types](#cards-and-card-types)  
-  - [Assets](#assets)
-  - [Events](#events)
-  - [Upgrades](#upgrades)
-  - [Crew](#crew)
+- [Assets](#assets)
+- [Events](#events)
+- [Upgrades](#upgrades)
+- [Crew](#crew)
 
 [Miscellaneous Rules and Keywords](#miscellaneous-rules-and-keywords)  
+- [Attacks, Targeting, Damage and Hull](#attacks-targeting-damage-and-hull)
+- [Destroy and Kill](#destroy-and-kill)
+- [Ammo and Armor](#ammo-and-armor)
+- [Cargo and Trade](#cargo-and-trade)
+- [Move and Distance](#move-and-distance)
+
 [Deck Building](#deck-building)  
 
 ## Overview  
