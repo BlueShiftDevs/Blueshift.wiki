@@ -36,7 +36,7 @@
 
 These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 
-# Icons
+# Icons / Glyphs / Keywords
 
 * Activate (action)
 * Exploit (action)
@@ -44,17 +44,18 @@ These are gonna look funny... [Full album here](http://imgur.com/gallery/fRbk5)
 * Burn
 * Burn marker
 * Burn pips
-* Resource
-* Energy
-* Hull
+* Resource (some sort of dollar symbol? a 3D cube at an angle?)
+* Energy (hollow lightning bolt)
+* Hull (health tracker on bottom of card)
 * Control
 * Reactor
-* Unique?
-* One per?
-* Cycle
-* Trigger
+* Unique? (probably not needed)
+* One per? (probably not needed)
+* Cycle (arrow loop clockwise)
+* Trigger (arrow pointing right)
 * Exploit (stat)
-* Depleted
+* Deplete (keyword)
+* Factions
 
 # Location
 <img src="http://i.imgur.com/7UtqnvI.png" height="400">  
