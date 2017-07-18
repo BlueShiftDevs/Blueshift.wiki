@@ -60,7 +60,7 @@ Damage template:
 *[Flagship]*  
 *[CONTROL 1][HULL 10]*  
 >[CYCLE (ENERGY 2|2|1)]  
->[COMBAT (INTERCEPT) %2: [DMG] dealt by this ability gains [DMG (P)]. Upgrade abilities only. ]
+>[COMBAT (INTERCEPT) %2: [DMG] dealt by this ability gains [DMG (P)]. Upgrade abilities only.]
 
 #### **Blue Ship**  
 *[Flagship]*  
@@ -84,6 +84,12 @@ Damage template:
 *[M][$3]* 
 >[UP (REACTION FORCED) [AMMO 2]]  
 >[COMBAT AMMO(1): [1 DMG U]]  
+
+#### **Interceptor Rockets**
+*[Upgrade][Weapon - Ballistic][DWN]*  
+*[M][$2]* 
+>[UP (REACTION FORCED) [AMMO 2]]  
+>[COMBAT (INTERCEPT ENEMY) AMMO(1): [1 DMG P]]  
 
 #### **Rail Cannon**
 *[Upgrade][Weapon - Ballistic][DWN]*  
