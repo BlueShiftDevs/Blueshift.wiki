@@ -60,7 +60,7 @@ Damage template:
 *[Flagship]*  
 *[CONTROL 1][HULL 10]*  
 >[CYCLE (ENERGY 2|2|1)]  
->[COMBAT (REACTION) %2: [DMG] dealt by this ability is [DMG (P)]. Upgrade abilities only. ]
+>[COMBAT (INTERCEPT) %2: [DMG] dealt by this ability gains [DMG (P)]. Upgrade abilities only. ]
 
 #### **Blue Ship**  
 *[Flagship]*  
