@@ -1,4 +1,4 @@
-##Outstanding questions
+## Outstanding questions
 * New phase order: Strategy -> Orders -> Deployment -> Combat -> Maintenance
   * Combat as a main phase would only allow one combat per player per cycle? Choose a location and go?
   * Should combat be before or after deployment?
@@ -8,11 +8,24 @@
   * Should combat be a subphase of the Orders phase, started by spending an action?
     * Subphases can be complicated, increases mental burden
     * Harder to balance; makes for weird, swingy places in the game where a player might have a lot of activates and no way to use them, or a player can get attacked multiple times with no ability to defend
+  * Should passing in combat be the same as retreating? Probably not, just treat passing like normal with the option to retreat
 
-##New Maneuver order rules
+## Renames
+* Actions are now Orders
+* The Action phase is now the Order phase
+* Capital Ships are now Flagships
+
+## Burn and First Player marker
+* Burn is removed from all cards
+* There is a First Player marker
+* At the start of the game, the first player is determined by one player calling a side and the other flipping the marker
+* The winner of the toss takes the marker and is the first player for the first cycle
+* At the end of the maintenance phase, the first player marker is given to the other player
+
+## New Maneuver order rules
 * The Maneuver order now reads: "Choose a location. You may move your capital ship and any mobile assets you control at the chosen location to an adjacent location. For each asset moved, you must pay $1."
 
-##Combat phase
+## Combat phase
 * Exists between the Deployment phase and the Maintenance phase
 * Starting with the first player, the active player selects a location and initiates combat there
 * Each player only gets to choose one location to initiate combat at, and may pass their opportunity
@@ -20,10 +33,80 @@
 * Available actions are:
   * Power up (flip over) a card you control at the location, paying all costs
   * Transfer power from any one upgrade you control to any other upgrade you control
-  * Resolve one Combat ability you control, paying all costs
-  * Retreat, giving one VP to your opponent and ending combat
-* After combat actions are over, remove all energy from cards that cannot store energy, or are over capacity
+  * Resolve one Combat ability you control, paying all costs (energy costs may only be paid with energy on the card with the ability)
+  * Retreat, giving one VP to your opponent and ending combat (the player who retreats 'loses' the combat, and the player who does not 'wins' the combat
+  * Pass. You may no longer take any action other than 'retreat' this combat.
+* After combat actions are over, remove all energy from cards that cannot store energy, and remove excess energy from cards that are over capacity
 * Once both players have had a chance to initiate and resolve combat and energy is removed, combat ends
 
-##Combat prototype cards
+## Asset, Upgrade and Crew changes
+* A new icon indicating whether to deploy a card powered up, powered down, or player choice is present
+* When a card is deployed powered up or is powered up during gameplay, the owning player must pay the card's cost
+* When a card is deployed powered up, the deploying player may move energy or resources to it if it can store them, up to capacity
+* When a card is deployed powered down, the player does not pay the card's cost
 
+## Combat prototype cards
+
+#### **TEMPLATE**  
+*[TYPE][SUBTYPES][DEPLOY (UP|DWN|BOTH)]*  
+*[ICONS][COST][CONTROL][HULL]*  
+>TEXT  
+>[PICT (REACTION|FORCED|ENEMY|INTERCEPT)(USES)(GENERATE/STORE) COST:EFFECT]  
+
+Damage template:  
+[(AMT) DMG (P|U)]  
+
+#### **Red Ship**  
+*[Flagship]*  
+*[CONTROL 1][HULL 10]*  
+>[CYCLE (ENERGY 2|2|1)]  
+>[COMBAT (REACTION) %2: [DMG] dealt by this ability is [DMG (P)]. Upgrade abilities only. ]
+
+#### **Blue Ship**  
+*[Flagship]*  
+*[CONTROL 1][HULL 10]*  
+>[CYCLE (ENERGY 1|3|1)]  
+>[COMBAT (1) [DWN] one upgrade on this: +%2]
+
+#### **Main Laser**  
+*[Upgrade][Weapon - Laser][DWN]*  
+*[A M][$3][HULL 2]*  
+>[COMBAT %2: [2 DMG]]   
+
+#### **Burst Laser**  
+*[Upgrade][Weapon - Laser][DWN]*  
+*[A M][$2][HULL 1]*  
+>[COMBAT %1: [1 DMG]]   
+>[COMBAT (REACTION) %2: [1 DMG]]   
+
+#### **Rocket Pod**
+*[Upgrade][Weapon - Ballistic][DWN]*  
+*[M][$3]* 
+>[UP (REACTION FORCED) [AMMO 2]]  
+>[COMBAT AMMO(1): [1 DMG U]]  
+
+#### **Rail Cannon**
+*[Upgrade][Weapon - Ballistic][DWN]*  
+*[E M][$2 %2]*   
+>[COMBAT $1, DWN: [3 DMG]]  
+
+#### **Charge Shield**  
+*[Upgrade][Shield][BOTH]*  
+*[E M][$1]*  
+>[ENERGY 4]  
+>[DMG (REACTION) %2: Prevent [2 DMG]]  
+
+#### **Flash Shield**  
+*[Upgrade][Shield][DWN]*  
+*[A E][$2]*  
+>[DMG (REACTION) %1: Prevent [1 DMG]]  
+>[DMG (REACTION) %1: Prevent [1 DMG]]  
+
+#### **Basic Armor**  
+*[Upgrade][Armor][UP]*  
+*[E][$1][HULL 3]*  
+
+#### **Basic Bulkhead**  
+*[Upgrade][Armor - Structural][UP]*  
+*[E][$3][HULL 2]*   
+>[ENERGY 3]
