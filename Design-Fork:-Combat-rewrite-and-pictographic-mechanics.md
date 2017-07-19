@@ -35,8 +35,8 @@
 * Each player only gets to choose one location to initiate combat at, and may pass their opportunity
 * Combat takes place over multiple actions, alternating between players
 * Available actions are:
-  * Power up (flip over) a card you control at the location, paying all costs
-  * Transfer power from any one upgrade you control to any other upgrade you control
+  * Bring online (flip over) a card you control at the location, paying all costs
+  * Transfer power from any one upgrade you control to any other upgrades you control
   * Resolve one Combat ability you control, paying all costs (energy costs may only be paid with energy on the card with the ability)
   * Retreat, giving one VP to your opponent and ending combat (the player who retreats 'loses' the combat, and the player who does not 'wins' the combat)
   * Pass. You may no longer take any action other than 'retreat' this combat. If both players pass, combat ends in a cease-fire, and no win/loss effects happen
@@ -52,7 +52,7 @@
 ## Combat prototype cards
 
 #### **TEMPLATE**  
-*[TYPE][SUBTYPES][DEPLOY (UP|DWN|BOTH)]*  
+*[TYPE][SUBTYPES][DEPLOY (ON|OFF|BOTH)]*  
 *[ICONS][COST][CONTROL][HULL]*  
 >TEXT  
 >[PICT (REACTION|FORCED|ENEMY|INTERCEPT)(USES)(GENERATE/STORE) COST:EFFECT]  
@@ -86,19 +86,19 @@ Damage template:
 #### **Rocket Pod**
 *[Upgrade][Weapon - Ballistic][OFF]*  
 *[M][$3]* 
->[UP (REACTION FORCED) [AMMO 2]]  
+>[ON (REACTION FORCED) [AMMO 2]]  
 >[COMBAT AMMO(1): [1 DMG U]]  
 
 #### **Interceptor Rockets**
 *[Upgrade][Weapon - Ballistic][OFF]*  
 *[M][$2]* 
->[UP (REACTION FORCED) [AMMO 2]]  
+>[ON (REACTION FORCED) [AMMO 2]]  
 >[COMBAT (INTERCEPT ENEMY) AMMO(1): [1 DMG P]]  
 
 #### **Rail Cannon**
 *[Upgrade][Weapon - Ballistic][OFF]*  
 *[E M][$2 %2]*   
->[COMBAT $1, DWN: [3 DMG]]  
+>[COMBAT $1, OFF: [3 DMG]]  
 
 #### **Charge Shield**  
 *[Upgrade][Shield][BOTH]*  
