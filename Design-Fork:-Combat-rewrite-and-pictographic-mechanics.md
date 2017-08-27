@@ -49,6 +49,27 @@
 * When a card is deployed online, the deploying player may move energy or resources to it if it can store them, up to capacity
 * When a card is deployed offline, the player does not pay the card's cost
 
+## Pictographs  
+Pictographs are composed of a number of symbols that give them meaning:
+* Main Symbol: Crossed swords, damage, etc. A pictograph with only a main symbol is an action of that type. For instance, crossed swords denote a combat action, which may be used as an action during combat.
+* Resolution Modifier: There are two of these. The first looks like a shield wrapping the bottom of the main symbol. It denotes an *interrupt* effect. These effects resolve *before* any action of the same main symbol, in player priority. The second modifier looks like a horizontal circle with an orbiting arrow wrapping the bottom of the main symbol. This denotes a *reaction* effect. These effects resolve *after* any action of the same main symbol, in player priority. NOTE: Interrupts and reactions are only triggered by your own actions, unless modified.
+* Resolution Attribute Modifiers: These appear to the bottom left or right of a resolution modifier. The first appears to the left and looks like a skull. This denotes that the effect it is attached to triggers from *enemy* actions of the same main symbol, instead of yours. The second appears to the right and looks like a lock. This denotes that the effect *must* be resolved; interrupts and reactions are normally optional.
+* Damage Modifiers: These appear to the bottom left or right of a damage symbol. The first appears to the left and looks like a shattered shield. This denotes that this damage is unblockable (cannot be canceled). The second appears to the right and looks like a crosshair. This denotes that this damage is precise (can be assigned to a target of the attacker's choice).
+* Cargo Modifier: This looks like a box around either the resource, energy, or ammo symbols. This denotes that this card has the capacity to hold the associated cube. When the cargo modifier is used as part of an effect resolution, it means that the player stores that many cubes of the appropriate type on the card. When it is not part of an effect resolution, it simply means the card can hold the cubes (they must arrive on the card by some other effect).  
+
+Reference list of the currently used main symbols:  
+* Circle with opposing arrows at 12 and 6: Cycle. This is an action triggered by the framework that takes place at the end of each cycle.
+* Crossed swords: Combat action. This is an action the controlling player can take as one of his actions during combat.
+* Explosion: Damage. If part of an effect, the resolving player passes that amount of damage to his opponent, who must assign it to cards he controls at the location the effect is resolving at. If the main symbol of a reaction or interrupt, the effect resolves when a player is assigning damage to his cards (including when the opponent chooses the target in the case of precise damage).
+* Dollar sign: Resources. If part of a cost to trigger an effect, the player must remove that many resource cubes from their resource bank to trigger the effect. If in a cargo modifier, the player places that many resource cubes on the card that owns the effect.
+* Energy bolt: Energy. If part of a cost to trigger an effect, the player must remove that many energy cubes from the card that owns the effect to trigger the effect. If in a cargo modifier, the player places that many energy cubes on the card that owns the effect.
+* Pair of bullets: Ammo. If part of a cost to trigger an effect, the player must remove that many ammo cubes from the card that owns the effect to trigger the effect. If in a cargo modifier, the player places that many ammo cubes on the card that owns the effect.
+* Up arrow: Online. If in the upper right of a card, it means this card must be paid for immediately and deployed face up. When the main symbol of an interrupt/reaction, resolve these effects in response to the card that owns them being brought online.
+* Down arrow: Offline. If in the upper right of a card, it means this card must be deployed face down. When the main symbol of an interrupt, resolve these effects in response to the card that owns them being brought offline.
+* Bi-directional arrow: Online or Offline. Used in the upper right of a card to denote that it is the deploying player's choice whether to deploy the card online or offline.
+* Curved, right-pointing arrow: Power down. To resolve this symbol as part of an effect cost, turn the card owning the symbol sideways after resolving the effect. It is now powered down and its effects are unusable. If this symbol is part of an effect resolution, power down the targeted card immediately (instead of at the end of the effect).
+
+
 ## Combat prototype cards
 
 #### **TEMPLATE**  
@@ -98,19 +119,19 @@ Damage template:
 #### **Rail Cannon**
 *[Upgrade][Weapon - Ballistic][OFF]*  
 *[E M][$2 %2]*   
->[COMBAT $1, OFF: [3 DMG]]  
+>[COMBAT $1, POWERDOWN: [3 DMG]]  
 
 #### **Charge Shield**  
 *[Upgrade][Shield][BOTH]*  
 *[E M][$1]*  
 >[ENERGY 4]  
->[DMG (REACTION) %2: Prevent [2 DMG]]  
+>[DMG (INTERRUPT) %2: Prevent [2 DMG]]  
 
 #### **Flash Shield**  
 *[Upgrade][Shield][OFF]*  
 *[A E][$2]*  
->[DMG (REACTION) %1: Prevent [1 DMG]]  
->[DMG (REACTION) %1: Prevent [1 DMG]]  
+>[DMG (INTERRUPT) %1: Prevent [1 DMG]]  
+>[DMG (INTERRUPT) %1: Prevent [1 DMG]]  
 
 #### **Basic Armor**  
 *[Upgrade][Armor][ON]*  
