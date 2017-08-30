@@ -57,6 +57,44 @@ Damage template:
 *[E][0][3 Exploits]*  
 >[EXPLOIT] $%: +$$$$ 
 
+#### Palladium Vein  
+*[Asset][Discovery]*  
+*[A E][1][5 Exploits]*  
+>[EXPLOIT]: +$$ 
+
+#### Signs of Life  
+*[Asset][Discovery]*  
+*[E][1][3 Exploits]*  
+>[EXPLOIT] $: DRAW 2. 
+>[DEPLETE (REACTION)] Add 1 card from your discard to your hand.  
+
+#### Cruiser  
+*[Asset][Ship][DEPLOY (BOTH)]*  
+*[A E M][5][1 CONTROL][3 HULL][MOBILE]*  
+>[COMBAT] POWERDOWN: DMG(1|U) DMG(1)
+>[DAMAGE (INTERRUPT)] %: CANCEL(DMG)  
+
+#### Mineral Miner  
+*[Asset][Ship][DEPLOY (BOTH)]*  
+*[A E][2][1 CONTROL][2 HULL][MOBILE]*  
+>[EXPLOIT (REACTION)] +$.  
+>[CYCLE (REACTION)] If this location is not [DEPLETED], +$.
+
+#### Atmo Scraper  
+*[Asset][Ship][DEPLOY (BOTH)]*  
+*[E M][1][0 CONTROL][3 HULL][MOBILE]*  
+>[EXPLOIT (REACTION)] +%.  
+
+#### Missile Frigate  
+*[Asset][Ship][DEPLOY (BOTH)]*  
+*[A][3][1 CONTROL][2 HULL][MOBILE]*  
+>[COMBAT (REACTION)] POWERDOWN: DMG(1|P)  
+
+#### Light Frigate  
+*[Asset][Ship][DEPLOY (BOTH)]*  
+*[A M][2][1 CONTROL][2 HULL][MOBILE]*  
+>[COMBAT (REACTION)] POWERDOWN: DMG(1)  
+
 #### **GARBAGE TEMPLATE FOR GARBAGE GAME DESIGNERS**  
 *[TYPE][SUBTYPES][DEPLOY (ON|OFF|BOTH)]*  
 *[ICONS][COST][CONTROL][HULL]*  
