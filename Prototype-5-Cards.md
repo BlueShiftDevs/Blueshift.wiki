@@ -18,12 +18,13 @@
 3. Players mulligan their banks, starting with the first player.
 4. Players alternate playing cards, starting with the first player.
 5. Players score 1 Prestige for each location they control, starting with the first player.
-6. The first player token changes hands, and the next cycle begins.
+6. Cycle effects resolve.
+7. The first player token changes hands, and the next cycle begins.
 
 ### Game End and Prestige
 * The game ends immediately when one player achieves 15 prestige, or when a player has no presence at any location.
 * Players have prestige equal to any earned prestige as well as all prestige on all cards they control. 
-* When a player destroys an opponent's card and that card has a prestige value, that player earns prestige equal to that card's prestige value. **MATT, DO WE PLACE THE PRESTIGE ON THE SHIP THAT DID THE DEED?**
+* When a player destroys an opponent's card and that card has a prestige value, that player chooses a ship they control at that location. That player places prestige equal to the destroyed card's prestige value on the chosen ship. 
 * At the end of each cycle, players earn prestige for each location they control.
 * Crew cards often have effects that allow players to place prestige on them.
 
@@ -113,28 +114,28 @@ Each player's ship deck must include exactly three unique ships.
 [Hull][Crew Slots][Upgrade Slots][Prestige]  
 
 **F-500L "Homewrecker"**  
-[10]   
+[9]   
 *Light Frigate*  
 > [Energy 3]  
 > A (-%%): Deal 1x2 DMG.   
 
-[8 Hull][1 Crew][2 Upgrades][1 Prestige]  
+[7 Hull][1 Crew][2 Upgrades][1 Prestige]  
 
 **C-250H "Vagabond"**  
 [7]   
 *Heavy Corvette*  
 > [Energy 2]  
-> On Explore -> +$%   
+> When this explores a location, +$%   
 
-[8 Hull][1 Crew][2 Upgrades][1 Prestige]  
+[6 Hull][1 Crew][2 Upgrades][1 Prestige]  
 
 **B-690 "Berserker"**  
-[12]   
+[11]   
 *Battleship*  
 > [Energy 6]  
 > A (-%%%): Deal 2 DMG.   
 
-[10 Hull][2 Crew][3 Upgrades][2 Prestige]  
+[8 Hull][2 Crew][3 Upgrades][2 Prestige]  
 
 
 ### Location Cards
@@ -159,7 +160,7 @@ Each player's ship deck must include exactly three unique ships.
 > E (-%): +$$ per your I
 
 **Shattered Minerals**  
-[0/0][SMALL]  
+[-/-][SMALL]  
 *Field*  
 > E: +$$
 
@@ -178,9 +179,89 @@ Each player's ship deck must include exactly three unique ships.
 *Gas Giant*  
 > E (-%, Control): +%%%%.
 
-**Superstorm Eye**
+**Anticyclonic Superstorm**
 [4/8][LARGE]  
 *Gas Giant*  
-> E (Control): +% per your I.
+> E: +%%, If you Control this, +%.
+
+**Lucrative Ring System**
+[6/10][LARGE]  
+*Ringed Giant*  
+> E: +%%.  
+> E (%%): +$ per your I.  
+
+**Telltale Signatures**
+[-/-][ANOMALY]  
+*Radiation Anomaly*  
+> E ($%%): Place $ on this.
+> E (remove $$$): A ship here earns 1 P.  
+
+**Plasma Storm**
+[3/3][ANOMALY]  
+*Energy Anomaly*  
+> E (Control): A ship here earns 1 P.
+> Cycle: Destroy all I here.  
 
 ### Fleet Cards
+These cards make up the fleet deck, and include crew, events and upgrades. A player can include up to two copies of a given event or upgrade card, and 1 copy of a given crew card. Crew cards are also unique (only one crew with the same name can be in play in a single player's play area - for when there are different titled versions of a crew).
+
+#### Crew Cards
+
+**Card Name "Title"**  
+[Resource Cost][Action Bar][Prestige max]  
+*Crew: Card Subtypes (Dev Tags)*  
+> Text Box
+
+**Admiral Olar Magnusson "Dark Star"**  
+[5][A M][4]  
+*Crew: Military*  
+> Weapons cost $ less to install on this ship.  
+> When you destroy a ship, +2 P.
+
+**Dr. Lexi Condos "Fearless Researcher"**  
+[3][E E][2]  
+*Crew: Civilian*  
+> When you earn P from an anomaly, +1 P.
+
+**Baron Magnus "The Oligarchist"**  
+[2][C C][3][1 Control]  
+*Crew: Noble*  
+> When the last enemy I is destroyed, +1 P.  
+> When your last I is destroyed, -1 P.
+
+**Susie Orbit "Intergalactic Reporter"**  
+[4][E M][4]  
+*Crew: Civilian*  
+> When you explore, -$$ - +1 P.  
+
+#### Event Cards
+**Card Name**  
+[Resource Cost][Action Bar]  
+*Event: Card Subtypes (Dev Tags)*  
+> Text Box
+
+**Rapid Repairs**  
+[1][C]  
+*Event*  
+> Spend up to %%% - for each % spent, repair 2.
+
+**QE-guided Spacefold**  
+[3][M M]  
+*Event*  
+> Choose two ships you control - swap their tokens. 
+
+**Disrupt Logistics**  
+[2][A]  
+*Event*  
+> Play only if you destroyed at least two I this cycle.  
+> Your opponent discards two cards at random. 
+
+**Hasty Installation**  
+[0][C]  
+*Event*  
+> Install an Upgrade, reducing the cost by $$$$. 
+
+**Coordinated Fracking**  
+[2][E]  
+*Event*  
+> Choose a planet you control - for each I there, E.    
