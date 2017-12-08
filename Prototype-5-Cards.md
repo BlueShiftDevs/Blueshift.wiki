@@ -104,21 +104,21 @@ Each player's starting deck is built from ten of these (max 4 per card)
 ### Ship Cards
 Each player's ship deck must include exactly three unique ships.
 
-**Card Name "Title"**  
+**Ship Name "Title"**  
 [Resource Cost]   
 *Ship Class (Dev Tags)*  
 > [Energy Slots]  
 > Ability  
 
-[Hull][Crew Slots][Upgrade Slots]  
+[Hull][Crew Slots][Upgrade Slots][Prestige]  
 
-**F-500L "Barnstormer"**  
+**F-500L "Homewrecker"**  
 [10]   
 *Light Frigate*  
 > [Energy 3]  
-> A (%%): Deal 1 DMG twice to Infrastructure.   
+> A (-%%): Deal 1x2 DMG.   
 
-[8 Hull][1 Crew][2 Upgrades]  
+[8 Hull][1 Crew][2 Upgrades][1 Prestige]  
 
 **C-250H "Vagabond"**  
 [7]   
@@ -126,17 +126,61 @@ Each player's ship deck must include exactly three unique ships.
 > [Energy 2]  
 > On Explore -> +$%   
 
-[8 Hull][1 Crew][2 Upgrades]  
+[8 Hull][1 Crew][2 Upgrades][1 Prestige]  
 
 **B-690 "Berserker"**  
 [12]   
 *Battleship*  
-> [Energy 4]  
-> A (%%%): Deal 2 DMG.   
+> [Energy 6]  
+> A (-%%%): Deal 2 DMG.   
 
-[10 Hull][2 Crew][3 Upgrades]  
+[10 Hull][2 Crew][3 Upgrades][2 Prestige]  
 
 
 ### Location Cards
+* SMALL: High threshold, low total, +$$
+* MEDIUM: Low threshold, medium total, +$%
+* LARGE: Medium threshold, high total, +%%
+* ANOMALY: weird rules, +prestige
+
+**Location Name**  
+[Infrastructure Threshold/Total][Scanner Size]  
+*Location Subtypes*  
+> Text Box
+
+**Palladium-rich Satellites**  
+[3/3][SMALL]  
+*Asteroid Cluster*  
+> E: +$ per your I
+
+**Protoplanet Core**  
+[2/2][SMALL]  
+*Asteroid*  
+> E (-%): +$$ per your I
+
+**Shattered Minerals**  
+[0/0][SMALL]  
+*Field*  
+> E: +$$
+
+**Blasted Regolith**  
+[3/6][MEDIUM]  
+*Moon*  
+> E (-I): +$$%%
+
+**Retrograde Terrarium**  
+[2/5][MEDIUM]  
+*Jungle Planet*  
+> E: +$% and draw 1.
+
+**Deuterium Ocean**  
+[5/8][LARGE]  
+*Gas Giant*  
+> E (-%, Control): +%%%%.
+
+**Superstorm Eye**
+[4/8][LARGE]  
+*Gas Giant*  
+> E (Control): +% per your I.
 
 ### Fleet Cards
