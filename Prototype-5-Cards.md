@@ -179,24 +179,24 @@ Each player's ship deck must include exactly three unique ships.
 *Gas Giant*  
 > E (-%, Control): +%%%%.
 
-**Anticyclonic Superstorm**
+**Anticyclonic Superstorm**  
 [4/8][LARGE]  
 *Gas Giant*  
 > E: +%%, If you Control this, +%.
 
-**Lucrative Ring System**
+**Lucrative Ring System**  
 [6/10][LARGE]  
 *Ringed Giant*  
 > E: +%%.  
 > E (%%): +$ per your I.  
 
-**Telltale Signatures**
+**Telltale Signatures**  
 [-/-][ANOMALY]  
 *Radiation Anomaly*  
 > E ($%%): Place $ on this.
 > E (remove $$$): A ship here earns 1 P.  
 
-**Plasma Storm**
+**Plasma Storm**  
 [3/3][ANOMALY]  
 *Energy Anomaly*  
 > E (Control): A ship here earns 1 P.
