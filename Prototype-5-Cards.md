@@ -72,3 +72,71 @@ If the damage source is another player (called the attacker), the attacker and t
 * Players cannot spend resources or energy they do not control.
 
 ## Cards
+### Template  
+**Card Name**  
+[Resource Cost][Action Bar]  
+*Card Type: Card Subtypes (Dev Tags)*  
+> Text Box
+
+### Basic Cards
+Each player's starting deck is built from ten of these (max 4 per card)
+
+**Salvage**  
+[0][E]  
+*Event: Basic*  
+> +$
+
+**Refuel**  
+[0][A]  
+*Event: Basic*  
+> +%
+
+**Reuse**  
+[0][C]  
+*Event: Basic*  
+> +$
+
+**Survey**  
+[0][M]  
+*Event: Basic*  
+> +%
+
+### Ship Cards
+Each player's ship deck must include exactly three unique ships.
+
+**Card Name "Title"**  
+[Resource Cost]   
+*Ship Class (Dev Tags)*  
+> [Energy Slots]  
+> Ability  
+
+[Hull][Crew Slots][Upgrade Slots]  
+
+**F-500L "Barnstormer"**  
+[10]   
+*Light Frigate*  
+> [Energy 3]  
+> A (%%): Deal 1 DMG twice to Infrastructure.   
+
+[8 Hull][1 Crew][2 Upgrades]  
+
+**C-250H "Vagabond"**  
+[7]   
+*Heavy Corvette*  
+> [Energy 2]  
+> On Explore -> +$%   
+
+[8 Hull][1 Crew][2 Upgrades]  
+
+**B-690 "Berserker"**  
+[12]   
+*Battleship*  
+> [Energy 4]  
+> A (%): Deal 2 DMG.   
+
+[10 Hull][2 Crew][3 Upgrades]  
+
+
+### Location Cards
+
+### Fleet Cards
