@@ -132,7 +132,7 @@ Each player's ship deck must include exactly three unique ships.
 [12]   
 *Battleship*  
 > [Energy 4]  
-> A (%): Deal 2 DMG.   
+> A (%%%): Deal 2 DMG.   
 
 [10 Hull][2 Crew][3 Upgrades]  
 
