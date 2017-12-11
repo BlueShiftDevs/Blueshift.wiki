@@ -213,24 +213,24 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Text Box
 
 **Admiral Olar Magnusson "Dark Star"**  
-[5][A M][4]  
+[5][A M][4 Prestige]  
 *Crew: Military*  
 > Weapons cost $ less to install on this ship.  
 > When you destroy a ship, +2 P.
 
 **Dr. Lexi Condos "Fearless Researcher"**  
-[3][E E][2]  
+[3][E E][2 Prestige]  
 *Crew: Civilian*  
 > When you earn P from an anomaly, +1 P.
 
 **Baron Magnus "The Oligarchist"**  
-[2][C C][3][1 Control]  
+[2][C C][3 Prestige][1 Control]  
 *Crew: Noble*  
 > When the last enemy I is destroyed, +1 P.  
 > When your last I is destroyed, -1 P.
 
 **Susie Orbit "Intergalactic Reporter"**  
-[4][E M][4]  
+[4][E M][4 Prestige]  
 *Crew: Civilian*  
 > When you explore, -$$ - +1 P.  
 
@@ -269,7 +269,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 **Into the Void**  
 [3][*]  
 *Event*  
-> Banish a card in your hand or discard - draw 1.    
+> Eject a card in your hand or discard - draw 1.    
 
 **Galactic Designs**  
 [2][*]  
@@ -280,10 +280,94 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 [0][E]  
 *Event*  
 > Choose one:  
-> * Banish a card in your bank - search the top 5 cards of your fleet deck for a Crew and add it to your bank.    
-> * Banish a card in your hand - search your discard for a Crew and add it to your hand.    
+> * Eject a card in your bank - search the top 5 cards of your fleet deck for a Crew and add it to your bank.    
+> * Eject a card in your hand - search your discard for a Crew and add it to your hand.    
 
 **Barrage**  
-[5][A]  
+[1][A]  
 *Event*  
 > Play only if you have at least 3 cards in hand. Discard your hand - A A A. Use these A only on weapon abilities.    
+
+**Repurpose**  
+[0][E]  
+*Event*  
+> Destroy an upgrade you control - +$$$.    
+
+#### Upgrade Cards
+**Card Name**  
+[Resource Cost][Action Bar][Hull?][Control?]  
+*Upgrade: Card Subtypes (Dev Tags)*  
+> Text Box
+
+**Photon Lance**  
+[3][C][2 Hull]  
+*Upgrade: Primary Energy Weapon*  
+> A (-%%): Deal 2 DMG, then OFF this.
+
+**Laser Array**  
+[2][A C][3 Hull]  
+*Upgrade: Primary Energy Weapon*  
+> A (-%): Deal 1 DMG.
+
+**Swarmer Rockets**  
+[6][M][1 Hull]  
+*Upgrade: Primary Kinetic Weapon*  
+> A (-X[AMMO]): Deal 1 DMG X times.  
+> When installed, place 6 [AMMO] on this.
+
+**EMP Blaster**  
+[4][E M][2 Hull]  
+*Upgrade: Primary Energy Weapon*  
+> A (%%%): Choose an energy or shield upgrade - OFF it, then OFF this.  
+
+**Ambient Hardlight Projector**  
+[1][A]  
+*Upgrade: Shield*  
+> A (%%%): ON this.  
+> While this is ON, this ship gains 1 Armor.  
+> CYCLE -> OFF this.
+
+**Tesselation Field**  
+[3][A C]  
+*Upgrade: Shield*  
+> A (%): ON this.  
+> While this is ON, prevent up to 3 DMG - OFF this.
+
+**Reinforced Bulkhead**  
+[2][E][Hull 3]  
+*Upgrade: Armor*   
+
+**Energized Plating**  
+[3][A C][Hull 2]  
+*Upgrade: Armor*  
+> While this ship has any %, it has 1 Armor against energy weapons.
+
+**CFP Reactor**  
+[2][M]  
+*Upgrade: Reactor*  
+> [ENERGY 3]
+
+**ZPE Exciter**  
+[5][A E]  
+*Upgrade: Reactor*  
+> [ENERGY 6]
+
+**VI Nav Unit**  
+[1][M]  
+*Upgrade: Computer*  
+> Before you maneuver this ship, you may look at one adjacent unexplored location.
+
+**Density Probe**  
+[3][C]  
+*Upgrade: Scanner*  
+> When you gain any $ from E, +$.
+
+**War Room**  
+[2][E]  
+*Upgrade: Compartment*  
+> When you mulligan your bank, draw 1 additional fleet card and add it to your bank - place one card in your bank on the bottom of your fleet deck.
+
+**Recycler**  
+[4][E M]  
+*Upgrade: Compartment*  
+> When you draw up your hand, discard up to two cards - draw that many cards.
