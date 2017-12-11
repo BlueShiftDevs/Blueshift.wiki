@@ -256,7 +256,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Play only if you destroyed at least two I this cycle.  
 > Your opponent discards two cards at random. 
 
-**Hasty Installation**  
+**Subsidized Installation**  
 [0][C]  
 *Event*  
 > Install an Upgrade, reducing the cost by $$$$. 
@@ -265,3 +265,20 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 [2][E]  
 *Event*  
 > Choose a planet you control - for each I there, E.    
+
+**Into the Void**  
+[3][*]  
+*Event*  
+> Banish a card in your hand or discard - draw 1.    
+
+**Galactic Designs**  
+[2][*]  
+*Event*  
+> Draw 1.    
+
+**Headhunting**  
+[0][E]  
+*Event*  
+> Choose one:  
+> * Banish a card in your bank - search the top 5 cards of your fleet deck for a Crew and add it to your bank.    
+> * Banish a card in your hand - search your discard for a Crew and add it to your hand.    
