@@ -282,3 +282,8 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Choose one:  
 > * Banish a card in your bank - search the top 5 cards of your fleet deck for a Crew and add it to your bank.    
 > * Banish a card in your hand - search your discard for a Crew and add it to your hand.    
+
+**Barrage**  
+[5][A]  
+*Event*  
+> Play only if you have at least 3 cards in hand. Discard your hand - A A A. Use these A only on weapon abilities.    
