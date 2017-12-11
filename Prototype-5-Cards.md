@@ -129,6 +129,14 @@ Each player's ship deck must include exactly three unique ships.
 
 [6 Hull][1 Crew][2 Upgrades][1 Prestige]  
 
+**"Star Canary"**  
+[8]   
+*Heavy Corvette*  
+> [Energy 4]  
+> When E here, (-%) - +$.     
+
+[6 Hull][3 Crew][1 Upgrades][2 Prestige][1 Infrastructure]  
+
 **B-690 "Berserker"**  
 [11]   
 *Battleship*  
