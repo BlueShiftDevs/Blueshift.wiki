@@ -21,7 +21,7 @@
 6. Cycle effects resolve.
 7. The first player token changes hands, and the next cycle begins.
 
-### Game End and Prestige
+### Game End and ☆Prestige
 * The game ends immediately when one player achieves 15 prestige, or when a player has no presence at any location.
 * Players have prestige equal to any earned prestige as well as all prestige on all cards they control. 
 * When a player destroys an opponent's card and that card has a prestige value, that player chooses a ship they control at that location. That player places prestige equal to the destroyed card's prestige value on the chosen ship. 
@@ -221,24 +221,24 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Text Box
 
 **Admiral Olar Magnusson "Dark Star"**  
-[5][A M][4 Prestige]  
+[5][A M][4 ☆]  
 *Crew: Military*  
 > Weapons cost $ less to install on this ship.  
 > When you destroy a ship, +2☆.
 
 **Dr. Lexi Condos "Fearless Researcher"**  
-[3][E E][2 Prestige]  
+[3][E E][2 ☆]  
 *Crew: Civilian*  
 > When you earn ☆ from an anomaly, +☆.
 
 **Baron Magnus "The Oligarchist"**  
-[2][*][3 Prestige][1 Control]  
+[2][*][3 ☆][1 Control]  
 *Crew: Noble*  
 > When the last enemy I is destroyed, +☆.  
 > When your last I is destroyed, -☆.
 
 **Susie Orbit "Intergalactic Reporter"**  
-[4][* M][4 Prestige]  
+[4][* M][4 ☆]  
 *Crew: Civilian*  
 > When you explore, -$$ - +☆.  
 
