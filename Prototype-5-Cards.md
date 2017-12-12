@@ -232,13 +232,13 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > When you earn P from an anomaly, +1 P.
 
 **Baron Magnus "The Oligarchist"**  
-[2][C C][3 Prestige][1 Control]  
+[2][*][3 Prestige][1 Control]  
 *Crew: Noble*  
 > When the last enemy I is destroyed, +1 P.  
 > When your last I is destroyed, -1 P.
 
 **Susie Orbit "Intergalactic Reporter"**  
-[4][E M][4 Prestige]  
+[4][* M][4 Prestige]  
 *Crew: Civilian*  
 > When you explore, -$$ - +1 P.  
 
@@ -259,7 +259,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Choose two ships you control - swap their tokens. 
 
 **Disrupt Logistics**  
-[2][A]  
+[2][*]  
 *Event*  
 > Play only if you destroyed at least two I this cycle.  
 > Your opponent discards two cards at random. 
@@ -270,7 +270,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Install an Upgrade, reducing the cost by $$$$. 
 
 **Coordinated Fracking**  
-[2][E]  
+[3][E E]  
 *Event*  
 > Choose a planet you control - for each I there, E.    
 
@@ -308,7 +308,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Text Box
 
 **Photon Lance**  
-[3][C][2 Hull]  
+[3][A C][2 Hull]  
 *Upgrade: Primary Energy Weapon*  
 > A (-%%): Deal 2 DMG, then OFF this.
 
@@ -318,13 +318,13 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > A (-%): Deal 1 DMG.
 
 **Swarmer Rockets**  
-[6][M][1 Hull]  
+[6][A A M][1 Hull]  
 *Upgrade: Primary Kinetic Weapon*  
 > A (-X[AMMO]): Deal 1 DMG X times.  
 > When installed, place 6 [AMMO] on this.
 
 **EMP Blaster**  
-[4][E M][2 Hull]  
+[4][E *][2 Hull]  
 *Upgrade: Primary Energy Weapon*  
 > A (%%%): Choose an energy or shield upgrade - OFF it, then OFF this.  
 
@@ -335,28 +335,28 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > While this is ON, this ship gains 1 Armor.  
 > CYCLE -> OFF this.
 
-**Tesselation Field**  
+**Tessellation Field**  
 [3][A C]  
 *Upgrade: Shield*  
 > A (%): ON this.  
 > While this is ON, prevent up to 3 DMG - OFF this.
 
 **Reinforced Bulkhead**  
-[2][E][Hull 3]  
+[2][C][Hull 3]  
 *Upgrade: Armor*   
 
 **Energized Plating**  
-[3][A C][Hull 2]  
+[3][A M][Hull 2]  
 *Upgrade: Armor*  
 > While this ship has any %, it has 1 Armor against energy weapons.
 
 **CFP Reactor**  
-[2][M]  
+[2][M M]  
 *Upgrade: Reactor*  
 > [ENERGY 3]
 
 **ZPE Exciter**  
-[5][A E]  
+[5][A E M]  
 *Upgrade: Reactor*  
 > [ENERGY 6]
 
@@ -366,7 +366,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Before you maneuver this ship, you may look at one adjacent unexplored location.
 
 **Density Probe**  
-[3][C]  
+[3][E M]  
 *Upgrade: Scanner*  
 > When you gain any $ from E, +$.
 
@@ -376,6 +376,18 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > When you mulligan your bank, draw 1 additional fleet card and add it to your bank - place one card in your bank on the bottom of your fleet deck.
 
 **Recycler**  
-[4][E M]  
+[4][E *]  
 *Upgrade: Compartment*  
 > When you draw up your hand, discard up to two cards - draw that many cards.
+
+
+
+| $ Cost  | Actions |
+| ------------- | ------------- |
+| 0  | 1  |
+| 1  | 1  |
+| 2  | *  |
+| 3  | */2  |
+| 4  | 1*  |
+| 5  | 1*/3  |
+| 6  | 1*/3  |
