@@ -202,12 +202,12 @@ Each player's ship deck must include exactly three unique ships.
 [-/-][ANOMALY]  
 *Radiation Anomaly*  
 > E ($%%): Place $ on this.
-> E (remove $$$): A ship here earns 1 P.  
+> E (remove $$$): A ship here earns ☆.  
 
 **Plasma Storm**  
 [3/3][ANOMALY]  
 *Energy Anomaly*  
-> E (Control): A ship here earns 1 P.
+> E (Control): A ship here earns ☆.
 > Cycle: Destroy all I here.  
 
 ### Fleet Cards
@@ -224,23 +224,23 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 [5][A M][4 Prestige]  
 *Crew: Military*  
 > Weapons cost $ less to install on this ship.  
-> When you destroy a ship, +2 P.
+> When you destroy a ship, +2☆.
 
 **Dr. Lexi Condos "Fearless Researcher"**  
 [3][E E][2 Prestige]  
 *Crew: Civilian*  
-> When you earn P from an anomaly, +1 P.
+> When you earn ☆ from an anomaly, +☆.
 
 **Baron Magnus "The Oligarchist"**  
 [2][*][3 Prestige][1 Control]  
 *Crew: Noble*  
-> When the last enemy I is destroyed, +1 P.  
-> When your last I is destroyed, -1 P.
+> When the last enemy I is destroyed, +☆.  
+> When your last I is destroyed, -☆.
 
 **Susie Orbit "Intergalactic Reporter"**  
 [4][* M][4 Prestige]  
 *Crew: Civilian*  
-> When you explore, -$$ - +1 P.  
+> When you explore, -$$ - +☆.  
 
 #### Event Cards
 **Card Name**  
