@@ -282,7 +282,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 **Galactic Designs**  
 [2][*]  
 *Event*  
-> Draw 1.    
+> Draw 3.    
 
 **Headhunting**  
 [0][E]  
@@ -326,7 +326,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 **EMP Blaster**  
 [4][E *][2 Hull]  
 *Upgrade: Primary Energy Weapon*  
-> A (%%%): Choose an energy or shield upgrade - OFF it, then OFF this.  
+> A (-%%%): Choose a weapon or shield upgrade - OFF it, then OFF this.  
 
 **Ambient Hardlight Projector**  
 [1][A]  
