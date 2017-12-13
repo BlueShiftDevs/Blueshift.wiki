@@ -401,3 +401,11 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 | 4  | 1*  |
 | 5  | 1*/3  |
 | 6  | 1*/3  |
+
+### Possible revision to basic cards and icons
+* Basic cards are now just icons (0 cost events with one icon and empty text boxes)
+* Icons now mean the following:
+> A: ON a card or resolve an A ability  
+> C: Repair 1 or place an I  
+> E: +$ or resolve an E ability  
+> M: +% or maneuver
