@@ -18,9 +18,10 @@
 3. Players alternate placing locations, starting with the first player.
 4. Players choose one ship card each from their ship decks and place them in their ship areas face down simultaneously.
 5. Players reveal their starting ship cards simultaneously.
-6. Players place their remaining ship decks onto their bank decks simultaneously.
-7. Players shuffle their play decks and their bank decks simultaneously.
-8. Begin the first cycle and repeat until the game ends.
+6. Players place their starting ship tokens, starting with the first player.
+7. Players place their remaining ship decks onto their bank decks simultaneously.
+8. Players shuffle their play decks and their bank decks simultaneously.
+9. Begin the first cycle and repeat until the game ends.
 
 ### Cycle Structure
 1. Players draw up to their hand sizes simultaneously.
@@ -57,17 +58,16 @@
 * Maneuver: The player chooses one ship they control. The player chooses a location X orthogonal moves or less away from the location occupied by the target ship. If no value is listed, X is 1. The player moves the target ship's token to their side of the target location card. If the location is unexplored, the player explores it.
 
 ### Dealing and Receiving Damage
-* Normally, damage is assigned by the receiving player (the major exceptions being precision, targeted and area damage).
+* Normally, damage is assigned by the receiving player (the major exceptions being precision, targeted and area damage). For each source of damage, the receiving player picks a single applicable target to apply the damage to.
 * Damage can only be assigned to infrastructure and cards with hull at the location the damage is being dealt and controlled by the player receiving the damage.
-* While received in bulk, damage is assigned one point at a time.
 * If the receiver has the ability to Cancel damage, they may use it when applicable while assigning damage to prevent assigning the appropriate amount of damage.
-* If there are no valid targets left to assign damage to, the remainder of the damage is not resolved, and damage resolution ends.  
+* If damage is assigned to an infrastructure token, it is destroyed and discarded.
+* If damage is assigned to a card with hull strength and the total damage assigned to the card is ever equal to or exceeds the hull strength, the card is destroyed and discarded. If the card has a prestige value and the damage was dealt by a player, that player place prestige equal to the card's prestige value on a ship at that location.
+* After a target is destroyed, any extra damage dealt is not resolved and is considered not to be dealt.
 * Precision damage is applied by the attacker. The rules for resolving it are below.
 * Targeted damage is applied by the receiver according to its restrictions. Damage is targeted when it lists specific requirements for its targeting.
 * Area damage is applied by the receiver in any order of their choosing, but once each to all valid targets.  
-* If damage is assigned to an infrastructure token, it is destroyed and discarded.
-* If damage is assigned to a card with hull strength and the total damage assigned to the card is ever equal to or exceeds the hull strength, the card is destroyed and discarded. If the card has a prestige value and the damage was dealt by a player, that player receives prestige equal to the card's prestige value.
-  
+ 
 If the damage source is another player (called the attacker), the attacker and the receiving player (called the defender) take the following steps:  
 1. The attacker applies all precision damage, one point at a time, to targets of their choice.
 2. The defender applies all remaining damage as normal.
