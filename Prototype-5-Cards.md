@@ -51,7 +51,7 @@
 * Upgrades: The player chooses a ship they control with enough available upgrade slots to accommodate the upgrade card. The player may choose any number of existing upgrades on the target ship and discard them to make room for the new upgrade card. The player attaches the upgrade card to the target ship face up.
 
 ### Action Types
-* Activate: The player chooses one Activate effect on a card they control and can afford. The player pays all costs, and then resolves all text following the cost.
+* Activate: The player either ONs an OFF card they control, or chooses one Activate effect on a card they control and can afford; the player pays all costs, and then resolves all text following the cost.
 * Construct: The player chooses one location where they have presence and that has an open infrastructure slot. The player places one infrastructure token on their side of the target location card.
 * Exploit: The player chooses one Exploit effect on a location which they have presence and can afford. The player pays all costs, and the resolves all text following the cost.
 * Maneuver: The player chooses one ship they control. The player chooses a location X orthogonal moves or less away from the location occupied by the target ship. If no value is listed, X is 1. The player moves the target ship's token to their side of the target location card. If the location is unexplored, the player explores it.
@@ -341,14 +341,14 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 **Ambient Hardlight Projector**  
 [1][A]  
 *Upgrade: Shield*  
-> A (%%%): ON this.  
+> As an additional cost to ON this, -%%. 
 > While this is ON, this ship gains 1 Armor.  
 > CYCLE -> OFF this.
 
 **Tessellation Field**  
 [3][A C]  
 *Upgrade: Shield*  
-> A (%): ON this.  
+> As an additional cost to ON this, -%%%.  
 > While this is ON, prevent up to 3 DMG - OFF this.
 
 **Reinforced Bulkhead**  
