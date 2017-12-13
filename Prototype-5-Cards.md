@@ -1,5 +1,15 @@
 # Prototype 5 - Total overhaul
 
+## Cards
+[Basic Cards](#basic-cards)
+[Ship Cards](#ship-cards)
+[Location Cards](#location-cards)
+[Fleet Cards](#fleet-cards)
+[Crew Cards](#crew-cards)
+[Event Cards](#event-cards)
+[Upgrade Cards](#upgrade-cards)
+[Action Chart](#action-chart)
+
 ## Rules
 
 ### Game Start
@@ -380,7 +390,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 *Upgrade: Compartment*  
 > When you draw up your hand, discard up to two cards - draw that many cards.
 
-
+### Action Chart
 
 | $ Cost  | Actions |
 | ------------- | ------------- |
