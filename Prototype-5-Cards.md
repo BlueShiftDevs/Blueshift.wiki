@@ -282,7 +282,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 **Galactic Designs**  
 [2][*]  
 *Event*  
-> Draw 3.    
+> Draw 2.    
 
 **Headhunting**  
 [0][E]  
