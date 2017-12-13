@@ -1,13 +1,13 @@
 # Prototype 5 - Total overhaul
 
 ## Cards
-[Basic Cards](#basic-cards)
-[Ship Cards](#ship-cards)
-[Location Cards](#location-cards)
-[Fleet Cards](#fleet-cards)
-[Crew Cards](#crew-cards)
-[Event Cards](#event-cards)
-[Upgrade Cards](#upgrade-cards)
+[Basic Cards](#basic-cards)  
+[Ship Cards](#ship-cards)  
+[Location Cards](#location-cards)  
+[Fleet Cards](#fleet-cards)  
+[Crew Cards](#crew-cards)  
+[Event Cards](#event-cards)  
+[Upgrade Cards](#upgrade-cards)  
 [Action Chart](#action-chart)
 
 ## Rules
