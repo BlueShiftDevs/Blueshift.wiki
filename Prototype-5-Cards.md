@@ -211,13 +211,13 @@ Each player's ship deck must include exactly three unique ships.
 **Telltale Signatures**  
 [-/-][ANOMALY]  
 *Radiation Anomaly*  
-> [E] Pay $%% - place $ on this.
+> [E] Pay $%% - place $ on this.  
 > [E] Remove $$$ - a ship here gains ☆.  
 
 **Plasma Storm**  
 [3/3][ANOMALY]  
 *Energy Anomaly*  
-> [E] If you control this, a ship here gains ☆.
+> [E] If you control this, a ship here gains ☆.  
 > [Cycle] Destroy all I here.  
 
 ### Fleet Cards
