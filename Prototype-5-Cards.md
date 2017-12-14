@@ -95,22 +95,22 @@ Each player's starting deck is built from ten of these (max 4 per card)
 **Salvage**  
 [0][E]  
 *Event: Basic*  
-> +$
+> Gain $.
 
 **Refuel**  
 [0][A]  
 *Event: Basic*  
-> +%
+> Gain %.
 
 **Reuse**  
 [0][C]  
 *Event: Basic*  
-> +$
+> Gain $.
 
 **Survey**  
 [0][M]  
 *Event: Basic*  
-> +%
+> Gain %.
 
 ### Ship Cards
 Each player's ship deck must include exactly three unique ships.
@@ -127,7 +127,7 @@ Each player's ship deck must include exactly three unique ships.
 [9]   
 *Light Frigate*  
 > [Energy 3]  
-> A (-%%): Deal 1x2 DMG.   
+> [A] Pay %% - deal 1x2 DMG to I.   
 
 [7 Hull][1 Crew][2 Upgrades][1 Prestige]  
 
@@ -135,7 +135,7 @@ Each player's ship deck must include exactly three unique ships.
 [7]   
 *Heavy Corvette*  
 > [Energy 2]  
-> When this explores a location, +$%   
+> When this explores a location, gain $%.   
 
 [6 Hull][1 Crew][2 Upgrades][1 Prestige]  
 
@@ -143,7 +143,7 @@ Each player's ship deck must include exactly three unique ships.
 [8]   
 *Heavy Corvette*  
 > [Energy 4]  
-> When E here, (-%) - +$.     
+> When you E here, pay % - gain $.     
 
 [6 Hull][3 Crew][1 Upgrades][2 Prestige][1 Infrastructure]  
 
@@ -151,7 +151,7 @@ Each player's ship deck must include exactly three unique ships.
 [11]   
 *Battleship*  
 > [Energy 6]  
-> A (-%%%): Deal 2 DMG.   
+> [A] Pay %%% - deal 2 DMG.   
 
 [8 Hull][2 Crew][3 Upgrades][2 Prestige]  
 
@@ -170,55 +170,55 @@ Each player's ship deck must include exactly three unique ships.
 **Palladium-rich Satellites**  
 [3/3][SMALL]  
 *Asteroid Cluster*  
-> E: +$ per your I
+> [E] Gain $ per your I.
 
 **Protoplanet Core**  
 [2/2][SMALL]  
 *Asteroid*  
-> E (-%): +$$ per your I
+> [E] Pay % - gain $$ per your I.
 
 **Shattered Minerals**  
 [-/-][SMALL]  
 *Field*  
-> E: +$$
+> [E] Gain $$.
 
 **Blasted Regolith**  
 [3/6][MEDIUM]  
 *Moon*  
-> E (-I): +$$%%
+> [E] Destroy one I - gain $$%%.
 
 **Retrograde Terrarium**  
 [2/5][MEDIUM]  
 *Jungle Planet*  
-> E: +$% and draw 1.
+> [E] Gain $% and draw 1.
 
 **Deuterium Ocean**  
 [5/8][LARGE]  
 *Gas Giant*  
-> E (-%, Control): +%%%%.
+> [E] If you control this, pay % - gain %%%%.
 
 **Anticyclonic Superstorm**  
 [4/8][LARGE]  
 *Gas Giant*  
-> E: +%%, If you Control this, +%.
+> [E] Gain %%, then if you control this, gain %.
 
 **Lucrative Ring System**  
 [6/10][LARGE]  
 *Ringed Giant*  
-> E: +%%.  
-> E (%%): +$ per your I.  
+> [E] Gain %%.  
+> [E] Pay %% - gain $ per your I.  
 
 **Telltale Signatures**  
 [-/-][ANOMALY]  
 *Radiation Anomaly*  
-> E ($%%): Place $ on this.
-> E (remove $$$): A ship here earns ☆.  
+> [E] Pay $%% - place $ on this.
+> [E] Remove $$$ - a ship here gains ☆.  
 
 **Plasma Storm**  
 [3/3][ANOMALY]  
 *Energy Anomaly*  
-> E (Control): A ship here earns ☆.
-> Cycle: Destroy all I here.  
+> [E] If you control this, a ship here gains ☆.
+> [Cycle] Destroy all I here.  
 
 ### Fleet Cards
 These cards make up the fleet deck, and include crew, events and upgrades. A player can include up to two copies of a given event or upgrade card, and 1 copy of a given crew card. Crew cards are also unique (only one crew with the same name can be in play in a single player's play area - for when there are different titled versions of a crew).
@@ -234,23 +234,23 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 [5][A M][4 ☆]  
 *Crew: Military*  
 > Weapons cost $ less to install on this ship.  
-> When you destroy a ship, +2☆.
+> When you destroy a ship, gain ☆☆.
 
 **Dr. Lexi Condos "Fearless Researcher"**  
 [3][E E][2 ☆]  
 *Crew: Civilian*  
-> When you earn ☆ from an anomaly, +☆.
+> When this ship gains ☆ from an anomaly, gain ☆.
 
 **Baron Magnus "The Oligarchist"**  
-[2][*][3 ☆][1 Control]  
+[2][*][3 ☆][1 I]  
 *Crew: Noble*  
-> When the last enemy I is destroyed, +☆.  
-> When your last I is destroyed, -☆.
+> When the last enemy I is destroyed, gain ☆.  
+> When your last I is destroyed, lose ☆.  
 
 **Susie Orbit "Intergalactic Reporter"**  
 [4][* M][4 ☆]  
 *Crew: Civilian*  
-> When you explore, -$$ - +☆.  
+> When you **explore**, pay $$ - gain ☆.  
 
 #### Event Cards
 **Card Name**  
@@ -261,7 +261,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 **Rapid Repairs**  
 [1][C]  
 *Event*  
-> Spend up to %%% - for each % spent, repair 2.
+> Pay up to %%% - for each % paid, **repair** 2.
 
 **QE-guided Spacefold**  
 [3][M M]  
@@ -277,9 +277,9 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 **Subsidized Installation**  
 [0][C]  
 *Event*  
-> Install an Upgrade, reducing the cost by $$$$. 
+> Play an Upgrade, reducing the cost by $$$$. 
 
-**Coordinated Fracking**  
+**Remote Fracking**  
 [3][E E]  
 *Event*  
 > Choose a planet you control - for each I there, E.    
@@ -304,12 +304,13 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 **Barrage**  
 [1][A]  
 *Event*  
-> Play only if you have at least 3 cards in hand. Discard your hand - A A A. Use these A only on weapon abilities.    
+> Play only if you have at least 3 cards in hand.   
+> Discard your hand - resolve A A A. Use these A only on weapon abilities.    
 
 **Repurpose**  
 [0][E]  
 *Event*  
-> Destroy an upgrade you control - +$$$.    
+> Destroy an Upgrade - gain $$$.    
 
 #### Upgrade Cards
 **Card Name**  
@@ -320,35 +321,35 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 **Photon Lance**  
 [3][A C][2 Hull]  
 *Upgrade: Primary Energy Weapon*  
-> A (-%%): Deal 2 DMG, then OFF this.
+> [A] Pay %% - deal 2 DMG, then OFF this.
 
 **Laser Array**  
 [2][A C][3 Hull]  
 *Upgrade: Primary Energy Weapon*  
-> A (-%): Deal 1 DMG.
+> [A] Pay % - deal 1 DMG.
 
 **Swarmer Rockets**  
 [6][A A M][1 Hull]  
 *Upgrade: Primary Kinetic Weapon*  
-> A (-X[AMMO]): Deal 1 DMG X times.  
+> [A] Remove X [AMMO] from this - deal 1 DMG X times.  
 > When installed, place 6 [AMMO] on this.
 
 **EMP Blaster**  
 [4][E *][2 Hull]  
 *Upgrade: Primary Energy Weapon*  
-> A (-%%%): Choose a weapon or shield upgrade - OFF it, then OFF this.  
+> [A] Pay %% and choose an opponent's weapon or shield upgrade - OFF it, then OFF this.  
 
 **Ambient Hardlight Projector**  
 [1][A]  
 *Upgrade: Shield*  
-> As an additional cost to ON this, -%%. 
+> As an additional cost to ON this, pay %%. 
 > While this is ON, this ship gains 1 Armor.  
-> CYCLE -> OFF this.
+> [CYCLE] OFF this.
 
 **Tessellation Field**  
 [3][A C]  
 *Upgrade: Shield*  
-> As an additional cost to ON this, -%%%.  
+> As an additional cost to ON this, pay %%%.  
 > While this is ON, prevent up to 3 DMG - OFF this.
 
 **Reinforced Bulkhead**  
@@ -358,7 +359,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 **Energized Plating**  
 [3][A M][Hull 2]  
 *Upgrade: Armor*  
-> While this ship has any %, it has 1 Armor against energy weapons.
+> While this ship has any %, it has 1 Armor against *energy weapons*.
 
 **CFP Reactor**  
 [2][M M]  
@@ -378,7 +379,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 **Density Probe**  
 [3][E M]  
 *Upgrade: Scanner*  
-> When you gain any $ from E, +$.
+> When you gain any $ from E, gain $.
 
 **War Room**  
 [2][E]  
