@@ -95,22 +95,18 @@ Each player's starting deck is built from ten of these (max 4 per card)
 **Salvage**  
 [0][E]  
 *Event: Basic*  
-> Gain $.
 
 **Refuel**  
 [0][A]  
 *Event: Basic*  
-> Gain %.
 
 **Reuse**  
 [0][C]  
 *Event: Basic*  
-> Gain $.
 
 **Survey**  
 [0][M]  
 *Event: Basic*  
-> Gain %.
 
 ### Ship Cards
 Each player's ship deck must include exactly three unique ships.
@@ -335,39 +331,43 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Text Box
 
 **Admiral Olar Magnusson**  
-[5][A M][4 ☆]  
+[5][A M]  
 *Crew: Military*  
-> Weapons cost $ less to install on this ship.  
+> [4 ☆]   
 > When you destroy a ship, gain ☆☆.  
-> "Dark Star":   
+> ["Dark Star"] Weapons cost $ less to install on this ship.  
 
 **Dr. Lexi Condos**  
-[3][E E][2 ☆]  
+[3][E E]  
 *Crew: Civilian*  
+> [2 ☆]  
 > When this ship gains ☆ from an anomaly, gain ☆.  
 > "Fearless Researcher": 
 
 **Baron Magnus**  
-[2][*][3 ☆]  
+[2][*]  
 *Crew: Noble*  
+> [3 ☆]  
 > When the last enemy I is destroyed, gain ☆.  
 > "The Oligarchist": [robot hand]
 
 **Susie Orbit**  
-[4][* M][4 ☆]  
+[4][* M]  
 *Crew: Civilian*  
+> [4 ☆]  
 > When you **explore**, pay $$ - gain ☆.  
 > "Intergalactic Reporter":  
 
 **Hans R. Fischer**  
-[2][*][1 ☆]  
+[2][*]    
 *Crew: Civilian*  
+> [1 ☆]  
 > After you construct I, if this location is capped, gain ☆.  
 > "The Architect": The first time each cycle you C, gain $.
 
 #### Event Cards
 **Card Name**  
-[Resource Cost][Action Bar]  
+[Research Cost][Action Bar]  
 *Event: Card Subtypes (Dev Tags)*  
 > Text Box
 
@@ -398,9 +398,19 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Choose a planet you control - for each I there, E.    
 
 **Into the Void**  
+[2][*]  
+*Event*  
+> Eject a card in your hand - draw 1.    
+
+**Liquidation**  
+[6][C C *]  
+*Event*  
+> Eject up to three cards in your discard - gain $ per ejected card.    
+
+**Retrofit**  
 [3][*]  
 *Event*  
-> Eject a card in your hand or discard - draw 1.    
+> Eject a card in your hand - buy a card from your bank, reducing the cost by the research cost of the ejected card.    
 
 **Galactic Designs**  
 [2][*]  
