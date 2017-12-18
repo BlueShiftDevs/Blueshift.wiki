@@ -356,6 +356,12 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 *Crew: Civilian*  
 > When you **explore**, pay $$ - gain ☆.  
 
+**Hans R. Fischer**  
+[2][*][1 ☆]  
+*Crew: Civilian*  
+> After you construct I, if this location is capped, gain ☆.  
+> "The Architect": When you C, gain $.
+
 #### Event Cards
 **Card Name**  
 [Resource Cost][Action Bar]  
