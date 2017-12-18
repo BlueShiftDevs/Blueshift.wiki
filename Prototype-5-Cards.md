@@ -334,27 +334,30 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 *Crew: Card Subtypes (Dev Tags)*  
 > Text Box
 
-**Admiral Olar Magnusson "Dark Star"**  
+**Admiral Olar Magnusson**  
 [5][A M][4 ☆]  
 *Crew: Military*  
 > Weapons cost $ less to install on this ship.  
-> When you destroy a ship, gain ☆☆.
+> When you destroy a ship, gain ☆☆.  
+> "Dark Star":   
 
-**Dr. Lexi Condos "Fearless Researcher"**  
+**Dr. Lexi Condos**  
 [3][E E][2 ☆]  
 *Crew: Civilian*  
-> When this ship gains ☆ from an anomaly, gain ☆.
+> When this ship gains ☆ from an anomaly, gain ☆.  
+> "Fearless Researcher": 
 
-**Baron Magnus "The Oligarchist"**  
-[2][*][3 ☆][1 I]  
+**Baron Magnus**  
+[2][*][3 ☆]  
 *Crew: Noble*  
 > When the last enemy I is destroyed, gain ☆.  
-> When your last I is destroyed, lose ☆.  
+> "The Oligarchist": [robot hand]
 
-**Susie Orbit "Intergalactic Reporter"**  
+**Susie Orbit**  
 [4][* M][4 ☆]  
 *Crew: Civilian*  
 > When you **explore**, pay $$ - gain ☆.  
+> "Intergalactic Reporter":  
 
 **Hans R. Fischer**  
 [2][*][1 ☆]  
