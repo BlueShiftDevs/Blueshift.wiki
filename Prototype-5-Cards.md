@@ -155,6 +155,110 @@ Each player's ship deck must include exactly three unique ships.
 
 [8 Hull][2 Crew][3 Upgrades][2 Prestige]  
 
+**"Explorer"**  
+[]   
+**  
+> [Energy ]  
+> When this explores a location, draw 1 and gain %.  
+
+[ Hull][ Crew][ Upgrades][ Prestige][ Infrastructure]
+
+**"Guardian"**  
+[]   
+**  
+> [Energy ]  
+> Pay % to block an attack on your I here.  
+
+[ Hull][ Crew][ Upgrades][ Prestige][ Infrastructure]
+
+**"Construction"**  
+[]   
+**  
+> [Energy ]  
+> A, pay %: Construct.  
+
+[ Hull][ Crew][ Upgrades][ Prestige][ Infrastructure]
+
+**"Scoot"**  
+[]   
+**  
+> [Energy ]  
+> A, pay %%: Maneuver twice.  
+
+[ Hull][ Crew][ Upgrades][ Prestige][ Infrastructure]
+
+**"Hopper"**  
+[]   
+**  
+> [Energy ]  
+> This ship may move diagonally.  
+
+[ Hull][ Crew][ Upgrades][ Prestige][ Infrastructure]
+
+**"Convert"**  
+[]   
+**  
+> [Energy ]  
+> A, pay X$: Gain X%.  
+
+[ Hull][ Crew][ Upgrades][ Prestige][ Infrastructure]
+
+**"Control"**  
+[]   
+**  
+> [Energy ]  
+> If you control this, your opponent cannot exploit here.  
+
+[ Hull][ Crew][ Upgrades][ Prestige][1 Infrastructure]
+
+**"Miner"**  
+[]   
+**  
+> [Energy ]  
+> A: Gain $.  
+> A, pay %: Deal #.  
+
+[ Hull][ Crew][ Upgrades][ Prestige][ Infrastructure]
+
+**"Battleship"**  
+[]   
+**  
+> [Energy ]  
+> A, pay %%%: ##  
+
+[ Hull][ Crew][ Upgrades][ Prestige][ Infrastructure]
+
+**"Battleship B"**  
+[]   
+**  
+> [Energy ]  
+> A, pay %%%: # #  
+
+[ Hull][ Crew][ Upgrades][ Prestige][ Infrastructure]
+
+**"Sniper"**  
+[]   
+**  
+> [Energy ]  
+> A, pay %%: # precise.  
+
+[ Hull][ Crew][ Upgrades][ Prestige][ Infrastructure]
+
+**"Sucker"**  
+[]   
+**  
+> [Energy ]  
+> A, pay %%: Remove %% from target.  
+
+[ Hull][ Crew][ Upgrades][ Prestige][ Infrastructure]
+
+**"Interdictor"**  
+[]   
+**  
+> [Energy ]  
+> Enemy must discard to leave here.  
+
+[ Hull][ Crew][ Upgrades][ Prestige][1 Infrastructure]
 
 ### Location Cards
 * SMALL: High threshold, low total, +$$
