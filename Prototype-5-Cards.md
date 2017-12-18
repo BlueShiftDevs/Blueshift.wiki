@@ -371,22 +371,6 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 *Event: Card Subtypes (Dev Tags)*  
 > Text Box
 
-**Rapid Repairs**  
-[1][C]  
-*Event*  
-> Pay up to %%% - for each % paid, **repair** 2.
-
-**QE-guided Spacefold**  
-[3][M M]  
-*Event*  
-> Choose two ships you control - swap their tokens. 
-
-**Disrupt Logistics**  
-[2][*]  
-*Event*  
-> Play only if you destroyed at least two I this cycle.  
-> Your opponent discards two cards at random. 
-
 **Subsidized Installation**  
 [0][C]  
 *Event*  
@@ -405,7 +389,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 **Liquidation**  
 [6][C C *]  
 *Event*  
-> Eject up to three cards in your discard - gain $ per ejected card.    
+> Eject three cards in your discard - gain $$$.    
 
 **Retrofit**  
 [3][*]  
@@ -434,6 +418,62 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 [0][E]  
 *Event*  
 > Destroy an Upgrade - gain $$$.    
+
+**QE-guided Spacefold**  
+[3][M M]  
+*Event*  
+> Choose two ships you control - swap their tokens.
+
+**Home Beacon**  
+[0][][3]  
+*Event*  
+> Pay %: Move a ship to a location you control.  
+
+**Distress Signal**  
+[0][][1]  
+*Event*  
+> Pay %: If one of your I was attacked this cycle, move a ship to that location.  
+
+**Routine Maintenance**  
+[0][][]  
+*Event*  
+> Eject  
+
+**Rapid Repairs**  
+[1][C]  
+*Event*  
+> Pay up to %%% - for each % paid, **repair** 2.
+
+**Requisitioning**  
+[0][][3]  
+*Event*  
+> Repair 1 for each I you have here.  
+
+**Maintenance Protocol**  
+[0][][1]  
+*Event*  
+> Repair up to 4, minus 1 for each % here.  
+
+**Emergency Repairs**  
+[0][][0]  
+*Event*  
+> Discard up to 3, repair 2 hull for each discarded.  
+
+**Spare No Expense**  
+[0][][3]  
+*Event*  
+> Pay X$: Repair 1 hull for X.  
+
+**Economy of Scale**  
+[0][C C][5]  
+*Event*  
+> C up to your I here.  
+
+**Disrupt Logistics**  
+[2][*]  
+*Event*  
+> Play only if you destroyed at least two I this cycle.  
+> Your opponent discards two cards at random.
 
 #### Upgrade Cards
 **Card Name**  
