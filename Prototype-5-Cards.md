@@ -416,7 +416,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 
 **Repurpose**  
 [0][E]  
-*Event*  
+*Event: Sacrifice*  
 > Destroy an Upgrade - gain $$$.    
 
 **QE-guided Spacefold**  
