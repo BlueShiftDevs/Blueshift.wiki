@@ -373,37 +373,37 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 
 **Subsidized Installation**  
 [0][C]  
-*Event*  
+*Event: Subsidy*  
 > Play an Upgrade, reducing the cost by $$$$. 
 
 **Remote Fracking**  
 [3][E E]  
-*Event*  
+*Event: Remote Exploit*  
 > Choose a planet you control - for each I there, E.    
 
 **Into the Void**  
 [2][*]  
-*Event*  
+*Event: Eject*  
 > Eject a card in your hand - draw 1.    
 
 **Liquidation**  
 [6][C C *]  
-*Event*  
+*Event: Eject*  
 > Eject three cards in your discard - gain $$$.    
 
 **Retrofit**  
 [3][*]  
-*Event*  
+*Event: Eject*  
 > Eject a card in your hand - buy a card from your bank, reducing the cost by the research cost of the ejected card.    
 
 **Galactic Designs**  
 [2][*]  
-*Event*  
+*Event: Draw*  
 > Draw 2.    
 
 **Headhunting**  
 [0][E]  
-*Event*  
+*Event: Eject, Tutor, Discard tutor*  
 > Choose one:  
 > * Eject a card in your bank - search the top 5 cards of your fleet deck for a Crew and add it to your bank.    
 > * Eject a card in your hand - search your discard for a Crew and add it to your hand.    
@@ -421,17 +421,17 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 
 **QE-guided Spacefold**  
 [3][M M]  
-*Event*  
+*Event: Move*  
 > Choose two ships you control - swap their tokens.
 
 **Home Beacon**  
 [0][][3]  
-*Event*  
+*Event: Move*  
 > Pay %: Move a ship to a location you control.  
 
 **Distress Signal**  
 [0][][1]  
-*Event*  
+*Event: Move*  
 > Pay %: If one of your I was attacked this cycle, move a ship to that location.  
 
 **Routine Maintenance**  
@@ -441,37 +441,37 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 
 **Rapid Repairs**  
 [1][C]  
-*Event*  
+*Event: Repair*  
 > Pay up to %%% - for each % paid, **repair** 2.
 
 **Requisitioning**  
 [0][][3]  
-*Event*  
+*Event: Repair*  
 > Repair 1 for each I you have here.  
 
 **Maintenance Protocol**  
 [0][][1]  
-*Event*  
+*Event: Repair*  
 > Repair up to 4, minus 1 for each % here.  
 
 **Emergency Repairs**  
 [0][][0]  
-*Event*  
+*Event: Repair*  
 > Discard up to 3, repair 2 hull for each discarded.  
 
 **Spare No Expense**  
 [0][][3]  
-*Event*  
+*Event: Repair*  
 > Pay X$: Repair 1 hull for X.  
 
 **Economy of Scale**  
 [0][C C][5]  
-*Event*  
+*Event: Construct*  
 > C up to your I here.  
 
 **Disrupt Logistics**  
 [2][*]  
-*Event*  
+*Event: Punish*  
 > Play only if you destroyed at least two I this cycle.  
 > Your opponent discards two cards at random.
 
