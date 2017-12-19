@@ -410,7 +410,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 
 **Barrage**  
 [1][A]  
-*Event*  
+*Event: Barrage*  
 > Play only if you have at least 3 cards in hand.   
 > Discard your hand - resolve A A A. Use these A only on weapon abilities.    
 
@@ -433,11 +433,6 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 [0][][1]  
 *Event: Move*  
 > Pay %: If one of your I was attacked this cycle, move a ship to that location.  
-
-**Routine Maintenance**  
-[0][][]  
-*Event*  
-> Eject  
 
 **Rapid Repairs**  
 [1][C]  
@@ -471,7 +466,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 
 **Disrupt Logistics**  
 [2][*]  
-*Event: Punish*  
+*Event: Advantage*  
 > Play only if you destroyed at least two I this cycle.  
 > Your opponent discards two cards at random.
 
