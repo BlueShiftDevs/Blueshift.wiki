@@ -152,109 +152,109 @@ Each player's ship deck must include exactly three unique ships.
 [8 Hull][2 Crew][3 Upgrades][2 Prestige]  
 
 **"Explorer"**  
-[]   
+[7]   
 **  
-> [Energy ]  
+> [Energy 3]  
 > When this explores a location, draw 1 and gain %.  
 
-[ Hull][ Crew][ Upgrades][ Prestige][ Infrastructure]
+[6 Hull][1 Crew][3 Upgrades][2 Prestige]
 
 **"Guardian"**  
-[]   
+[7]   
 **  
-> [Energy ]  
+> [Energy 3]  
 > Pay % to block an attack on your I here.  
 
-[ Hull][ Crew][ Upgrades][ Prestige][ Infrastructure]
+[6 Hull][1 Crew][3 Upgrades][2 Prestige]
 
 **"Construction"**  
-[]   
+[7]   
 **  
-> [Energy ]  
+> [Energy 3]  
 > A, pay %: Construct.  
 
-[ Hull][ Crew][ Upgrades][ Prestige][ Infrastructure]
+[6 Hull][1 Crew][3 Upgrades][2 Prestige]
 
 **"Scoot"**  
-[]   
+[7]   
 **  
-> [Energy ]  
+> [Energy 3]  
 > A, pay %%: Maneuver twice.  
 
-[ Hull][ Crew][ Upgrades][ Prestige][ Infrastructure]
+[6 Hull][1 Crew][3 Upgrades][2 Prestige]
 
 **"Hopper"**  
-[]   
+[7]   
 **  
-> [Energy ]  
+> [Energy 3]  
 > This ship may move diagonally.  
 
-[ Hull][ Crew][ Upgrades][ Prestige][ Infrastructure]
+[6 Hull][1 Crew][3 Upgrades][2 Prestige]
 
 **"Convert"**  
-[]   
+[7]   
 **  
-> [Energy ]  
+> [Energy 3]  
 > A, pay X$: Gain X%.  
 
-[ Hull][ Crew][ Upgrades][ Prestige][ Infrastructure]
+[6 Hull][1 Crew][3 Upgrades][2 Prestige]
 
 **"Control"**  
-[]   
+[7]   
 **  
-> [Energy ]  
+> [Energy 3]  
 > If you control this, your opponent cannot exploit here.  
 
-[ Hull][ Crew][ Upgrades][ Prestige][1 Infrastructure]
+[6 Hull][1 Crew][3 Upgrades][2 Prestige][1 Infrastructure]
 
 **"Miner"**  
-[]   
+[7]   
 **  
-> [Energy ]  
+> [Energy 3]  
 > A: Gain $.  
 > A, pay %: Deal #.  
 
-[ Hull][ Crew][ Upgrades][ Prestige][ Infrastructure]
+[6 Hull][1 Crew][3 Upgrades][2 Prestige]
 
 **"Battleship"**  
-[]   
+[7]   
 **  
-> [Energy ]  
+> [Energy 3]  
 > A, pay %%%: ##  
 
-[ Hull][ Crew][ Upgrades][ Prestige][ Infrastructure]
+[6 Hull][1 Crew][3 Upgrades][2 Prestige]
 
 **"Battleship B"**  
-[]   
+[7]   
 **  
-> [Energy ]  
+> [Energy 3]  
 > A, pay %%%: # #  
 
-[ Hull][ Crew][ Upgrades][ Prestige][ Infrastructure]
+[6 Hull][1 Crew][3 Upgrades][2 Prestige]
 
 **"Sniper"**  
-[]   
+[7]   
 **  
-> [Energy ]  
+> [Energy 3]  
 > A, pay %%: # precise.  
 
-[ Hull][ Crew][ Upgrades][ Prestige][ Infrastructure]
+[6 Hull][1 Crew][3 Upgrades][2 Prestige]
 
 **"Sucker"**  
-[]   
+[7]   
 **  
-> [Energy ]  
+> [Energy 3]  
 > A, pay %%: Remove %% from target.  
 
-[ Hull][ Crew][ Upgrades][ Prestige][ Infrastructure]
+[6 Hull][1 Crew][3 Upgrades][2 Prestige]
 
 **"Interdictor"**  
-[]   
+[7]   
 **  
-> [Energy ]  
+> [Energy 3]  
 > Enemy must discard to leave here.  
 
-[ Hull][ Crew][ Upgrades][ Prestige][1 Infrastructure]
+[6 Hull][1 Crew][3 Upgrades][2 Prestige][1 Infrastructure]
 
 ### Location Cards
 * SMALL: High threshold, low total, +$$
