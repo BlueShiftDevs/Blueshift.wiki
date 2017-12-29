@@ -331,39 +331,39 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Text Box
 
 **Admiral Olar Magnusson**  
-[5][A M]  
+[5][A M M]  
 *Crew: Military*  
 > [4 ☆]   
 > When you destroy a ship, gain ☆☆.  
 > ["Dark Star"] Weapons cost $ less to install on this ship.  
 
 **Dr. Lexi Condos**  
-[3][E E]  
+[4][A E]  
 *Crew: Civilian*  
 > [2 ☆]  
 > When this ship gains ☆ from an anomaly, gain ☆.  
-> "Fearless Researcher": 
+> ["Fearless Researcher"] [CYCLE] If you have full control here, gain %%.  
 
 **Baron Magnus**  
-[2][*]  
+[5][* E]  
 *Crew: Noble*  
 > [3 ☆]  
 > When the last enemy I is destroyed, gain ☆.  
-> "The Oligarchist": [robot hand]
+> ["The Oligarchist"] I  
 
 **Susie Orbit**  
-[4][* M]  
+[3][M M]  
 *Crew: Civilian*  
 > [4 ☆]  
 > When you **explore**, pay $$ - gain ☆.  
-> "Intergalactic Reporter":  
+> ["Intergalactic Reporter"] When this ship gains any ☆, gain $$.  
 
 **Hans R. Fischer**  
-[2][*]    
+[2][C]    
 *Crew: Civilian*  
 > [1 ☆]  
 > After you construct I, if this location is capped, gain ☆.  
-> "The Architect": The first time each cycle you C, gain $.
+> ["The Architect"] The first time each cycle you place I, gain $.
 
 #### Event Cards
 **Card Name**  
@@ -371,23 +371,28 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 *Event: Card Subtypes (Dev Tags)*  
 > Text Box
 
-**Subsidized Installation**  
-[0][C]  
+**Research Grant**  
+[1][A]  
+*Event: Subsidy*  
+> Choose a card in your bank with a research cost of 3 or less - add the card to your hand.  
+
+**Standard Installation**  
+[2][C]  
 *Event: Subsidy*  
 > Play an Upgrade, reducing the cost by $$$$. 
 
 **Remote Fracking**  
-[3][E E]  
+[4][E E]  
 *Event: Remote Exploit*  
 > Choose a planet you control - for each I there, E.    
 
 **Into the Void**  
-[2][*]  
+[3][*]  
 *Event: Eject*  
 > Eject a card in your hand - draw 1.    
 
 **Liquidation**  
-[6][C C *]  
+[7][C C *]  
 *Event: Eject*  
 > Eject three cards in your discard - gain $$$.    
 
@@ -397,25 +402,25 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Eject a card in your hand - buy a card from your bank, reducing the cost by the research cost of the ejected card.    
 
 **Galactic Designs**  
-[2][*]  
+[4][* M]  
 *Event: Draw*  
 > Draw 2.    
 
 **Headhunting**  
-[0][E]  
+[0][-]  
 *Event: Eject, Tutor, Discard tutor*  
 > Choose one:  
 > * Eject a card in your bank - search the top 5 cards of your fleet deck for a Crew and add it to your bank.    
 > * Eject a card in your hand - search your discard for a Crew and add it to your hand.    
 
 **Barrage**  
-[1][A]  
+[3][A]  
 *Event: Barrage*  
-> Play only if you have at least 3 cards in hand.   
+> [CONDITION] You have at least 3 cards in hand.   
 > Discard your hand - resolve A A A. Use these A only on weapon abilities.    
 
 **Repurpose**  
-[0][E]  
+[2][E]  
 *Event: Sacrifice*  
 > Destroy an Upgrade - gain $$$.    
 
@@ -425,50 +430,53 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Choose two ships you control - swap their tokens.
 
 **Home Beacon**  
-[0][][3]  
+[3][C]  
 *Event: Move*  
-> Pay %: Move a ship to a location you control.  
+> Pay % - move the paying ship to a location you fully control.  
 
 **Distress Signal**  
-[0][][1]  
+[2][M]  
 *Event: Move*  
-> Pay %: If one of your I was attacked this cycle, move a ship to that location.  
+> [CONDITION] One of your I was destroyed this cycle.  
+> Pay % - move the paying ship to that location.  
 
 **Rapid Repairs**  
-[1][C]  
+[3][C]  
 *Event: Repair*  
 > Pay up to %%% - for each % paid, **repair** 2.
 
 **Requisitioning**  
-[0][][3]  
+[4][C E]  
 *Event: Repair*  
-> Repair 1 for each I you have here.  
+> Choose a location - **repair** 1 for each I you have there.  
 
 **Maintenance Protocol**  
-[0][][1]  
+[1][A]  
 *Event: Repair*  
-> Repair up to 4, minus 1 for each % here.  
+> Choose a ship - **repair** up to 4, minus 1 for each %.  
 
 **Emergency Repairs**  
-[0][][0]  
+[1][C]  
 *Event: Repair*  
-> Discard up to 3, repair 2 hull for each discarded.  
+> Discard up to 3 cards - **repair** 2 for each discarded card.  
 
 **Spare No Expense**  
-[0][][3]  
+[5][C *]  
 *Event: Repair*  
-> Pay X$: Repair 1 hull for X.  
+> Pay X$ - for each $ paid, **repair** 1.  
 
 **Economy of Scale**  
-[0][C C][5]  
+[5][A E M]  
 *Event: Construct*  
 > C up to your I here.  
 
 **Disrupt Logistics**  
-[2][*]  
+[3][*]  
 *Event: Advantage*  
-> Play only if you destroyed at least two I this cycle.  
+> [CONDITION] You destroyed at least two I this cycle.  
 > Your opponent discards two cards at random.
+
+
 
 #### Upgrade Cards
 **Card Name**  
@@ -477,20 +485,23 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Text Box
 
 **Photon Lance**  
-[3][A C][2 Hull]  
+[4][A C][2 Hull][Cost 3]  
 *Upgrade: Primary Energy Weapon*  
+> [ENERGY 2]  
 > [A] Pay %% - deal 2 DMG, then OFF this.
 
 **Laser Array**  
-[2][A C][3 Hull]  
+[4][A C][3 Hull][Cost 2]  
 *Upgrade: Primary Energy Weapon*  
+> [ENERGY 2]  
 > [A] Pay % - deal 1 DMG.
 
 **Swarmer Rockets**  
-[6][A A M][1 Hull]  
+[5][A A M][1 Hull][Cost 4]  
 *Upgrade: Primary Kinetic Weapon*  
-> [A] Remove X [AMMO] from this - deal 1 DMG X times.  
-> When installed, place 6 [AMMO] on this.
+> [AMMO 6]  
+> [A] Use up to 3 [AMMO] - for each [AMMO] used, deal 1 DMG.  
+> When installed, fill [AMMO].
 
 **EMP Blaster**  
 [4][E *][2 Hull]  
@@ -498,14 +509,14 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > [A] Pay %% and choose an opponent's weapon or shield upgrade - OFF it, then OFF this.  
 
 **Ambient Hardlight Projector**  
-[1][A]  
+[1][A][Cost 3]  
 *Upgrade: Shield*  
 > As an additional cost to ON this, pay %%. 
 > While this is ON, this ship gains 1 Armor.  
 > [CYCLE] OFF this.
 
 **Tessellation Field**  
-[3][A C]  
+[3][*][Cost 2]  
 *Upgrade: Shield*  
 > As an additional cost to ON this, pay %%%.  
 > While this is ON, prevent up to 3 DMG - OFF this.
@@ -520,24 +531,26 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > While this ship has any %, it has 1 Armor against *energy weapons*.
 
 **CFP Reactor**  
-[2][M M]  
+[2][M M][Cost 3]  
 *Upgrade: Reactor*  
-> [ENERGY 3]
+> [ENERGY 3]  
+> [CYCLE] Gain %.
 
 **ZPE Exciter**  
-[5][A E M]  
+[6][A E M][Cost 5]  
 *Upgrade: Reactor*  
-> [ENERGY 6]
+> [ENERGY 6]  
+> [CYCLE] Gain %.
 
 **VI Nav Unit**  
-[1][M]  
+[1][M][Cost 2]  
 *Upgrade: Computer*  
 > Before you maneuver this ship, you may look at one adjacent unexplored location.
 
 **Density Probe**  
-[3][E M]  
+[2][E][Cost 2]  
 *Upgrade: Scanner*  
-> When you gain any $ from E, gain $.
+> The first time you gain $ from E this cycle, gain $.
 
 **War Room**  
 [2][E]  
@@ -553,13 +566,14 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 
 | $ Cost  | Actions |
 | ------------- | ------------- |
-| 0  | 1  |
+| 0  | 0  |
 | 1  | 1  |
-| 2  | *  |
-| 3  | */2  |
-| 4  | 1*  |
-| 5  | 1*/3  |
-| 6  | 1*/3  |
+| 2  | 1  |
+| 3  | 1/*  |
+| 4  | 2/*  |
+| 5  | 1*  |
+| 6  | 3/1*  |
+| 7  | 2*/** |
 
 ### Possible revision to basic cards and icons
 * Basic cards are now just icons (0 cost events with one icon and empty text boxes)
