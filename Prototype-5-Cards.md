@@ -573,7 +573,39 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 | 4  | 2/*  |
 | 5  | 1*  |
 | 6  | 3/1*  |
-| 7  | 2*/** |
+| 7  | 2*/** |  
+
+Decklist:  
+
+Events - 19              Research Cost  
+Headhunting x1             (0)  
+Standard Installation x1   (2)  
+Research Grant x2          (1)  
+Into the Void x2           (3)  
+Galactic Designs x2        (4)  
+Liquidation x1             (7)  
+Barrage x1                 (3)  
+Disrupt Logistics x2       (3)  
+Maintenance Protocol x1    (1)  
+Requisitioning x1          (4)  
+Economy of Scale x1        (5)  
+Distress Signal x2         (2)  
+Home Beacon x2             (3)  
+  
+Upgrades - 8  
+Photon Lance x1            (4)  
+Laser Array x1             (4)  
+Swarmer Rockets x1         (5)  
+Ambient Hardlight x1       (1)  
+Tesselation Field x1       (3)  
+ZPE Exciter x1             (6)  
+Density Probe x1           (2)  
+VI Nav Unit x1             (1)  
+  
+Crew - 3  
+Hans R. Fischer x1         (2)  
+Susie Orbit x1    	   (3)  
+Baron Magnus x1   	   (5)  
 
 ### Possible revision to basic cards and icons
 * Basic cards are now just icons (0 cost events with one icon and empty text boxes)
