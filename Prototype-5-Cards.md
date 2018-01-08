@@ -12,57 +12,90 @@
 
 ## Rules
 
+### Components
+* The System: A network of locations in the center of the table, constructed by the players at the start of the game. Players interact with the system by maneuvering ships, building infrastructure, and exploiting the resources at each location.
+* Locations: The cards that comprise the system. They begin play face down and are explored as players maneuver ships to them for the first time. Locations can host both ships and infrastructure, and typically provide players with natural resources that can be harvested through exploit abilities. They can also be controlled by a given player, possibly earning them a victory point at the end of each cycle.
+* Ships: Each player has access to three ships: one that is placed at game start, and two that are shuffled into the fleet deck. Players interact with their own ships by resolving actions, installing upgrades, and deploying crew. Ships are represented in two ways: by their ship card in front of their owner, which describes their various abilities and statistics, and by their token, which is placed on the location the ship is currently occupying. Ship cards can host upgrade and crew cards up to the listed amount on each ship.
+* Fleet Decks: Each player owns a fleet deck, which represents their fleet as it is arriving in the system. The fleet deck is comprised of ships, upgrades, crew, and events. Players will refill their bank from the top of their fleet deck each cycle.
+* Banks: Each player owns a bank of cards (typically 3). These cards can be purchased during the cycle and added to a player's discard pile, and the bank is refreshed at the end of each cycle. Players can also pay resources to remove unwanted cards from their bank in order to make room for new cards.
+* Play Decks: Each player owns a play deck, which begins the game as only ten cards. Whenever the player needs to draw cards from the play deck and it is empty, that player shuffles his discard pile, flips if face down, and it becomes the new play deck. As players purchase cards from their banks, their play decks will grow.
+* Hands: Each player owns a hand of cards that is replenished from the play deck at the start of each cycle, played out over the course of the cycle into the discard pile, and then finally fully discarded at the end of the cycle.
+* Resources ($): Each player owns a pool of resource cubes. Resources are an abstraction of raw materials, currency and influence that results in purchasing power. Resources are earned in several ways, and are used as a currency to purchase cards from their banks, optionally mulligan their banks, and to pay for abilities and effects. Resource cubes can also be used to represent other 
+* Energy (%): Ships and upgrades can have the capacity to store energy cubes. Energy is normally generated at the end of the cycle and can also be gathered in other ways. Energy is used to pay for most abilities and effects on ships and upgrades.
+* Prestige (☆): Prestige is an abstraction of how well a player is performing in this new system in the eyes of his faction. Each player owns a pool of prestige cubes, and many cards can host prestige cubes. Since the factions are diverse and have different goals, prestige is not always earned in the same way, but the first player to accumulate 10☆ on their side of the play area wins the game immediately.
+* Damage (#): Damage is an abstraction of the results of danger and violence in the void of space. All ships and many upgrades have a hull strength. These cards can accumulate damage up to their hull strength, at which point they are immediately discarded.
+* Infrastructure (I): Infrastructure is an abstraction of the amount of control a player has over a location, and his ability to exploit its resources. Infrastructure cubes are placed with the Build action on locations with available capacity and where the acting player has at least one ship. 
+
 ### Game Start
 1. Players flip the first player marker to determine who is first player.
 2. Players shuffle together their location decks.
-3. Players alternate placing locations, starting with the first player.
+3. Players alternate placing locations in the system, starting with the first player.
 4. Players choose one ship card each from their ship decks and place them in their ship areas face down simultaneously.
-5. Players reveal their starting ship cards simultaneously.
-6. Players place their starting ship tokens, starting with the first player.
-7. Players place their remaining ship decks onto their bank decks simultaneously.
-8. Players shuffle their play decks and their bank decks simultaneously.
-9. Begin the first cycle and repeat until the game ends.
+5. Players reveal their starting ship cards simultaneously. 
+6. The player with the least expensive ship gains $ equal to the difference in cost between the other player's ship and his own. 
+7. Players place their starting ship tokens, starting with the first player.
+8. Players place their remaining ship decks onto their bank decks simultaneously.
+9. Players shuffle their play decks and their bank decks simultaneously.
+10. Begin the first cycle and repeat until the game ends.
 
 ### Cycle Structure
-1. Players draw up to their hand sizes simultaneously.
-2. Players refill their banks up to their bank sizes simultaneously.
-3. Players mulligan their banks, starting with the first player.
-4. Players alternate playing cards, starting with the first player.
-5. Players score 1 Prestige for each location they control, starting with the first player.
-6. Cycle effects resolve.
+1. Players draw up to their hand sizes (normally 5) simultaneously.
+2. Players refill their banks up to their bank sizes (normally 3) simultaneously.
+3. Players alternate playing and purchasing cards, starting with the first player, and continuing until both players have passed.
+4. The player controlling the most locations gains ☆ equal to the difference between the number of locations he controls and the number of locations his opponent controls.
+5. Cycle effects resolve.
+6. Players may choose any number of cards in their bank, pay $ equal to the number of cards chosen, and shuffle the chosen cards into their bank decks.  
 7. The first player token changes hands, and the next cycle begins.
 
 ### Game End and ☆Prestige
-* The game ends immediately when one player achieves 15 prestige, or when a player has no presence at any location.
-* Players have prestige equal to any earned prestige as well as all prestige on all cards they control. 
-* When a player destroys an opponent's card and that card has a prestige value, that player chooses a ship they control at that location. That player places prestige equal to the destroyed card's prestige value on the chosen ship. 
-* At the end of each cycle, players earn prestige for each location they control.
+* The game ends immediately when one player achieves 10 prestige, or when a player has no presence at any location.
+* Players have prestige equal to all prestige in their prestige cube pool as well as all prestige on all cards they control. 
+* When a player destroys an opponent's ship, he places one prestige on a ship he controls at that location. 
+* At the end of each cycle, the player who controls the most locations earns prestige equal to the difference between the number of locations he controls and the number of locations his opponent controls. If both players control the same amount of locations, no prestige is earned.
 * Crew cards often have effects that allow players to place prestige on them.
+* Anomalies often have effects that allow players to place prestige on ships.
 
-### Playing Cards
-1. The active player chooses a card from their hand or bank to play. If the card is from their hand, it is revealed.
-2. The active player chooses whether to pay the card's cost, or resolve its action bar in an order of their choice. The player cannot choose to play a card and pay its cost if the player cannot afford the cost, plus any additional costs listed in the card's text box. If the card was chosen from the bank, the player cannot choose to resolve its action bar.
-3. If the player chose to pay the card's cost, the player pays that cost in resources and then immediately resolves the card according to its type and text.
-4. If the player chose to resolve the card's action bar, the player resolves any amount of the actions in the card's action bar in any order of their choosing.
+### The Player Turn
+During step 3 of the cycle, players alternate taking turns. To take a turn, the player chooses one of three options:
+* Play a card from their hand
+* Purchase a card from their bank
+* Pass  
+
+> #### Playing cards
+> Cards in Blueshift are dual-purpose. When a player chooses to play a card, he chooses one of two options:
+> * Resolve the card's text box - resolve the card following the instructions for its type.
+> * Resolve the card's action icons - resolve each action one at a time, in any order.   
+> After resolving the chosen option, the card is placed in the player's discard pile.
+
+> #### Purchase a card from the bank
+> 1. Pay resources equal to the card's purchase cost
+> 2. Place the purchased card into your discard pile.
+
+> #### Passing
+> When you choose to pass, immediately discard any cards remaining in your hand. You cannot play or purchase any more cards for the rest of the cycle. Typically a player only passes when they have no more cards left to play, and cannot afford or do not wish to purchase any cards from their bank.
 
 ### Card Type Resolution
 * Crew: The player chooses a ship they control with enough available crew slots to accommodate the crew card. The player may choose any number of crew on the target ship and move them to any other ship they control with adequate slots that is on the same location as the target ship to make room for the new crew card. The player attaches the crew card to the target ship face up.
 * Events: Resolve the event card's text box. Then, discard the event.
-* Ships: The player places the ship card in their ship area and retrieves the ship's unique token. The player chooses a location they have presence and places the ship's token on their side of the target location card.
+* Ships: The player places the ship card in their ship area and retrieves the ship's unique token. The player chooses a location they have a ship or control and places the ship's token on their side of the target location card.
 * Upgrades: The player chooses a ship they control with enough available upgrade slots to accommodate the upgrade card. The player may choose any number of existing upgrades on the target ship and discard them to make room for the new upgrade card. The player attaches the upgrade card to the target ship face up.
 
-### Action Types
+### Action Resolution
+When resolving an action, the active player may choose not to resolve the action and gain $ instead.
 * Activate: The player either ONs an OFF card they control, or chooses one Activate effect on a card they control and can afford; the player pays all costs, and then resolves all text following the cost.
-* Construct: The player chooses one location where they have presence and that has an open infrastructure slot. The player places one infrastructure token on their side of the target location card.
-* Exploit: The player chooses one Exploit effect on a location which they have presence and can afford. The player pays all costs, and the resolves all text following the cost.
-* Maneuver: The player chooses one ship they control. The player chooses a location X orthogonal moves or less away from the location occupied by the target ship. If no value is listed, X is 1. The player moves the target ship's token to their side of the target location card. If the location is unexplored, the player explores it.
+* Construct: The player chooses one location where they have a ship or control and that has an open infrastructure slot. The player places one infrastructure token on their side of the chosen location card.
+* Exploit: The player chooses one Exploit effect on a location which they have a ship or control and can afford. The player pays all costs, and the resolves all text following the cost.
+* Maneuver: The player chooses one ship they control. The player chooses a location orthogonally adjacent to the location occupied by the chosen ship. The player moves the target ship's token to their side of the target location card. If the location is unexplored, the player explores it.
+
+### Exploring
+When a player moves a ship token to a location card for the first time, he flips the location face up. He then resolves any exploration effects, and the location is considered explored.
 
 ### Dealing and Receiving Damage
 * Normally, damage is assigned by the receiving player (the major exceptions being precision, targeted and area damage). For each source of damage, the receiving player picks a single applicable target to apply the damage to.
 * Damage can only be assigned to infrastructure and cards with hull at the location the damage is being dealt and controlled by the player receiving the damage.
 * If the receiver has the ability to Cancel damage, they may use it when applicable while assigning damage to prevent assigning the appropriate amount of damage.
-* If damage is assigned to an infrastructure token, it is destroyed and discarded.
-* If damage is assigned to a card with hull strength and the total damage assigned to the card is ever equal to or exceeds the hull strength, the card is destroyed and discarded. If the card has a prestige value and the damage was dealt by a player, that player place prestige equal to the card's prestige value on a ship at that location.
+* If damage is assigned to an infrastructure token, it is destroyed and its token is returned to the token pool.
+* If damage is assigned to a card with hull strength and the total damage assigned to the card is ever equal to or exceeds the hull strength, the card is destroyed and discarded.
 * After a target is destroyed, any extra damage dealt is not resolved and is considered not to be dealt.
 * Precision damage is applied by the attacker. The rules for resolving it are below.
 * Targeted damage is applied by the receiver according to its restrictions. Damage is targeted when it lists specific requirements for its targeting.
@@ -93,19 +126,19 @@ If the damage source is another player (called the attacker), the attacker and t
 Each player's starting deck is built from ten of these (max 4 per card)
 
 **Salvage**  
-[0][E]  
+[E]  
 *Event: Basic*  
 
 **Refuel**  
-[0][A]  
+[A]  
 *Event: Basic*  
 
 **Reuse**  
-[0][C]  
+[C]  
 *Event: Basic*  
 
 **Survey**  
-[0][M]  
+[M]  
 *Event: Basic*  
 
 ### Ship Cards
@@ -117,7 +150,7 @@ Each player's ship deck must include exactly three unique ships.
 > [Energy Slots]  
 > Ability  
 
-[Hull][Crew Slots][Upgrade Slots][Prestige]  
+[Hull][Crew Slots][Upgrade Slots]  
 
 **F-500L "Homewrecker"**  
 [9]   
@@ -125,7 +158,7 @@ Each player's ship deck must include exactly three unique ships.
 > [Energy 3]  
 > [A] Pay %% - deal 1x2 DMG to I.   
 
-[7 Hull][1 Crew][2 Upgrades][1 Prestige]  
+[7 Hull][1 Crew][2 Upgrades]  
 
 **C-250H "Vagabond"**  
 [7]   
@@ -133,7 +166,7 @@ Each player's ship deck must include exactly three unique ships.
 > [Energy 2]  
 > When this explores a location, gain $%.   
 
-[6 Hull][1 Crew][2 Upgrades][1 Prestige]  
+[6 Hull][1 Crew][2 Upgrades]  
 
 **"Star Canary"**  
 [8]   
@@ -141,7 +174,7 @@ Each player's ship deck must include exactly three unique ships.
 > [Energy 4]  
 > When you E here, pay % - gain $.     
 
-[6 Hull][3 Crew][1 Upgrades][2 Prestige][1 Infrastructure]  
+[6 Hull][3 Crew][1 Upgrades]]  
 
 **B-690 "Berserker"**  
 [11]   
@@ -149,112 +182,112 @@ Each player's ship deck must include exactly three unique ships.
 > [Energy 6]  
 > [A] Pay %%% - deal 2 DMG.   
 
-[8 Hull][2 Crew][3 Upgrades][2 Prestige]  
+[8 Hull][2 Crew][3 Upgrades]  
 
 **"Explorer"**  
 [7]   
 **  
-> [Energy 3]  
+> [Cycle] Gain % [Energy 3]  
 > When this explores a location, draw 1 and gain %.  
 
-[6 Hull][1 Crew][3 Upgrades][2 Prestige]
+[6 Hull][1 Crew][3 Upgrades]
 
 **"Guardian"**  
 [7]   
 **  
-> [Energy 3]  
-> Pay % to block an attack on your I here.  
+> [Cycle] Gain % [Energy 3]  
+> When an I you control would be destroyed, use % - prevent the destruction.
+> THIS CARD CAN ACTUALLY USE ITS ENERGY BAR AS HP BECAUSE YOU CAN CHOOSE TO ASSIGN DAMAGE TO INFRASTRUCTURE SHIT  
 
-[6 Hull][1 Crew][3 Upgrades][2 Prestige]
+[6 Hull][1 Crew][3 Upgrades]
 
 **"Construction"**  
 [7]   
 **  
-> [Energy 3]  
-> A, pay %: Construct.  
+> [Cycle] Gain % [Energy 3]  
+> [A] Use %: Construct.  
 
-[6 Hull][1 Crew][3 Upgrades][2 Prestige]
+[6 Hull][1 Crew][3 Upgrades]
 
 **"Scoot"**  
 [7]   
 **  
-> [Energy 3]  
-> A, pay %%: Maneuver twice.  
+> [Cycle] Gain % [Energy 3]  
+> [A] Use %% - resolve [M M].  
 
-[6 Hull][1 Crew][3 Upgrades][2 Prestige]
+[6 Hull][1 Crew][3 Upgrades]
 
 **"Hopper"**  
 [7]   
 **  
-> [Energy 3]  
+> [Cycle] Gain % [Energy 3]  
 > This ship may move diagonally.  
 
-[6 Hull][1 Crew][3 Upgrades][2 Prestige]
+[6 Hull][1 Crew][3 Upgrades]
 
 **"Convert"**  
 [7]   
 **  
-> [Energy 3]  
-> A, pay X$: Gain X%.  
+> [Cycle] Gain % [Energy 3]  
+> [A] Pay $ - gain %%.  
 
-[6 Hull][1 Crew][3 Upgrades][2 Prestige]
+[6 Hull][1 Crew][3 Upgrades]
 
 **"Control"**  
 [7]   
 **  
-> [Energy 3]  
+> [Cycle] Gain % [Energy 3]  
 > If you control this, your opponent cannot exploit here.  
 
-[6 Hull][1 Crew][3 Upgrades][2 Prestige][1 Infrastructure]
+[6 Hull][1 Crew][3 Upgrades]
 
 **"Miner"**  
 [7]   
 **  
-> [Energy 3]  
-> A: Gain $.  
-> A, pay %: Deal #.  
+> [Cycle] Gain % [Energy 3]  
+> [A] use % - deal #  
 
-[6 Hull][1 Crew][3 Upgrades][2 Prestige]
+[6 Hull][1 Crew][3 Upgrades]
 
 **"Battleship"**  
 [7]   
 **  
-> [Energy 3]  
-> A, pay %%%: ##  
+> [Cycle] Gain % [Energy 3]  
+> [A] Use %%% - deal ##  
 
-[6 Hull][1 Crew][3 Upgrades][2 Prestige]
+[6 Hull][1 Crew][3 Upgrades]
 
 **"Battleship B"**  
 [7]   
 **  
-> [Energy 3]  
-> A, pay %%%: # #  
+> [Cycle] Gain % [Energy 3]  
+> [A] use %%% - deal # twice  
 
-[6 Hull][1 Crew][3 Upgrades][2 Prestige]
+[6 Hull][1 Crew][3 Upgrades]
 
 **"Sniper"**  
 [7]   
 **  
-> [Energy 3]  
-> A, pay %%: # precise.  
+> [Cycle] Gain % [Energy 3]  
+> [A] use %% - deal #(P)  
 
-[6 Hull][1 Crew][3 Upgrades][2 Prestige]
+[6 Hull][1 Crew][3 Upgrades]
 
 **"Sucker"**  
 [7]   
 **  
-> [Energy 3]  
-> A, pay %%: Remove %% from target.  
+> [Cycle] Gain % [Energy 3]  
+> [A] choose a ship and use %% - remove %% from that ship.  
 
-[6 Hull][1 Crew][3 Upgrades][2 Prestige]
+[6 Hull][1 Crew][3 Upgrades]
 
 **"Interdictor"**  
 [7]   
 **  
-> [Energy 3]  
-> Enemy must discard to leave here.  
+> [Cycle] Gain % [Energy 3]  
+> As an additional cost to [M] from this location, your opponent must discard a card.  
 
-[6 Hull][1 Crew][3 Upgrades][2 Prestige][1 Infrastructure]
+[6 Hull][1 Crew][3 Upgrades]
 
 ### Location Cards
 * SMALL: High threshold, low total, +$$
@@ -290,12 +323,12 @@ Each player's ship deck must include exactly three unique ships.
 **Retrograde Terrarium**  
 [2/5][MEDIUM]  
 *Jungle Planet*  
-> [E] Gain $% and draw 1.
+> [E] Gain $%, then if you control this, draw 1 and discard 1.
 
 **Deuterium Ocean**  
 [5/8][LARGE]  
 *Gas Giant*  
-> [E] If you control this, pay % - gain %%%%.
+> [E] If you control this, use % - gain %%%%.
 
 **Anticyclonic Superstorm**  
 [4/8][LARGE]  
@@ -306,7 +339,7 @@ Each player's ship deck must include exactly three unique ships.
 [6/10][LARGE]  
 *Ringed Giant*  
 > [E] Gain %%.  
-> [E] Pay %% - gain $ per your I.  
+> [E] Use %% - gain $ per your I.  
 
 **Telltale Signatures**  
 [-/-][ANOMALY]  
