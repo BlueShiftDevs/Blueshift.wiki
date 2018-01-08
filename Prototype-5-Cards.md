@@ -382,19 +382,19 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 *Crew: Noble*  
 > [3 ☆]  
 > When the last enemy I is destroyed, gain ☆.  
-> ["The Oligarchist"] I  
+> ["The Oligarchist"] You have one additional I here.  
 
 **Susie Orbit**  
 [3][M M]  
 *Crew: Civilian*  
-> [4 ☆]  
+> [2 ☆]  
 > When you **explore**, pay $$ - gain ☆.  
 > ["Intergalactic Reporter"] When this ship gains any ☆, gain $$.  
 
 **Hans R. Fischer**  
 [2][C]    
 *Crew: Civilian*  
-> [1 ☆]  
+> [2 ☆]  
 > After you construct I, if this location is capped, gain ☆.  
 > ["The Architect"] The first time each cycle you place I, gain $.
 
@@ -509,7 +509,13 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > [CONDITION] You destroyed at least two I this cycle.  
 > Your opponent discards two cards at random.
 
+**Assume Control**
+[3][C]  
+> Choose a location you control and that your opponent does not have a ship - take control of one I your opponent controls there.
 
+**Mutually Assured Destruction**  
+[5][E *]  
+> Choose a location - destroy all I you control there, then destroy I your opponent controls there up to the I you lost.
 
 #### Upgrade Cards
 **Card Name**  
@@ -518,23 +524,22 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Text Box
 
 **Photon Lance**  
-[4][A C][2 Hull][Cost 3]  
+[4][A C][2 Hull]  
 *Upgrade: Primary Energy Weapon*  
 > [ENERGY 2]  
 > [A] Pay %% - deal 2 DMG, then OFF this.
 
 **Laser Array**  
-[4][A C][3 Hull][Cost 2]  
+[4][A C][3 Hull]  
 *Upgrade: Primary Energy Weapon*  
 > [ENERGY 2]  
 > [A] Pay % - deal 1 DMG.
 
 **Swarmer Rockets**  
-[5][A A M][1 Hull][Cost 4]  
+[5][A A M][1 Hull]  
 *Upgrade: Primary Kinetic Weapon*  
-> [AMMO 6]  
+> [INSTALL] Pay $$$ - fill [AMMO 6]  
 > [A] Use up to 3 [AMMO] - for each [AMMO] used, deal 1 DMG.  
-> When installed, fill [AMMO].
 
 **EMP Blaster**  
 [4][E *][2 Hull]  
@@ -542,14 +547,14 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > [A] Pay %% and choose an opponent's weapon or shield upgrade - OFF it, then OFF this.  
 
 **Ambient Hardlight Projector**  
-[1][A][Cost 3]  
+[1][A]  
 *Upgrade: Shield*  
 > As an additional cost to ON this, pay %%. 
 > While this is ON, this ship gains 1 Armor.  
 > [CYCLE] OFF this.
 
 **Tessellation Field**  
-[3][*][Cost 2]  
+[3][*]  
 *Upgrade: Shield*  
 > As an additional cost to ON this, pay %%%.  
 > While this is ON, prevent up to 3 DMG - OFF this.
@@ -564,24 +569,24 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > While this ship has any %, it has 1 Armor against *energy weapons*.
 
 **CFP Reactor**  
-[2][M M][Cost 3]  
+[2][M M]  
 *Upgrade: Reactor*  
 > [ENERGY 3]  
 > [CYCLE] Gain %.
 
 **ZPE Exciter**  
-[6][A E M][Cost 5]  
+[6][A E M]  
 *Upgrade: Reactor*  
 > [ENERGY 6]  
 > [CYCLE] Gain %.
 
 **VI Nav Unit**  
-[1][M][Cost 2]  
+[1][M]  
 *Upgrade: Computer*  
 > Before you maneuver this ship, you may look at one adjacent unexplored location.
 
 **Density Probe**  
-[2][E][Cost 2]  
+[2][E]  
 *Upgrade: Scanner*  
 > The first time you gain $ from E this cycle, gain $.
 
