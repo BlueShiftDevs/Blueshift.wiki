@@ -13,7 +13,7 @@
 ## Rules
 
 ### Components
-* The System: A network of locations in the center of the table, constructed by the players at the start of the game. Players interact with the system by maneuvering ships, building infrastructure, and exploiting the resources at each location.
+* The System: A network of locations in the center of the table, constructed by the players at the start of the game. Players interact with the system by maneuvering ships, constructing infrastructure, and exploiting the resources at each location.
 * Locations: The cards that comprise the system. They begin play face down and are explored as players maneuver ships to them for the first time. Locations can host both ships and infrastructure, and typically provide players with natural resources that can be harvested through exploit abilities. They can also be controlled by a given player, possibly earning them a victory point at the end of each cycle.
 * Ships: Each player has access to three ships: one that is placed at game start, and two that are shuffled into the fleet deck. Players interact with their own ships by resolving actions, installing upgrades, and deploying crew. Ships are represented in two ways: by their ship card in front of their owner, which describes their various abilities and statistics, and by their token, which is placed on the location the ship is currently occupying. Ship cards can host upgrade and crew cards up to the listed amount on each ship.
 * Fleet Decks: Each player owns a fleet deck, which represents their fleet as it is arriving in the system. The fleet deck is comprised of ships, upgrades, crew, and events. Players will refill their bank from the top of their fleet deck each cycle.
@@ -24,7 +24,7 @@
 * Energy (%): Ships and upgrades can have the capacity to store energy cubes. Energy is normally generated at the end of the cycle and can also be gathered in other ways. Energy is used to pay for most abilities and effects on ships and upgrades.
 * Prestige (☆): Prestige is an abstraction of how well a player is performing in this new system in the eyes of his faction. Each player owns a pool of prestige cubes, and many cards can host prestige cubes. Since the factions are diverse and have different goals, prestige is not always earned in the same way, but the first player to accumulate 10☆ on their side of the play area wins the game immediately.
 * Damage (#): Damage is an abstraction of the results of danger and violence in the void of space. All ships and many upgrades have a hull strength. These cards can accumulate damage up to their hull strength, at which point they are immediately discarded.
-* Infrastructure (I): Infrastructure is an abstraction of the amount of control a player has over a location, and his ability to exploit its resources. Infrastructure cubes are placed with the Build action on locations with available capacity and where the acting player has at least one ship. 
+* Infrastructure (I): Infrastructure is an abstraction of the amount of control a player has over a location, and his ability to exploit its resources. Infrastructure cubes are placed with the Construct action on locations with available capacity and where the acting player has at least one ship. 
 
 ### Game Start
 1. Players flip the first player marker to determine who is first player.
@@ -42,7 +42,7 @@
 1. [DRAW PHASE] Players draw up to their hand sizes (normally 5) simultaneously.
 2. [ACTION PHASE] Players alternate playing and purchasing cards, starting with the first player, and continuing until both players have passed.
 3. [CONTROL PHASE] The player controlling the most locations gains ☆ equal to the difference between the number of locations he controls and the number of locations his opponent controls.
-4. [CYCLE ENDS] Cycle effects resolve. 
+4. [CYCLE ENDS] Cycle effects resolve. // add: Turn all OFF cards ON.
 5. The first player token changes hands, and the next cycle begins.
 
 ### Game End and ☆Prestige
@@ -87,7 +87,7 @@ Once an option is chosen and fully resolved, it becomes the inactive player's tu
 > Resolve the event card's text box, then discard the event  
 
 > #### Ships
-> Choose a location where you have a ship or control and place the token belonging to the ship you are resolving on your side of the chosen location card, then place the resolving ship's card in front of you face up  
+> Choose a location where you have a ship or control - place the token belonging to the ship you are resolving on your side of the chosen location card, then place the resolving ship's card in front of you face up  
 
 > #### Upgrades
 > Choose a ship you control - discard upgrades from it until the ship has enough upgrade capacity to accommodate the upgrade card you are resolving, then attach the upgrade card to the chosen ship face up
@@ -96,13 +96,13 @@ Once an option is chosen and fully resolved, it becomes the inactive player's tu
 ### Action Resolution
 When resolving an action, the active player may choose not to resolve the action and gain $ instead.
 > #### Activate 
-> Choose one:
-> * Choose a card you control that is OFF - flip the card back to ON 
+> Choose one: // remove this
+> * Choose a card you control that is OFF - flip the card back to ON  // remove this
 > * Choose one Activate ability on a card you control and can afford, then pay all costs - resolve all text following the cost  
 
 > #### Construct
-> Choose one:
-> * Choose a ship you control - remove one damage cube from it or any one of its upgrades
+> Choose one: // remove this
+> * Choose a ship you control - remove one damage cube from it or any one of its upgrades // remove this
 > * Choose one location where you have a ship or control and that has an open infrastructure slot - place one infrastructure token on your side of the chosen location  
 
 > #### Exploit
