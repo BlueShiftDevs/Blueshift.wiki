@@ -53,8 +53,8 @@
 * Crew cards often have effects that allow players to place prestige on them.
 * Anomalies often have effects that allow players to place prestige on ships.
 
-### Step 3: The Action Phase
-During step 3 of the cycle, players alternate taking turns starting with the first player; when a player is taking a turn, he is the active player and his opponent is the inactive player. 
+### Step 2: The Action Phase
+During step 2 of the cycle, players alternate taking turns starting with the first player; when a player is taking a turn, he is the active player and his opponent is the inactive player. 
 > Choose one: 
 > * Choose a card from your hand - play it
 > * Purchase a card from your bank
