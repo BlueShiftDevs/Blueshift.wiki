@@ -213,7 +213,8 @@ Each player's ship deck must include exactly three unique ships.
 [7]   
 **  
 > [Cycle] Gain % [Energy 3]  
-> When this explores a location, gain %, then draw 1 and discard 1.  
+> When this explores a location, draw 1 and discard 1.  
+> [A] Use % - [M] this.
 
 [6 Hull][1 Crew][3 Upgrades]
 
@@ -262,6 +263,7 @@ Each player's ship deck must include exactly three unique ships.
 **  
 > [Cycle] Gain % [Energy 3]  
 > If you control this, your opponent cannot exploit here.  
+> [A] Use % - deal # to infrastructure.
 
 [6 Hull][1 Crew][3 Upgrades]
 
@@ -269,6 +271,7 @@ Each player's ship deck must include exactly three unique ships.
 [7]   
 **  
 > [Cycle] Gain % [Energy 3]  
+> [Cycle] Use % - gain $. //not a fan of this
 > [A] use % - deal #  
 
 [6 Hull][1 Crew][3 Upgrades]
@@ -310,6 +313,14 @@ Each player's ship deck must include exactly three unique ships.
 **  
 > [Cycle] Gain % [Energy 3]  
 > As an additional cost to [M] from this location, your opponent must discard a card.  
+
+[6 Hull][1 Crew][3 Upgrades]  
+
+**"Carrier"**  
+[7]   
+**  
+> [Cycle] Gain % [Energy 3]  
+> When you purchase a ship, you may put it into play here.  
 
 [6 Hull][1 Crew][3 Upgrades]
 
