@@ -39,13 +39,11 @@
 10. Begin the first cycle and repeat until the game ends.
 
 ### Cycle Structure
-1. Players draw up to their hand sizes (normally 5) simultaneously.
-2. Players refill their banks up to their bank sizes (normally 3) simultaneously.
-3. Players alternate playing and purchasing cards, starting with the first player, and continuing until both players have passed.
-4. The player controlling the most locations gains ☆ equal to the difference between the number of locations he controls and the number of locations his opponent controls.
-5. Cycle effects resolve.
-6. Players may choose any number of cards in their bank, pay $ equal to the number of cards chosen, and shuffle the chosen cards into their bank decks.  
-7. The first player token changes hands, and the next cycle begins.
+1. [DRAW PHASE] Players draw up to their hand sizes (normally 5) simultaneously.
+2. [ACTION PHASE] Players alternate playing and purchasing cards, starting with the first player, and continuing until both players have passed.
+3. [CONTROL PHASE] The player controlling the most locations gains ☆ equal to the difference between the number of locations he controls and the number of locations his opponent controls.
+4. [CYCLE ENDS] Cycle effects resolve. 
+5. The first player token changes hands, and the next cycle begins.
 
 ### Game End and ☆Prestige
 * The game ends immediately when one player achieves 10 prestige, or when a player has no presence at any location.
@@ -55,37 +53,66 @@
 * Crew cards often have effects that allow players to place prestige on them.
 * Anomalies often have effects that allow players to place prestige on ships.
 
-### The Player Turn
-During step 3 of the cycle, players alternate taking turns. To take a turn, the player chooses one of three options:
-* Play a card from their hand
-* Purchase a card from their bank
-* Pass  
+### Step 3: The Action Phase
+During step 3 of the cycle, players alternate taking turns starting with the first player; when a player is taking a turn, he is the active player and his opponent is the inactive player. 
+> Choose one: 
+> * Choose a card from your hand - play it
+> * Purchase a card from your bank
+> * Wipe your bank
+> * Pass  
 
-> #### Playing cards
-> Cards in Blueshift are dual-purpose. When a player chooses to play a card, he chooses one of two options:
-> * Resolve the card's text box - resolve the card following the instructions for its type.
-> * Resolve the card's action icons - resolve each action one at a time, in any order.   
-> After resolving the chosen option, the card is placed in the player's discard pile.
+Once an option is chosen and fully resolved, it becomes the inactive player's turn and the process repeats. If a player passes, the other player may take actions one after the other until he also passes. At this point the Action Phase is complete.
 
-> #### Purchase a card from the bank
-> 1. Pay resources equal to the card's purchase cost
-> 2. Place the purchased card into your discard pile.
+> #### Playing a card
+> Choose one:
+> * Resolve the card following the instructions for its type
+> * Resolve the actions on the card one at a time, in any order 
+
+> #### Purchasing a card from your bank
+> Pay $ equal to the card's purchase cost - discard the purchased card, then draw the top card of your fleet deck and add it to your bank
+
+> #### Wiping your bank
+> Pay $$ - place all cards in your bank on the bottom of your fleet deck, then draw that number of cards from your fleet deck and add them to your bank, then shuffle your fleet deck
 
 > #### Passing
-> When you choose to pass, immediately discard any cards remaining in your hand. You cannot play or purchase any more cards for the rest of the cycle. Typically a player only passes when they have no more cards left to play, and cannot afford or do not wish to purchase any cards from their bank.
+> You cannot play or purchase any more cards for the rest of the cycle.  
+> Discard any cards remaining in your hand.  
 
 ### Card Type Resolution
-* Crew: The player chooses a ship they control with enough available crew slots to accommodate the crew card. The player may choose any number of crew on the target ship and move them to any other ship they control with adequate slots that is on the same location as the target ship to make room for the new crew card. The player attaches the crew card to the target ship face up.
-* Events: Resolve the event card's text box. Then, discard the event.
-* Ships: The player places the ship card in their ship area and retrieves the ship's unique token. The player chooses a location they have a ship or control and places the ship's token on their side of the target location card.
-* Upgrades: The player chooses a ship they control with enough available upgrade slots to accommodate the upgrade card. The player may choose any number of existing upgrades on the target ship and discard them to make room for the new upgrade card. The player attaches the upgrade card to the target ship face up.
+> #### Crew
+> Choose a ship you control with enough available crew slots to accommodate the crew card - attach the crew card to the chosen ship face up  
+
+> #### Events
+> If the event has any conditions, they must be fulfilled in order to resolve the card   
+> Resolve the event card's text box, then discard the event  
+
+> #### Ships
+> Choose a location where you have a ship or control and place the token belonging to the ship you are resolving on your side of the chosen location card, then place the resolving ship's card in front of you face up  
+
+> #### Upgrades
+> Choose a ship you control - discard upgrades from it until the ship has enough upgrade capacity to accommodate the upgrade card you are resolving, then attach the upgrade card to the chosen ship face up
+
 
 ### Action Resolution
 When resolving an action, the active player may choose not to resolve the action and gain $ instead.
-* Activate: The player either ONs an OFF card they control, or chooses one Activate effect on a card they control and can afford; the player pays all costs, and then resolves all text following the cost.
-* Construct: The player chooses one location where they have a ship or control and that has an open infrastructure slot. The player places one infrastructure token on their side of the chosen location card.
-* Exploit: The player chooses one Exploit effect on a location which they have a ship or control and can afford. The player pays all costs, and the resolves all text following the cost.
-* Maneuver: The player chooses one ship they control. The player chooses a location orthogonally adjacent to the location occupied by the chosen ship. The player moves the target ship's token to their side of the target location card. If the location is unexplored, the player explores it.
+> #### Activate 
+> Choose one:
+> * Choose a card you control that is OFF - flip the card back to ON 
+> * Choose one Activate ability on a card you control and can afford, then pay all costs - resolve all text following the cost  
+
+> #### Construct
+> Choose one:
+> * Choose a ship you control - remove one damage cube from it or any one of its upgrades
+> * Choose one location where you have a ship or control and that has an open infrastructure slot - place one infrastructure token on your side of the chosen location  
+
+> #### Exploit
+> Choose one Exploit effect on a location where you have a ship or control, then pay all costs - resolve all text following the cost  
+
+> #### Maneuver
+> Choose one:
+> * Choose one ship you control and one location orthogonally adjacent to that ship - move the ship's token to your side of the chosen location, then if the location is unexplored, explore it
+> * [PROBABLY DELETE ME] Choose one crew you control and a ship at the same location that the chosen crew is not occupying and that has enough open crew spaces to accommodate the crew - move the crew to the chosen ship
+> * Choose a location where you have at least two ships - redistribute any amount of crew, upgrades, and energy between the ships you control at the chosen location, respecting all rules for crew, upgrade, and energy capacities
 
 ### Exploring
 When a player moves a ship token to a location card for the first time, he flips the location face up. He then resolves any exploration effects, and the location is considered explored.
@@ -188,7 +215,7 @@ Each player's ship deck must include exactly three unique ships.
 [7]   
 **  
 > [Cycle] Gain % [Energy 3]  
-> When this explores a location, draw 1 and gain %.  
+> When this explores a location, gain %, then draw 1 and discard 1.  
 
 [6 Hull][1 Crew][3 Upgrades]
 
@@ -196,8 +223,7 @@ Each player's ship deck must include exactly three unique ships.
 [7]   
 **  
 > [Cycle] Gain % [Energy 3]  
-> When an I you control would be destroyed, use % - prevent the destruction.
-> THIS CARD CAN ACTUALLY USE ITS ENERGY BAR AS HP BECAUSE YOU CAN CHOOSE TO ASSIGN DAMAGE TO INFRASTRUCTURE SHIT  
+> When an I you control would be destroyed, use % - prevent the destruction.  
 
 [6 Hull][1 Crew][3 Upgrades]
 
@@ -404,8 +430,8 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 *Event: Card Subtypes (Dev Tags)*  
 > Text Box
 
-**Research Grant**  
-[1][A]  
+**UPDATE ME Research Grant**  
+[4][A]  
 *Event: Subsidy*  
 > Choose a card in your bank with a research cost of 3 or less - add the card to your hand.  
 
@@ -501,7 +527,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 **Economy of Scale**  
 [5][A E M]  
 *Event: Construct*  
-> C up to your I here.  
+> Choose a location - place I up to your I there.  
 
 **Disrupt Logistics**  
 [3][*]  
@@ -527,7 +553,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 [4][A C][2 Hull]  
 *Upgrade: Primary Energy Weapon*  
 > [ENERGY 2]  
-> [A] Pay %% - deal 2 DMG, then OFF this.
+> [A] Pay %% - deal 3 DMG, then OFF this.
 
 **Laser Array**  
 [4][A C][3 Hull]  
