@@ -109,10 +109,8 @@ When resolving an action, the active player may choose not to resolve the action
 > Choose one Exploit effect on a location where you have a ship or control, then pay all costs - resolve all text following the cost  
 
 > #### Maneuver
-> Choose one:
-> * Choose one ship you control and one location orthogonally adjacent to that ship - move the ship's token to your side of the chosen location, then if the location is unexplored, explore it
-> * [PROBABLY DELETE ME] Choose one crew you control and a ship at the same location that the chosen crew is not occupying and that has enough open crew spaces to accommodate the crew - move the crew to the chosen ship
-> * Choose a location where you have at least two ships - redistribute any amount of crew, upgrades, and energy between the ships you control at the chosen location, respecting all rules for crew, upgrade, and energy capacities
+> Choose one ship you control and one location orthogonally adjacent to that ship - move the ship's token to your side of the chosen location, then if the location is unexplored, explore it
+
 
 ### Exploring
 When a player moves a ship token to a location card for the first time, he flips the location face up. He then resolves any exploration effects, and the location is considered explored.
@@ -541,7 +539,14 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 
 **Mutually Assured Destruction**  
 [5][E *]  
-> Choose a location - destroy all I you control there, then destroy I your opponent controls there up to the I you lost.
+> Choose a location - destroy all I you control there, then destroy I your opponent controls there up to the I you lost.  
+
+**Reconfigure**  
+[1][M]  
+> Choose a location where you have at least two ships - redistribute any amount of crew, upgrades, and energy between the ships you control at the chosen location, respecting crew, upgrade, and energy capacities.  
+
+Effect to add to some events that are niche, after their main resolution:  
+> Pay $ - place this on top of your deck.
 
 #### Upgrade Cards
 **Card Name**  
