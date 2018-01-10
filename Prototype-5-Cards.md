@@ -115,20 +115,43 @@ When resolving an action, the active player may choose not to resolve the action
 ### Exploring
 When a player moves a ship token to a location card for the first time, he flips the location face up. He then resolves any exploration effects, and the location is considered explored.
 
-### Dealing and Receiving Damage
-* Normally, damage is assigned by the receiving player (the major exceptions being precision, targeted and area damage). For each source of damage, the receiving player picks a single applicable target to apply the damage to.
-* Damage can only be assigned to infrastructure and cards with hull at the location the damage is being dealt and controlled by the player receiving the damage.
-* If the receiver has the ability to Cancel damage, they may use it when applicable while assigning damage to prevent assigning the appropriate amount of damage.
-* If damage is assigned to an infrastructure token, it is destroyed and its token is returned to the token pool.
-* If damage is assigned to a card with hull strength and the total damage assigned to the card is ever equal to or exceeds the hull strength, the card is destroyed and discarded.
-* After a target is destroyed, any extra damage dealt is not resolved and is considered not to be dealt.
-* Precision damage is applied by the attacker. The rules for resolving it are below.
-* Targeted damage is applied by the receiver according to its restrictions. Damage is targeted when it lists specific requirements for its targeting.
-* Area damage is applied by the receiver in any order of their choosing, but once each to all valid targets.  
- 
-If the damage source is another player (called the attacker), the attacker and the receiving player (called the defender) take the following steps:  
-1. The attacker applies all precision damage, one point at a time, to targets of their choice.
-2. The defender applies all remaining damage as normal.
+### Damage    
+> #### Dealing Damage
+> When you deal damage, choose one:
+> * Choose an infrastructure controlled by your opponent at the location the damage was dealt - if you would deal at least one damage, destroy it.
+> * Choose a ship controlled by your opponent at the location the damage was dealt - your opponent assigns the damage to the ship.  
+
+> #### Assigning Damage To Ships
+> For each individual source of damage, choose one:
+> * Place damage cubes on the ship card equal to the full amount of damage being assigned, then if the ship has damage greater than or equal to its hull strength, destroy it.
+> * Place damage cubes on a card attached to the ship that has hull strength equal to the full amount of damage being assigned, then if the card has damage greater that or equal to its hull strength, destroy it.  
+
+> #### Preventing Damage and Armor
+> When you are assigning damage, you may have abilities or effects that allow you to prevent damage; this is the window they may be used in. For each point of damage prevented, place one less cube. Then, if the card that is being assigned damage has any amount of armor, place one less cube for each point of armor.  
+> **IMPORTANT**: Prevention effects **must** be used before damage is mitigated by armor.
+
+> #### Precision Damage
+> When your opponent would assign precision damage to a ship, you assign that damage instead.  
+
+> #### Targeted Damage
+> If a source of damage specifies a specific target, both the player dealing the damage and the player assigning the damage must choose a valid target.  
+>  
+> **Example**: `Deal # to infrastructure` To resolve this, the player dealing the damage must choose infrastructure controlled by his opponent; he cannot deal damage to his opponent's ships with this source.  
+>  
+> **Example**: `Deal # to upgrades` To resolve this, the player dealing the damage must choose a ship controlled by his opponent with upgrades that have hull strength, and his opponent must choose to assign the damage to upgrades attached to the chosen ship; this damage cannot be assigned to the ship itself, or to a ship without upgrades.
+
+> #### Unpreventable Damage
+> When you are assigning unpreventable damage, you may not use any abilities or effects that allow you to prevent damage. 
+
+> #### Damage dealt to more than one target
+> When a damage source would be assigned to more than one target, the player assigning the damage chooses the order in which to assign damage to the targets.  
+>   
+> **Example**: `Deal # to each upgrade on a ship` To resolve this, the player dealing the damage chooses the ship, and the player assigning the damage places one cube on each of his upgrades with hull strength, in any order of his choosing.
+
+> #### Damage dealt multiple times
+> When an effect specifies that damage is dealt multiple times, each time is resolved as a separate source of damage.  
+>  
+> **Example**: `Deal ## twice` To resolve this, the player dealing the damage chooses a valid target and the player taking the damage assigns it as normal, then they repeat the process a second time. 
 
 ### Control and Ownership
 * Players begin in control of all ships in their ship area and all cards attached to those ships. These cards can change control over the course of the game.
