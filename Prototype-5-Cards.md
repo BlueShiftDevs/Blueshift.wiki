@@ -584,6 +584,10 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 [1][M]  
 > Choose a location where you have at least two ships - redistribute any amount of crew, upgrades, and energy between the ships you control at the chosen location, respecting crew, upgrade, and energy capacities.  
 
+**Target Lock**  
+[3][*]  
+Resolve [A] on a **weapon** upgrade - any [#] dealt gains **accurate**.
+
 Effect to add to some events that are niche, after their main resolution:  
 > Pay [$] - place this on top of your deck.
 
