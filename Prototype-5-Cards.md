@@ -665,6 +665,12 @@ Effect to add to some events that are niche, after their main resolution:
 *Upgrade: Compartment*  
 > When you draw up your hand, discard up to two cards - draw that many cards.
 
+**Synchronization Matrix**  
+[2][A][0 Slots]  
+*Upgrade: Computer*  
+> [CONDITION] The ship you attach this to must have no free upgrade capacity.  
+> [CYCLE] Gain %.
+
 ### Action Chart
 
 | $ Cost  | Actions |
