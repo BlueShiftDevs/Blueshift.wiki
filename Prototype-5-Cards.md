@@ -16,7 +16,7 @@
 * The System: A network of locations in the center of the table, constructed by the players at the start of the game. Players interact with the system by maneuvering ships, constructing infrastructure, and exploiting the resources at each location.
 * Locations: The cards that comprise the system. They begin play face down and are explored as players maneuver ships to them for the first time. Locations can host both ships and infrastructure, and typically provide players with natural resources that can be harvested through exploit abilities. They can also be controlled by a given player, possibly earning them a victory point at the end of each cycle.
 * Ships: Each player has access to three ships: one that is placed at game start, and two that are shuffled into the fleet deck. Players interact with their own ships by resolving actions, installing upgrades, and deploying crew. Ships are represented in two ways: by their ship card in front of their owner, which describes their various abilities and statistics, and by their token, which is placed on the location the ship is currently occupying. Ship cards can host upgrade and crew cards up to the listed amount on each ship.
-* Fleet Decks: Each player owns a fleet deck, which represents their fleet as it is arriving in the system. The fleet deck is comprised of ships, upgrades, crew, and events. Players will refill their bank from the top of their fleet deck each cycle.
+* Fleet Decks: Each player owns a fleet deck, which represents their fleet as it is arriving in the system. The fleet deck is comprised of two ships and 30 cards that are a mix of upgrades, crew, and events. Players will refill their bank from the top of their fleet deck each cycle. 
 * Banks: Each player owns a bank of cards (typically 3). These cards can be purchased during the cycle and added to a player's discard pile, and the bank is refreshed at the end of each cycle. Players can also pay resources to remove unwanted cards from their bank in order to make room for new cards.
 * Play Decks: Each player owns a play deck, which begins the game as only ten cards. Whenever the player needs to draw cards from the play deck and it is empty, that player shuffles his discard pile, flips if face down, and it becomes the new play deck. As players purchase cards from their banks, their play decks will grow.
 * Hands: Each player owns a hand of cards that is replenished from the play deck at the start of each cycle, played out over the course of the cycle into the discard pile, and then finally fully discarded at the end of the cycle.
@@ -39,10 +39,10 @@
 10. Begin the first cycle and repeat until the game ends.
 
 ### Cycle Structure
-1. [DRAW PHASE] Players draw up to their hand sizes (normally 5) simultaneously.
+1. [DRAW PHASE] Players draw 5 cards from their play decks simultaneously.
 2. [ACTION PHASE] Players alternate playing and purchasing cards, starting with the first player, and continuing until both players have passed.
 3. [CONTROL PHASE] The player controlling the most locations gains ☆ equal to the difference between the number of locations he controls and the number of locations his opponent controls.
-4. [CYCLE ENDS] Cycle effects resolve. // add: Turn all OFF cards ON.
+4. [CYCLE ENDS] Cycle effects resolve, then turn all OFF cards ON.
 5. The first player token changes hands, and the next cycle begins.
 
 ### Game End and ☆Prestige
@@ -96,14 +96,10 @@ Once an option is chosen and fully resolved, it becomes the inactive player's tu
 ### Action Resolution
 When resolving an action, the active player may choose not to resolve the action and gain $ instead.
 > #### Activate 
-> Choose one: // remove this
-> * Choose a card you control that is OFF - flip the card back to ON  // remove this
-> * Choose one Activate ability on a card you control and can afford, then pay all costs - resolve all text following the cost  
+> Choose one Activate ability on a card you control and can afford, then pay all costs - resolve all text following the cost  
 
 > #### Construct
-> Choose one: // remove this
-> * Choose a ship you control - remove one damage cube from it or any one of its upgrades // remove this
-> * Choose one location where you have a ship or control and that has an open infrastructure slot - place one infrastructure token on your side of the chosen location  
+> Choose one location where you have a ship or control and that has an open infrastructure slot - place one infrastructure token on your side of the chosen location  
 
 > #### Exploit
 > Choose one Exploit effect on a location where you have a ship or control, then pay all costs - resolve all text following the cost  
@@ -126,22 +122,29 @@ When a player moves a ship token to a location card for the first time, he flips
 > * Place damage cubes on the ship card equal to the full amount of damage being assigned, then if the ship has damage greater than or equal to its hull strength, destroy it.
 > * Place damage cubes on a card attached to the ship that has hull strength equal to the full amount of damage being assigned, then if the card has damage greater that or equal to its hull strength, destroy it.  
 
-> #### Preventing Damage and Armor
-> When you are assigning damage, you may have abilities or effects that allow you to prevent damage; this is the window they may be used in. For each point of damage prevented, place one less cube. Then, if the card that is being assigned damage has any amount of armor, place one less cube for each point of armor.  
-> **IMPORTANT**: Prevention effects **must** be used before damage is mitigated by armor.
+> #### Preventing Damage and Armored
+> When you are assigning damage, you may have abilities or effects that allow you to prevent damage; this is the window they may be used in. For each point of damage prevented, place one less cube. Then, if the card that is being assigned damage is armored, place one less cube.  
+> **IMPORTANT**: Prevention effects **must** be used before damage is mitigated by armored.
 
-> #### Precision Damage
-> When your opponent would assign precision damage to a ship, you assign that damage instead.  
+> #### Accurate Damage
+> When your opponent would assign accurate damage to a ship, you assign that damage instead.  
 
-> #### Targeted Damage
+> #### Piercing Damage
+> When you are assigning piercing damage, you may not use any abilities or effects that allow you to prevent damage, other than armored. 
+>  
+> **Example**: `Deal # (piercing)` When assigning this damage, you may not use any ability that prevents damage, such as `Prevent ## - OFF this`.
+
+> #### Devastating Damage
+> When you are assigning devastating damage, if you choose to assign it to a card attached to the ship and the damage would exceed the hull strength of the card, the damage is assigned as normal to the upgrade and then remainder of the damage is immediately placed on the ship. 
+>  
+> **Example**: An opponent chooses your ship and resolves `Deal ### (devastating)`. When assigning this damage, you choose to assign the damage to an upgrade with 2 [HULL] strength remaining. The upgrade is destroyed, and then the remaining point of damage is placed on your ship.
+
+> #### Damage that specifies a specific target
 > If a source of damage specifies a specific target, both the player dealing the damage and the player assigning the damage must choose a valid target.  
 >  
 > **Example**: `Deal # to infrastructure` To resolve this, the player dealing the damage must choose infrastructure controlled by his opponent; he cannot deal damage to his opponent's ships with this source.  
 >  
 > **Example**: `Deal # to upgrades` To resolve this, the player dealing the damage must choose a ship controlled by his opponent with upgrades that have hull strength, and his opponent must choose to assign the damage to upgrades attached to the chosen ship; this damage cannot be assigned to the ship itself, or to a ship without upgrades.
-
-> #### Unpreventable Damage
-> When you are assigning unpreventable damage, you may not use any abilities or effects that allow you to prevent damage. 
 
 > #### Damage dealt to more than one target
 > When a damage source would be assigned to more than one target, the player assigning the damage chooses the order in which to assign damage to the targets.  
@@ -152,6 +155,8 @@ When a player moves a ship token to a location card for the first time, he flips
 > When an effect specifies that damage is dealt multiple times, each time is resolved as a separate source of damage.  
 >  
 > **Example**: `Deal ## twice` To resolve this, the player dealing the damage chooses a valid target and the player taking the damage assigns it as normal, then they repeat the process a second time. 
+
+
 
 ### Control and Ownership
 * Players begin in control of all ships in their ship area and all cards attached to those ships. These cards can change control over the course of the game.
@@ -204,7 +209,7 @@ Each player's ship deck must include exactly three unique ships.
 [9]   
 *Light Frigate*  
 > [Energy 3]  
-> [A] Pay %% - deal 1x2 DMG to I.   
+> [A] Pay %% - deal # twice to I.   
 
 [7 Hull][1 Crew][2 Upgrades]  
 
@@ -228,7 +233,7 @@ Each player's ship deck must include exactly three unique ships.
 [11]   
 *Battleship*  
 > [Energy 6]  
-> [A] Pay %%% - deal 2 DMG.   
+> [A] Pay %%% - deal ##.   
 
 [8 Hull][2 Crew][3 Upgrades]  
 
@@ -422,39 +427,39 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Text Box
 
 **Admiral Olar Magnusson**  
-[5][A M M]  
+[5][A][M][M]  
 *Crew: Military*  
 > [4 ☆]   
-> When you destroy a ship, gain ☆☆.  
-> ["Dark Star"] Weapons cost $ less to install on this ship.  
+> When you destroy a ship, gain [☆][☆].  
+> ["Dark Star"] **Weapon** upgrades cost [$] less to purchase.  
 
 **Dr. Lexi Condos**  
-[4][A E]  
+[4][A][E]  
 *Crew: Civilian*  
 > [2 ☆]  
-> When this ship gains ☆ from an anomaly, gain ☆.  
-> ["Fearless Researcher"] [CYCLE] If you have full control here, gain %%.  
+> When this ship gains [☆] from an anomaly, gain [☆].  
+> ["Fearless Researcher"] [CYCLE] If you have full control here, gain [%][%].  
 
 **Baron Magnus**  
-[5][* E]  
+[5][*][E]  
 *Crew: Noble*  
 > [3 ☆]  
-> When the last enemy I is destroyed, gain ☆.  
-> ["The Oligarchist"] You have one additional I here.  
+> When the last enemy [I] is destroyed here, gain [☆].  
+> ["The Oligarchist"] You have one additional [I] here.  
 
 **Susie Orbit**  
-[3][M M]  
+[3][M][M]  
 *Crew: Civilian*  
 > [2 ☆]  
-> When you **explore**, pay $$ - gain ☆.  
-> ["Intergalactic Reporter"] When this ship gains any ☆, gain $$.  
+> When you **explore**, pay [$] - gain [☆].  
+> ["Intergalactic Reporter"] When this ship gains any [☆], gain [$][$].  
 
 **Hans R. Fischer**  
 [2][C]    
 *Crew: Civilian*  
 > [2 ☆]  
-> After you construct I, if this location is capped, gain ☆.  
-> ["The Architect"] The first time each cycle you place I, gain $.
+> After you construct [I], if this location is full, gain [☆].  
+> ["The Architect"] The first time each [CYCLE] you place [I], gain [$].
 
 #### Event Cards
 **Card Name**  
@@ -465,17 +470,17 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 **UPDATE ME Research Grant**  
 [4][A]  
 *Event: Subsidy*  
-> Choose a card in your bank with a research cost of 3 or less - add the card to your hand.  
+> Choose a card in your bank with a cost of 3 or less - add the card to your hand.  
 
 **Standard Installation**  
 [2][C]  
 *Event: Subsidy*  
-> Play an Upgrade, reducing the cost by $$$$. 
+> Play an upgrade, reducing the cost by [$][$][$][$]. 
 
-**Remote Fracking**  
-[4][E E]  
+**Remote Fracking HOLY SHIT THIS CARD IS WAY TOO GOOD**  
+[4][E][E]  
 *Event: Remote Exploit*  
-> Choose a planet you control - for each I there, E.    
+> Choose a **planet** you control - for each [I] there resolve [E] at that location.    
 
 **Into the Void**  
 [3][*]  
@@ -483,17 +488,17 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Eject a card in your hand - draw 1.    
 
 **Liquidation**  
-[7][C C *]  
+[7][C][C][*]  
 *Event: Eject*  
-> Eject three cards in your discard - gain $$$.    
+> Eject three cards in your discard - gain [$][$][$].    
 
-**Retrofit**  
+**Retrofit PROBABLY TOO WEAK**  
 [3][*]  
 *Event: Eject*  
-> Eject a card in your hand - buy a card from your bank, reducing the cost by the research cost of the ejected card.    
+> Eject a card in your hand - buy a card from your bank, reducing the cost by the cost of the ejected card.    
 
 **Galactic Designs**  
-[4][* M]  
+[4][*][M]  
 *Event: Draw*  
 > Draw 2.    
 
@@ -501,86 +506,86 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 [0][-]  
 *Event: Eject, Tutor, Discard tutor*  
 > Choose one:  
-> * Eject a card in your bank - search the top 5 cards of your fleet deck for a Crew and add it to your bank.    
-> * Eject a card in your hand - search your discard for a Crew and add it to your hand.    
+> * Eject a card in your bank - search the top 5 cards of your fleet deck for a crew and add it to your bank.    
+> * Eject a card in your hand - search your discard for a crew and add it to your hand.    
 
 **Barrage**  
 [3][A]  
 *Event: Barrage*  
-> [CONDITION] You have at least 3 cards in hand.   
-> Discard your hand - resolve A A A. Use these A only on weapon abilities.    
+> [CONDITION] You have at least 2 cards in hand.   
+> Discard your hand - resolve [A][A][A]. Use these [A] only on **weapon** abilities.    
 
 **Repurpose**  
 [2][E]  
 *Event: Sacrifice*  
-> Destroy an Upgrade - gain $$$.    
+> Destroy an upgrade - gain [$][$][$].    
 
 **QE-guided Spacefold**  
-[3][M M]  
+[3][M][M]  
 *Event: Move*  
 > Choose two ships you control - swap their tokens.
 
 **Home Beacon**  
 [3][C]  
 *Event: Move*  
-> Pay % - move the paying ship to a location you fully control.  
+> Use [%] - move the ship that used [%] to a location you fully control.  
 
 **Distress Signal**  
 [2][M]  
 *Event: Move*  
-> [CONDITION] One of your I was destroyed this cycle.  
-> Pay % - move the paying ship to that location.  
+> [CONDITION] One of your [I] was destroyed this [CYCLE].  
+> Use [%] - move the ship that used [%] to location your [I] was destroyed.  
 
 **Rapid Repairs**  
 [3][C]  
 *Event: Repair*  
-> Pay up to %%% - for each % paid, **repair** 2.
+> Use up to [%][%][%] - for each [%] used, **repair** twice.
 
 **Requisitioning**  
-[4][C E]  
+[4][C][E]  
 *Event: Repair*  
-> Choose a location - **repair** 1 for each I you have there.  
+> Choose a location - **repair** 1 for each [I] you have there.  
 
 **Maintenance Protocol**  
 [1][A]  
 *Event: Repair*  
-> Choose a ship - **repair** up to 4, minus 1 for each %.  
+> Choose a ship - **repair** up to four times, minus one for each [%] on the chosen ship.  
 
 **Emergency Repairs**  
 [1][C]  
 *Event: Repair*  
-> Discard up to 3 cards - **repair** 2 for each discarded card.  
+> Discard up to 3 cards - **repair** twice for each discarded card.  
 
 **Spare No Expense**  
-[5][C *]  
+[5][C][*]  
 *Event: Repair*  
-> Pay X$ - for each $ paid, **repair** 1.  
+> Pay X[$] - for each [$] paid, **repair** once.  
 
 **Economy of Scale**  
-[5][A E M]  
+[5][A][E][M]  
 *Event: Construct*  
-> Choose a location - place I up to your I there.  
+> Choose a location - place [I] up to your [I] there.  
 
 **Disrupt Logistics**  
 [3][*]  
 *Event: Advantage*  
-> [CONDITION] You destroyed at least two I this cycle.  
+> [CONDITION] You destroyed at least two [I] this cycle.  
 > Your opponent discards two cards at random.
 
 **Assume Control**
 [3][C]  
-> Choose a location you control and that your opponent does not have a ship - take control of one I your opponent controls there.
+> Choose a location you control and that your opponent does not have a ship - take control of one [I] your opponent controls there.
 
 **Mutually Assured Destruction**  
-[5][E *]  
-> Choose a location - destroy all I you control there, then destroy I your opponent controls there up to the I you lost.  
+[5][E][*]  
+> Choose a location - destroy all [I] you control there, then destroy [I] your opponent controls there up to the [I] you lost.  
 
 **Reconfigure**  
 [1][M]  
 > Choose a location where you have at least two ships - redistribute any amount of crew, upgrades, and energy between the ships you control at the chosen location, respecting crew, upgrade, and energy capacities.  
 
 Effect to add to some events that are niche, after their main resolution:  
-> Pay $ - place this on top of your deck.
+> Pay [$] - place this on top of your deck.
 
 #### Upgrade Cards
 **Card Name**  
@@ -589,61 +594,59 @@ Effect to add to some events that are niche, after their main resolution:
 > Text Box
 
 **Photon Lance**  
-[4][A C][2 Hull]  
+[4][A][C][2 Hull]  
 *Upgrade: Primary Energy Weapon*  
 > [ENERGY 2]  
-> [A] Pay %% - deal 3 DMG, then OFF this.
+> [A] Pay [%][%] - deal [#][#][#], then [OFF] this.
 
 **Laser Array**  
-[4][A C][3 Hull]  
+[4][A][C][3 Hull]  
 *Upgrade: Primary Energy Weapon*  
 > [ENERGY 2]  
-> [A] Pay % - deal 1 DMG.
+> [A] Use [%] - deal [#].
 
 **Swarmer Rockets**  
-[5][A A M][1 Hull]  
+[5][A][A][M][1 Hull]  
 *Upgrade: Primary Kinetic Weapon*  
-> [INSTALL] Pay $$$ - fill [AMMO 6]  
-> [A] Use up to 3 [AMMO] - for each [AMMO] used, deal 1 DMG.  
+> [INSTALL] Pay [$][$][$] - fill [AMMO 6]  
+> [A] Use up to [AMMO][AMMO][AMMO] - for each [AMMO] used, deal [#].  
 
 **EMP Blaster**  
-[4][E *][2 Hull]  
+[4][E][*][2 Hull]  
 *Upgrade: Primary Energy Weapon*  
-> [A] Pay %% and choose an opponent's weapon or shield upgrade - OFF it, then OFF this.  
+> [A] Use [%][%] and choose an opponent's **weapon** or **shield** upgrade - [OFF] it, then [OFF] this.  
 
 **Ambient Hardlight Projector**  
 [1][A]  
 *Upgrade: Shield*  
-> As an additional cost to ON this, pay %%. 
-> While this is ON, this ship gains 1 Armor.  
+> As an additional cost to [ON] this, pay [%][%]. 
+> While this is [ON], this ship gains **armored**.  
 > [CYCLE] OFF this.
 
 **Tessellation Field**  
 [3][*]  
 *Upgrade: Shield*  
-> As an additional cost to ON this, pay %%%.  
-> While this is ON, prevent up to 3 DMG - OFF this.
+> As an additional cost to [ON] this, pay [%][%][%].  
+> While this is [ON], prevent up to [#][#][#] - [OFF] this.
 
 **Reinforced Bulkhead**  
 [2][C][Hull 3]  
 *Upgrade: Armor*   
 
 **Energized Plating**  
-[3][A M][Hull 2]  
+[3][A][M][Hull 2]  
 *Upgrade: Armor*  
-> While this ship has any %, it has 1 Armor against *energy weapons*.
+> When assigning [#] to this ship dealt by **energy weapons**, if this ship has any [%], reduce the [#] by 1.
 
 **CFP Reactor**  
-[2][M M]  
+[2][M][M]  
 *Upgrade: Reactor*  
-> [ENERGY 3]  
-> [CYCLE] Gain %.
+> [CYCLE] Gain [%]. [ENERGY 3]  
 
 **ZPE Exciter**  
-[6][A E M]  
+[6][A][E][M]  
 *Upgrade: Reactor*  
-> [ENERGY 6]  
-> [CYCLE] Gain %.
+> [CYCLE] Gain [%]. [ENERGY 6]  
 
 **VI Nav Unit**  
 [1][M]  
@@ -653,23 +656,23 @@ Effect to add to some events that are niche, after their main resolution:
 **Density Probe**  
 [2][E]  
 *Upgrade: Scanner*  
-> The first time you gain $ from E this cycle, gain $.
+> The first time you gain [$] from [E] this cycle, gain [$].
 
 **War Room**  
 [2][E]  
 *Upgrade: Compartment*  
-> When you mulligan your bank, draw 1 additional fleet card and add it to your bank - place one card in your bank on the bottom of your fleet deck.
+> When you wipe your bank, add 1 card to your bank - place one card in your bank on the bottom of your fleet deck.
 
 **Recycler**  
-[4][E *]  
+[4][E][*]  
 *Upgrade: Compartment*  
-> When you draw up your hand, discard up to two cards - draw that many cards.
+> When you draw up your hand, discard up to 2 cards - draw that many cards.
 
 **Synchronization Matrix**  
 [2][A][0 Slots]  
 *Upgrade: Computer*  
-> [CONDITION] The ship you attach this to must have no free upgrade capacity.  
-> [CYCLE] Gain %.
+> [CONDITION] The ship you attach this to must have no free [Upgrade Slots].  
+> [CYCLE] Gain [%].
 
 ### Action Chart
 
