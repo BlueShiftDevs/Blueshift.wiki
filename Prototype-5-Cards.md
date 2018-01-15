@@ -467,15 +467,10 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 *Event: Card Subtypes (Dev Tags)*  
 > Text Box
 
-**UPDATE ME Research Grant**  
+**Research Grant**  
 [4][A]  
 *Event: Subsidy*  
-> Choose a card in your bank with a cost of 3 or less - add the card to your hand.  
-
-**Standard Installation**  
-[2][C]  
-*Event: Subsidy*  
-> Play an upgrade, reducing the cost by [$][$][$][$]. 
+> Choose a card in your dock with a cost of 3 or less - add the card to your hand.  
 
 **Remote Fracking HOLY SHIT THIS CARD IS WAY TOO GOOD**  
 [4][E][E]  
@@ -492,10 +487,10 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 *Event: Eject*  
 > Eject three cards in your discard - gain [$][$][$].    
 
-**Retrofit PROBABLY TOO WEAK**  
+**Retrofit**  
 [3][*]  
 *Event: Eject*  
-> Eject a card in your hand - buy a card from your bank, reducing the cost by the cost of the ejected card.    
+> Eject from your hand or discard - buy, reducing the cost by the cost of the ejected card.  
 
 **Galactic Designs**  
 [4][*][M]  
@@ -505,9 +500,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 **Headhunting**  
 [0][-]  
 *Event: Eject, Tutor, Discard tutor*  
-> Choose one:  
-> * Eject a card in your bank - search the top 5 cards of your fleet deck for a crew and add it to your bank.    
-> * Eject a card in your hand - search your discard for a crew and add it to your hand.    
+> Search your fleet for a crew, buy it, then place it on top of your deck. Eject this.
 
 **Barrage**  
 [3][A]  
