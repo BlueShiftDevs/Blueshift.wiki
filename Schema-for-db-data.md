@@ -28,3 +28,9 @@
         timestamp: dateTime
         userId: string //we'll need to do a join or separate query to grab this data from its collection
         message: string //this will be sanitized on the API end, and possibly the UI, eventually ability to use markdown and card links }]}`
+
+Regex notes:  
+/^[ACEM*]*$/ for action icons  
+/^[CELSU]{1}$/ for card type on a card
+/^[CELSU]+$/ for matching a card type    
+/^[AMLS]{1}$/ for location types  
