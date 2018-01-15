@@ -19,3 +19,60 @@
 
 > _**Example:** An event states `Choose an opponent's ship; your opponent pays %%% - if not, lose ☆ from that ship.` After a ship is chosen, the opponent may pay %%% to avoid losing ☆. If the opponent cannot pay all three %, the right-hand portion of the effect resolves. If the opponent can pay all three % but chooses not to, the right-hand portion of the effect resolves. If the opponent can pay and chooses to pay all three %, the right-hand portion of the effect **does not** resolve._ 
 
+Glossary dump of semi organized terms:
+
+activate  
+exploit  
+maneuver  
+construct  
+
+infrastructure  
+control  
+fully control  
+
+explore  
+
+resource  
+energy  
+research  
+prestige  
+damage  
+
+accurate  
+piercing  
+devastating  
+energy damage / energy weapons (and... kinetic? what else?)  
+prevent / block ?  
+ON  
+OFF  
+destroy / destroyed (some cards just destroy infra rather than dealing damage)  
+repair  
+
+ship  
+location  
+deck (name?)  
+fleet deck  
+bank  
+
+crew  
+- promoted  
+event  
+upgrade  
+- weapon  
+- armor  
+- shield  
+- reactor  
+
+draw  
+discard  
+play  
+flip  
+face down  
+wipe / refresh (bank)  
+eject  
+resolve  
+[condition]  
+[install]  
+capacity (re upgrades, crew, energy, and ammo slots)  
+
+gain / pay / use / remove / reduce / deal ???  
