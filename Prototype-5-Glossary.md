@@ -70,6 +70,8 @@ flip
 face down  
 wipe / refresh (bank)  
 eject  
+research
+research bank
 resolve  
 [condition]  
 [install]  
