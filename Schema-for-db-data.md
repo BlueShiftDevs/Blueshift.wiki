@@ -31,6 +31,6 @@
 
 Regex notes:  
 /^[ACEM*]*$/ for action icons  
-/^[CELSU]{1}$/ for card type on a card
-/^[CELSU]+$/ for matching a card type    
+/^[CELSU]{1}$/ for card type on a card  
+/^[CELSU]+$/ for matching a card type  
 /^[AMLS]{1}$/ for location types  
