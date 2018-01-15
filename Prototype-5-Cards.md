@@ -625,7 +625,7 @@ Effect to add to some events that are niche, after their main resolution:
 [3][*]  
 *Upgrade: Shield*  
 > As an additional cost to [ON] this, pay [%][%][%].  
-> While this is [ON], prevent up to [#][#][#] - [OFF] this.
+> [#] [OFF] this - prevent up to [#][#][#].
 
 **Reinforced Bulkhead**  
 [2][C][Hull 3]  
