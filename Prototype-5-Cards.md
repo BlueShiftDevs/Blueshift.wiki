@@ -239,13 +239,13 @@ Each player's ship deck must include exactly three unique ships.
 [8 Hull][2 Crew][3 Upgrades]  
 
 **"Explorer"**  
-[7]   
+[6]   
 **  
 > [Cycle] Gain % [Energy 3]  
 > When this explores a location, draw 1 and discard 1.  
-> [A] Use % - [M] this.
+> [A] Use % - resolve [M] choosing this ship.
 
-[6 Hull][1 Crew][3 Upgrades]
+[5 Hull][1 Crew][2 Upgrades]
 
 **"Guardian"**  
 [7]   
@@ -256,12 +256,13 @@ Each player's ship deck must include exactly three unique ships.
 [6 Hull][1 Crew][3 Upgrades]
 
 **"Construction"**  
-[7]   
+[8]   
 **  
 > [Cycle] Gain % [Energy 3]  
-> [A] Use %: Construct.  
+> The first time you [C] each [CYCLE], if there are no [I] here, resolve [C] here.  
+> [A] Use %: resolve [C] here.  
 
-[6 Hull][1 Crew][3 Upgrades]
+[8 Hull][2 Crew][2 Upgrades]
 
 **"Scoot"**  
 [7]   
@@ -294,14 +295,14 @@ Each player's ship deck must include exactly three unique ships.
 > If you control this, your opponent cannot exploit here.  
 > [A] Use % - deal # to infrastructure.
 
-[6 Hull][1 Crew][3 Upgrades]
+[7 Hull][1 Crew][3 Upgrades]
 
 **"Miner"**  
-[7]   
+[6]   
 **  
 > [Cycle] Gain % [Energy 3]  
-> [Cycle] Use % - gain $. //not a fan of this
-> [A] use % - deal #  
+> [Cycle] Use % - gain $.  
+> [A] Use % - if you control this location, resolve [E] here.  
 
 [6 Hull][1 Crew][3 Upgrades]
 
