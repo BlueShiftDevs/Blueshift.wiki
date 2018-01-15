@@ -28,6 +28,7 @@
 * Lock down flavor and unique mechanics
 * Lock down major paths to victory
 * Lock down unique subtypes and keywords
+* None of this actually happened
 
 ~~**Prototype 5**~~  
 ~~* Independents prototype~~  
