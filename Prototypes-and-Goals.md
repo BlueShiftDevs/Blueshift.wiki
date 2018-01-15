@@ -29,14 +29,18 @@
 * Lock down major paths to victory
 * Lock down unique subtypes and keywords
 
-**Prototype 5**  
-* Independents prototype
-* Lock down flavor and unique mechanics
-* Lock down major paths to victory
-* Lock down unique subtypes and keywords
+~~**Prototype 5**~~  
+~~* Independents prototype~~  
+~~* Lock down flavor and unique mechanics~~  
+~~* Lock down major paths to victory~~  
+~~* Lock down unique subtypes and keywords~~
 
-**Prototype 6**  
-* Zealots prototype
-* Lock down flavor and unique mechanics
-* Lock down major paths to victory
-* Lock down unique subtypes and keywords
+~~**Prototype 6**~~  
+~~* Zealots prototype~~  
+~~* Lock down flavor and unique mechanics~~  
+~~* Lock down major paths to victory~~  
+~~* Lock down unique subtypes and keywords~~
+
+**Prototype 5**
+* Rewrite the entire fucking game as a deckbuilder
+* Solidify all basic rules and some minor rules (accurate and massive damage types are minor)
