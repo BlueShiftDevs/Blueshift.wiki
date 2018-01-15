@@ -16,11 +16,11 @@
 * The System: A network of locations in the center of the table, constructed by the players at the start of the game. Players interact with the system by maneuvering ships, constructing infrastructure, and exploiting the resources at each location.
 * Locations: The cards that comprise the system. They begin play face down and are explored as players maneuver ships to them for the first time. Locations can host both ships and infrastructure, and typically provide players with natural resources that can be harvested through exploit abilities. They can also be controlled by a given player, possibly earning them a victory point at the end of each cycle.
 * Ships: Each player has access to three ships: one that is placed at game start, and two that are shuffled into the fleet deck. Players interact with their own ships by resolving actions, installing upgrades, and deploying crew. Ships are represented in two ways: by their ship card in front of their owner, which describes their various abilities and statistics, and by their token, which is placed on the location the ship is currently occupying. Ship cards can host upgrade and crew cards up to the listed amount on each ship.
-* Fleet Decks: Each player owns a fleet deck, which represents their fleet as it is arriving in the system. The fleet deck is comprised of two ships and 30 cards that are a mix of upgrades, crew, and events. Players will refill their bank from the top of their fleet deck each cycle. 
-* Banks: Each player owns a bank of cards (typically 3). These cards can be purchased during the cycle and added to a player's discard pile, and the bank is refreshed at the end of each cycle. Players can also pay resources to remove unwanted cards from their bank in order to make room for new cards.
-* Play Decks: Each player owns a play deck, which begins the game as only ten cards. Whenever the player needs to draw cards from the play deck and it is empty, that player shuffles his discard pile, flips if face down, and it becomes the new play deck. As players purchase cards from their banks, their play decks will grow.
-* Hands: Each player owns a hand of cards that is replenished from the play deck at the start of each cycle, played out over the course of the cycle into the discard pile, and then finally fully discarded at the end of the cycle.
-* Resources ($): Each player owns a pool of resource cubes. Resources are an abstraction of raw materials, currency and influence that results in purchasing power. Resources are earned in several ways, and are used as a currency to purchase cards from their banks, optionally mulligan their banks, and to pay for abilities and effects. Resource cubes can also be used to represent other 
+* Fleets: Each player owns a fleet deck, which represents their fleet as it is arriving in the system. The fleet is comprised of 30 cards that are a mix of upgrades, crew, and events. Players will refill their dock from the top of their fleet each time they purchase a card from their dock. 
+* Docks: Each player owns a dock of cards (typically 5). These cards can be purchased during the cycle and added to a player's discard pile, and then draw the top card of their fleet and add it to their dock. Players can also pay $$ to wipe their dock if they desire a fresh set of options.
+* Decks: Each player owns a play deck, which begins the game as only ten cards. Whenever the player needs to draw cards from their deck and it is empty, that player shuffles his discard pile, flips if face down, and it becomes the deck. As players purchase cards from their docks, their decks will grow.
+* Hands: Each player owns a hand of cards that is replenished from the deck at the start of each cycle, played out over the course of the cycle into the discard, and then finally fully discarded at the end of the cycle.
+* Resources ($): Each player owns a pool of resource cubes. Resources are an abstraction of raw materials, currency and influence that results in purchasing power. Resources are earned in several ways, and are used as a currency to purchase cards from their docks, wipe their docks, and to pay for abilities and effects. Resource cubes can also be used to represent other currencies on specific cards that use them. 
 * Energy (%): Ships and upgrades can have the capacity to store energy cubes. Energy is normally generated at the end of the cycle and can also be gathered in other ways. Energy is used to pay for most abilities and effects on ships and upgrades.
 * Prestige (☆): Prestige is an abstraction of how well a player is performing in this new system in the eyes of his faction. Each player owns a pool of prestige cubes, and many cards can host prestige cubes. Since the factions are diverse and have different goals, prestige is not always earned in the same way, but the first player to accumulate 10☆ on their side of the play area wins the game immediately.
 * Damage (#): Damage is an abstraction of the results of danger and violence in the void of space. All ships and many upgrades have a hull strength. These cards can accumulate damage up to their hull strength, at which point they are immediately discarded.
@@ -28,22 +28,21 @@
 
 ### Game Start
 1. Players flip the first player marker to determine who is first player.
-2. Players shuffle together their location decks.
-3. Players alternate placing locations in the system, starting with the first player.
-4. Players choose one ship card each from their ship decks and place them in their ship areas face down simultaneously.
-5. Players reveal their starting ship cards simultaneously. 
-6. The player with the least expensive ship gains $ equal to the difference in cost between the other player's ship and his own. 
-7. Players place their starting ship tokens, starting with the first player.
-8. Players place their remaining ship decks onto their bank decks simultaneously.
-9. Players shuffle their play decks and their bank decks simultaneously.
+2. Players shuffle their decks and their fleets simultaneously.
+3. Players shuffle together their location decks.
+4. Players alternate placing locations in the system, starting with the first player.
+5. Players choose one ship card each from their ship decks and place them in their ship areas face down simultaneously.
+6. Players reveal their starting ship cards simultaneously. 
+7. The player with the least expensive ship gains $ equal to the difference in cost between the other player's ship and his own. 
+8. Players place their starting ship tokens, starting with the first player.
+9. Players place their remaining ships into their docks face down, then add the top three cards of their fleets to their docks.
 10. Begin the first cycle and repeat until the game ends.
 
 ### Cycle Structure
-1. [DRAW PHASE] Players draw 5 cards from their play decks simultaneously.
-2. [ACTION PHASE] Players alternate playing and purchasing cards, starting with the first player, and continuing until both players have passed.
+1. [DRAW PHASE] Players draw 5 cards from their decks simultaneously.
+2. [TURN PHASE] Players alternate taking turns, starting with the first player, and continuing until both players have passed.
 3. [CONTROL PHASE] The player controlling the most locations gains ☆ equal to the difference between the number of locations he controls and the number of locations his opponent controls.
-4. [CYCLE ENDS] Cycle effects resolve, then turn all OFF cards ON.
-5. The first player token changes hands, and the next cycle begins.
+4. [CYCLE ENDS] Cycle effects resolve, then turn all OFF cards ON. The player with the first player token passes it. Return to 1.
 
 ### Game End and ☆Prestige
 * The game ends immediately when one player achieves 10 prestige, or when a player has no presence at any location.
@@ -53,29 +52,31 @@
 * Crew cards often have effects that allow players to place prestige on them.
 * Anomalies often have effects that allow players to place prestige on ships.
 
-### Step 2: The Action Phase
-During step 2 of the cycle, players alternate taking turns starting with the first player; when a player is taking a turn, he is the active player and his opponent is the inactive player. 
+### Step 2: The Turn Phase
+During step 2 of the cycle, players alternate taking turns starting with the first player; when a player is taking a turn, he is the active player and his opponent is considered the inactive player. 
 > Choose one: 
 > * Choose a card from your hand - play it
-> * Purchase a card from your bank
-> * Wipe your bank
+> * Buy a card
+> * Wipe your dock
 > * Pass  
 
-Once an option is chosen and fully resolved, it becomes the inactive player's turn and the process repeats. If a player passes, the other player may take actions one after the other until he also passes. At this point the Action Phase is complete.
+Once an option is chosen and fully resolved, it becomes the inactive player's turn and the process repeats. If a player passes, the other player may take turns one after the other until he also passes. At this point the Turn Phase is complete.
 
 > #### Playing a card
 > Choose one:
 > * Resolve the card following the instructions for its type
 > * Resolve the actions on the card one at a time, in any order 
 
-> #### Purchasing a card from your bank
-> Pay $ equal to the card's purchase cost - discard the purchased card, then draw the top card of your fleet deck and add it to your bank
+> #### Buying a card
+> Pay $ equal to the card's cost - discard the bought card, then draw the top card of your fleet and add it to your dock.  
 
-> #### Wiping your bank
-> Pay $$ - place all cards in your bank on the bottom of your fleet deck, then draw that number of cards from your fleet deck and add them to your bank, then shuffle your fleet deck
+At the beginning of the game, there will be two face down ships in each dock. These can be bought as normal, but until bought, remain face down. The owner may look at his face down ships whenever he likes, but to all other players they are hidden information until bought.
+
+> #### Wiping your dock
+> Pay $$ - place all non-ship cards in your dock on the bottom of your fleet, then draw that number of cards from your fleet and add them to your dock. Shuffle your fleet
 
 > #### Passing
-> You cannot play or purchase any more cards for the rest of the cycle.  
+> You cannot take any more turns for the rest of the cycle.  
 > Discard any cards remaining in your hand.  
 
 ### Card Type Resolution
@@ -658,7 +659,7 @@ Effect to add to some events that are niche, after their main resolution:
 **War Room**  
 [2][E]  
 *Upgrade: Compartment*  
-> When you wipe your bank, add 1 card to your bank - place one card in your bank on the bottom of your fleet deck.
+> When you wipe your dock, add 1 card to your dock - place one card in your dock on the bottom of your fleet.
 
 **Recycler**  
 [4][E][*]  
