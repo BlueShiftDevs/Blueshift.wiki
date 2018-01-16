@@ -8,7 +8,8 @@
 [Crew Cards](#crew-cards)  
 [Event Cards](#event-cards)  
 [Upgrade Cards](#upgrade-cards)  
-[Action Chart](#action-chart)
+[Action Chart](#action-chart)  
+[Cost Equations](#cost-equations)
 
 ## Rules
 
@@ -594,25 +595,25 @@ Effect to add to some events that are niche, after their main resolution:
 
 **Photon Lance**  
 [4][A][C][2 Hull]  
-*Upgrade: Primary Energy Weapon*  
+*Upgrade: Energy Weapon*  
 > [ENERGY 2]  
 > [A] Pay [%][%] - deal [#][#][#], then [OFF] this.
 
 **Laser Array**  
 [4][A][C][3 Hull]  
-*Upgrade: Primary Energy Weapon*  
+*Upgrade: Energy Weapon*  
 > [ENERGY 2]  
 > [A] Use [%] - deal [#].
 
 **Swarmer Rockets**  
 [5][A][A][M][1 Hull]  
-*Upgrade: Primary Kinetic Weapon*  
+*Upgrade: Explosive Weapon*  
 > [INSTALL] Pay [$][$][$] - fill [AMMO 6]  
 > [A] Use up to [AMMO][AMMO][AMMO] - for each [AMMO] used, deal [#].  
 
 **EMP Blaster**  
 [4][E][*][2 Hull]  
-*Upgrade: Primary Energy Weapon*  
+*Upgrade: Energy Weapon*  
 > [A] Use [%][%] and choose an opponent's **weapon** or **shield** upgrade - [OFF] it, then [OFF] this.  
 
 **Ambient Hardlight Projector**  
@@ -623,9 +624,9 @@ Effect to add to some events that are niche, after their main resolution:
 > [CYCLE] OFF this.
 
 **Tessellation Field**  
-[3][*]  
+[5][E *]  
 *Upgrade: Shield*  
-> As an additional cost to [ON] this, pay [%][%][%].  
+> As an additional cost to [ON] this, pay [%][%].  
 > [#] [OFF] this - prevent up to [#][#][#].
 
 **Reinforced Bulkhead**  
@@ -635,7 +636,7 @@ Effect to add to some events that are niche, after their main resolution:
 **Energized Plating**  
 [3][A][M][Hull 2]  
 *Upgrade: Armor*  
-> When assigning [#] to this ship dealt by **energy weapons**, if this ship has any [%], reduce the [#] by 1.
+> [#] Use % - prevent up to [#] from **energy weapons**.
 
 **CFP Reactor**  
 [2][M][M]  
@@ -686,6 +687,23 @@ Effect to add to some events that are niche, after their main resolution:
 | 6  | 3/1*  |
 | 7  | 2*/** |  
 
+### Cost Equations
+**Damage**  
+* Damage is linear: % = #
+* Adding a negative modifier can reduce % or increase #
+  * OFF after use
+* Adding a positive modifier can increase % or decrease #
+  * Damage modifier (piercing, accurate, devastating)
+
+**Damage Prevention**  
+* Damage prevention is loosely quadratic: %% = #, %%% = ##, %%%% = ###
+* Adding a negative modifier can reduce % or increase #
+  * OFF after use/cost to ON
+  * Only blocks specific damage types (kinetic, energy, explosive)
+  * Less powerful against specific damage types
+* Adding a positive modifier can increase % or decrease #
+ * More effective against specific damage types
+
 Decklist:  
 
 Events - 19              Research Cost  
@@ -718,10 +736,3 @@ Hans R. Fischer x1         (2)
 Susie Orbit x1    	   (3)  
 Baron Magnus x1   	   (5)  
 
-### Possible revision to basic cards and icons
-* Basic cards are now just icons (0 cost events with one icon and empty text boxes)
-* Icons now mean the following:
-> A: ON a card or resolve an A ability  
-> C: Repair 1 or place an I  
-> E: +$ or resolve an E ability  
-> M: +% or maneuver
