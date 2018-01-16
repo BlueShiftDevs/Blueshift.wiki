@@ -696,7 +696,7 @@ Effect to add to some events that are niche, after their main resolution:
   * Damage modifier (piercing, accurate, devastating)
 
 **Damage Prevention**  
-* Damage prevention is loosely quadratic: %% = #, %%% = ##, %%%% = ###
+* Damage prevention is linear with a +1 offset: %% = #, %%% = ##, %%%% = ###
 * Adding a negative modifier can reduce % or increase #
   * OFF after use/cost to ON
   * Only blocks specific damage types (kinetic, energy, explosive)
