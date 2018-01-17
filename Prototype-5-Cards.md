@@ -415,14 +415,15 @@ Each player's ship deck must include exactly three unique ships.
 
 **Tritium Furnace**  
 [6/6][LARGE]  
-*Gas Giant Storm*  
+*Gas Giant*  
 > [E] Gain %$$$. If you do not control this, take ##.  
 
-**Telltale Signatures** //don't worry about this one yet, i need to rewrite it - probably going to make it consume [A]  
+**Telltale Signatures**    
 [-/-][ANOMALY]  
 *Radiation Anomaly*  
-> [E] Pay $%% - place $ on this.  
-> [E] Remove $$$ - a ship here gains ☆.  
+> Abilities on this are usable by any player.  
+> [A] Pay % - gain [RESEARCH] [RESEARCH 5].  
+> [E] Remove [RESEARCH][RESEARCH][RESEARCH][RESEARCH][RESEARCH] - a ship here gains ☆.  
 
 **Plasma Storm**  
 [3/3][ANOMALY]  
@@ -433,20 +434,22 @@ Each player's ship deck must include exactly three unique ships.
 **Exotic Cloud**  
 [-/-][ANOMALY]  
 *Natural Anomaly*  
-> Ships can only exploit if they started the cycle here.  
-> [E] A ship here gains ☆.  
-> [Cycle] Each ship takes ###.  
+> Abilities on this are only usable by players who control a ship that began the cycle here.  
+> [E] Use %%% - that ship gains ☆.  
+> [Cycle] Each ship here takes ###.  
 
 **White Hole**  
 [4/4][ANOMALY]  
-*Natural Anomaly*  
+*Gravity Anomaly*  
 > [E] If you fully control this, a ship here gains ☆, then must [M].  
 > [Cycle] Each ship here must [M].  
 
-**Neutron Star** // WIP  
-[3/3][ANOMALY]  
-**  
-> Costs % to move away from?  
+**Neutron Star**    
+[2/5][ANOMALY]  
+*Radiation Anomaly*  
+> As an additional cost to [M] from here, use [%].   
+> When [%] is used here, this gains [%] [ENERGY 5].  
+> [CYCLE] This loses all [%]. If at least [%][%][%] was lost, if you control this, a ship here gains ☆.  
 
 ### Fleet Cards
 These cards make up the fleet deck, and include crew, events and upgrades. A player can include up to two copies of a given event or upgrade card, and 1 copy of a given crew card. Crew cards are also unique (only one crew with the same name can be in play in a single player's play area - for when there are different titled versions of a crew).
