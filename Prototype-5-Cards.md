@@ -384,13 +384,13 @@ Each player's ship deck must include exactly three unique ships.
 **Hazardous Debris**  
 [2/4][SMALL]  
 **  
-> [E] Gain $$$, take #.  
+> [E] Take # - gain $$$.  
 > [E] Gain %.
 
 **Blasted Regolith**  
 [2/6][MEDIUM]  
 *Moon*  
-> [E] Destroy one I - gain $$%%.  
+> [E] Remove [I] - gain $$%%.  
 
 **Retrograde Terrarium**  
 [2/5][MEDIUM]  
@@ -400,9 +400,9 @@ Each player's ship deck must include exactly three unique ships.
 **Deuterium Ocean**  
 [5/6][LARGE]  
 *Gas Giant*  
-> [E] If you control this, use % - gain %%%%.  
+> [E] Use % - gain %%, then if you control this, gain %%.  
 
-**Anticyclonic Superstorm**  
+**Anticyclonic Storm**  
 [5/7][LARGE]  
 *Gas Giant*  
 > [E] Gain %%, then if you control this, gain %.  
@@ -413,7 +413,7 @@ Each player's ship deck must include exactly three unique ships.
 > [E] Gain %%.  
 > [E] Use %% - if you control this, gain $$$$.  
 
-**Anticyclonic Storm**  
+**Tritium Furnace**  
 [6/6][LARGE]  
 *Gas Giant Storm*  
 > [E] Gain %$$$. If you do not control this, take ##.  
