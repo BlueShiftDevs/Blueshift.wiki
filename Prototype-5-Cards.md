@@ -379,35 +379,46 @@ Each player's ship deck must include exactly three unique ships.
 **Shattered Minerals**  
 [-/-][SMALL]  
 *Field*  
-> [E] Gain $$.
+> [E] Gain $$, repair 1.
+
+**Hazardous Debris**  
+[2/4][SMALL]  
+**  
+> [E] Gain $$$, take #.  
+> [E] Gain %.
 
 **Blasted Regolith**  
-[3/6][MEDIUM]  
+[2/6][MEDIUM]  
 *Moon*  
-> [E] Destroy one I - gain $$%%.
+> [E] Destroy one I - gain $$%%.  
 
 **Retrograde Terrarium**  
 [2/5][MEDIUM]  
 *Jungle Planet*  
-> [E] Gain $%, then if you control this, draw 1 and discard 1.
+> [E] Gain $%, then if you control this, draw 1 and discard 1.  
 
 **Deuterium Ocean**  
-[5/8][LARGE]  
+[5/6][LARGE]  
 *Gas Giant*  
-> [E] If you control this, use % - gain %%%%.
+> [E] If you control this, use % - gain %%%%.  
 
 **Anticyclonic Superstorm**  
-[4/8][LARGE]  
+[5/7][LARGE]  
 *Gas Giant*  
-> [E] Gain %%, then if you control this, gain %.
+> [E] Gain %%, then if you control this, gain %.  
 
 **Lucrative Ring System**  
-[6/10][LARGE]  
+[6/7][LARGE]  
 *Ringed Giant*  
 > [E] Gain %%.  
-> [E] Use %% - gain $ per your I.  
+> [E] Use %% - if you control this, gain $$$$.  
 
-**Telltale Signatures**  
+**Anticyclonic Storm**  
+[6/6][LARGE]  
+*Gas Giant Storm*  
+> [E] Gain %$$$. If you do not control this, take ##.  
+
+**Telltale Signatures** //don't worry about this one yet, i need to rewrite it - probably going to make it consume [A]  
 [-/-][ANOMALY]  
 *Radiation Anomaly*  
 > [E] Pay $%% - place $ on this.  
@@ -418,6 +429,24 @@ Each player's ship deck must include exactly three unique ships.
 *Energy Anomaly*  
 > [E] If you control this, a ship here gains ☆.  
 > [Cycle] Destroy all I here.  
+
+**Exotic Cloud**  
+[-/-][ANOMALY]  
+*Natural Anomaly*  
+> Ships can only exploit if they started the cycle here.  
+> [E] A ship here gains ☆.  
+> [Cycle] Each ship takes ###.  
+
+**White Hole**  
+[4/4][ANOMALY]  
+*Natural Anomaly*  
+> [E] If you fully control this, a ship here gains ☆, then must [M].  
+> [Cycle] Each ship here must [M].  
+
+**Neutron Star** // WIP  
+[3/3][ANOMALY]  
+**  
+> Costs % to move away from?  
 
 ### Fleet Cards
 These cards make up the fleet deck, and include crew, events and upgrades. A player can include up to two copies of a given event or upgrade card, and 1 copy of a given crew card. Crew cards are also unique (only one crew with the same name can be in play in a single player's play area - for when there are different titled versions of a crew).
