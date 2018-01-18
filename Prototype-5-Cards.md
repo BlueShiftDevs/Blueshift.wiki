@@ -648,7 +648,7 @@ Effect to add to some events that are niche, after their main resolution:
 *Upgrade: Reactor*  
 > [CYCLE] Gain [%]. [ENERGY 6]  
 
-**VI Nav Unit**  
+**VI Nav Unit** (please kill me I am suck)  
 [1][M]  
 *Upgrade: Computer*  
 > Before you maneuver this ship, you may look at one adjacent unexplored location.
@@ -673,6 +673,16 @@ Effect to add to some events that are niche, after their main resolution:
 *Upgrade: Computer*  
 > [CONDITION] The ship you attach this to must have no free [Upgrade Slots].  
 > [CYCLE] Gain [%].
+
+**Survey Scanner**  
+[3][*]  
+*Upgrade*  
+> When you exploit and gain $, gain $.
+
+**Thermal Conductor**  
+[4][E][*]  
+*Upgrade*  
+> When you exploit and gain %, gain %.
 
 ### Action Chart
 
