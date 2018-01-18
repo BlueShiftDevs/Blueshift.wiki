@@ -310,7 +310,13 @@ Each player's ship deck must include exactly three unique ships.
 [7][6 Hull][1 Crew][3 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
 > Passive: WIP  
-> [A] choose a ship and use %% - remove %% from that ship.  
+> [A] Choose a ship and use %% - remove %% from that ship.  
+
+**"EMP"** (offensive)  
+[8][7 Hull][1 Crew][1 Upgrade]  
+> [Cycle] Gain % [Energy 4]  
+> Passive: WIP  
+> [A] Use %%%% - ships at this location cannot use % for the rest of this cycle.  
 
 ### Location Cards
 * SMALL: High threshold, low total, +$$
