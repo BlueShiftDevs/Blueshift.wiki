@@ -199,161 +199,104 @@ Each player's starting deck is built from ten of these (max 4 per card)
 ### Ship Cards
 Each player's ship deck must include exactly three unique ships.
 
-**Ship Name "Title"**  
-[Resource Cost]   
-*Ship Class (Dev Tags)*  
+**Ship Name "Title"** *Ship Class (Dev Tags)*  
+[Resource Cost][Hull][Crew Slots][Upgrade Slots]  
 > [Energy Slots]  
-> Ability  
+> Ability    
 
-[Hull][Crew Slots][Upgrade Slots]  
-
-**F-500L "Homewrecker"**  
-[9]   
-*Light Frigate*  
+**F-500L "Homewrecker"** *Light Frigate*  
+[9][7 Hull][1 Crew][2 Upgrades]  
 > [Energy 3]  
-> [A] Pay %% - deal # twice to I.   
+> [A] Pay %% - deal # twice to I.  
 
-[7 Hull][1 Crew][2 Upgrades]  
-
-**C-250H "Vagabond"**  
-[7]   
-*Heavy Corvette*  
+**C-250H "Vagabond"** *Heavy Corvette*  
+[7][6 Hull][1 Crew][2 Upgrades]  
 > [Energy 2]  
-> When this explores a location, gain $%.   
+> When this explores a location, gain $%.  
 
-[6 Hull][1 Crew][2 Upgrades]  
-
-**"Star Canary"**  
-[8]   
-*Heavy Corvette*  
+**"Star Canary"** *Heavy Corvette*  
+[8][6 Hull][3 Crew][1 Upgrades]  
 > [Energy 4]  
-> When you E here, pay % - gain $.     
+> When you E here, pay % - gain $.  
 
-[6 Hull][3 Crew][1 Upgrades]]  
-
-**B-690 "Berserker"**  
-[11]   
-*Battleship*  
+**B-690 "Berserker"** *Battleship*  
+[11][8 Hull][2 Crew][3 Upgrades]  
 > [Energy 6]  
 > [A] Pay %%% - deal ##.   
 
-[8 Hull][2 Crew][3 Upgrades]  
-
 **"Explorer"**  
-[6]   
-**  
+[6][5 Hull][1 Crew][2 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
 > When this explores a location, draw 1 and discard 1.  
 > [A] Use % - resolve [M] choosing this ship.
 
-[5 Hull][1 Crew][2 Upgrades]
-
 **"Guardian"**  
-[7]   
-**  
+[7][6 Hull][1 Crew][3 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
 > When an I you control would be destroyed, use % - prevent the destruction.  
 
-[6 Hull][1 Crew][3 Upgrades]
-
 **"Construction"**  
-[8]   
-**  
+[8][8 Hull][2 Crew][2 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
 > The first time you [C] each [CYCLE], if there are no [I] here, resolve [C] here.  
 > [A] Use %: resolve [C] here.  
 
-[8 Hull][2 Crew][2 Upgrades]
-
 **"Scoot"**  
-[7]   
-**  
+[7][6 Hull][1 Crew][3 Upgrades]
 > [Cycle] Gain % [Energy 3]  
 > [A] Use %% - resolve [M M].  
 
-[6 Hull][1 Crew][3 Upgrades]
-
 **"Hopper"**  
-[7]   
-**  
+[7][6 Hull][1 Crew][3 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
 > This ship may move diagonally.  
 
-[6 Hull][1 Crew][3 Upgrades]
-
 **"Convert"**  
-[7]   
-**  
+[7][6 Hull][1 Crew][3 Upgrades]
 > [Cycle] Gain % [Energy 3]  
 > [A] Pay $ - gain %%.  
 
-[6 Hull][1 Crew][3 Upgrades]
-
 **"Control"**  
-[7]   
-**  
+[7][7 Hull][1 Crew][3 Upgrades]
 > [Cycle] Gain % [Energy 3]  
 > If you control this, your opponent cannot exploit here.  
 > [A] Use % - deal # to infrastructure.
 
-[7 Hull][1 Crew][3 Upgrades]
-
 **"Miner"**  
-[6]   
-**  
+[6][6 Hull][1 Crew][3 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
 > [Cycle] Use % - gain $.  
 > [A] Use % - if you control this location, resolve [E] here.  
 
-[6 Hull][1 Crew][3 Upgrades]
-
 **"Battleship"**  
-[7]   
-**  
+[7][6 Hull][1 Crew][3 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
 > [A] Use %%% - deal ##  
 
-[6 Hull][1 Crew][3 Upgrades]
-
 **"Battleship B"**  
-[7]   
-**  
+[7][6 Hull][1 Crew][3 Upgrades]
 > [Cycle] Gain % [Energy 3]  
 > [A] use %%% - deal # twice  
 
-[6 Hull][1 Crew][3 Upgrades]
-
 **"Sniper"**  
-[7]   
-**  
+[7][6 Hull][1 Crew][3 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
 > [A] use %% - deal #(P)  
 
-[6 Hull][1 Crew][3 Upgrades]
-
 **"Sucker"**  
-[7]   
-**  
+[7][6 Hull][1 Crew][3 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
 > [A] choose a ship and use %% - remove %% from that ship.  
 
-[6 Hull][1 Crew][3 Upgrades]
-
 **"Interdictor"**  
-[7]   
-**  
+[7][6 Hull][1 Crew][3 Upgrades]
 > [Cycle] Gain % [Energy 3]  
 > As an additional cost to [M] from this location, your opponent must discard a card.  
 
-[6 Hull][1 Crew][3 Upgrades]  
-
 **"Carrier"**  
-[7]   
-**  
+[7][6 Hull][1 Crew][3 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
 > When you purchase a ship, you may put it into play here.  
-
-[6 Hull][1 Crew][3 Upgrades]
 
 ### Location Cards
 * SMALL: High threshold, low total, +$$
