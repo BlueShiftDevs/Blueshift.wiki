@@ -202,26 +202,31 @@ Each player's ship deck must include exactly three unique ships.
 **Ship Name "Title"** *Ship Class (Dev Tags)*  
 [Resource Cost][Hull][Crew Slots][Upgrade Slots]  
 > [Energy Slots]  
-> Ability    
+> Passive ability  
+> Active ability
 
 **F-500L "Homewrecker"** *Light Frigate*  
 [9][7 Hull][1 Crew][2 Upgrades]  
 > [Energy 3]  
+> Passive: WIP  
 > [A] Pay %% - deal # twice to I.  
 
 **C-250H "Vagabond"** *Heavy Corvette*  
 [7][6 Hull][1 Crew][2 Upgrades]  
 > [Energy 2]  
 > When this explores a location, gain $%.  
+> [A] WIP
 
 **"Star Canary"** *Heavy Corvette*  
 [8][6 Hull][3 Crew][1 Upgrades]  
 > [Energy 4]  
 > When you E here, pay % - gain $.  
+> [A] WIP
 
 **B-690 "Berserker"** *Battleship*  
 [11][8 Hull][2 Crew][3 Upgrades]  
 > [Energy 6]  
+> Passive: WIP  
 > [A] Pay %%% - deal ##.   
 
 **"Explorer"**  
@@ -234,6 +239,7 @@ Each player's ship deck must include exactly three unique ships.
 [7][6 Hull][1 Crew][3 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
 > When an I you control would be destroyed, use % - prevent the destruction.  
+> [A] WIP
 
 **"Construction"**  
 [8][8 Hull][2 Crew][2 Upgrades]  
@@ -244,9 +250,10 @@ Each player's ship deck must include exactly three unique ships.
 **"Scoot"**  
 [7][6 Hull][1 Crew][3 Upgrades]
 > [Cycle] Gain % [Energy 3]  
+> Passive: WIP  
 > [A] Use %% - resolve [M M].  
 
-**"Hopper"**  
+**"Hopper"** // No longer needed with hex locations?  
 [7][6 Hull][1 Crew][3 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
 > This ship may move diagonally.  
@@ -254,6 +261,7 @@ Each player's ship deck must include exactly three unique ships.
 **"Convert"**  
 [7][6 Hull][1 Crew][3 Upgrades]
 > [Cycle] Gain % [Energy 3]  
+> Passive: WIP  
 > [A] Pay $ - gain %%.  
 
 **"Control"**  
@@ -271,32 +279,38 @@ Each player's ship deck must include exactly three unique ships.
 **"Battleship"**  
 [7][6 Hull][1 Crew][3 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
+> Passive: WIP  
 > [A] Use %%% - deal ##  
 
 **"Battleship B"**  
 [7][6 Hull][1 Crew][3 Upgrades]
 > [Cycle] Gain % [Energy 3]  
+> Passive: WIP  
 > [A] use %%% - deal # twice  
 
 **"Sniper"**  
 [7][6 Hull][1 Crew][3 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
+> Passive: WIP  
 > [A] use %% - deal #(P)  
 
 **"Sucker"**  
 [7][6 Hull][1 Crew][3 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
+> Passive: WIP  
 > [A] choose a ship and use %% - remove %% from that ship.  
 
 **"Interdictor"**  
 [7][6 Hull][1 Crew][3 Upgrades]
 > [Cycle] Gain % [Energy 3]  
 > As an additional cost to [M] from this location, your opponent must discard a card.  
+> [A] WIP  
 
 **"Carrier"**  
 [7][6 Hull][1 Crew][3 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
 > When you purchase a ship, you may put it into play here.  
+> [A] WIP  
 
 ### Location Cards
 * SMALL: High threshold, low total, +$$
