@@ -205,12 +205,6 @@ Each player's ship deck must include exactly three unique ships.
 > Passive ability  
 > Active ability
 
-**F-500L "Homewrecker"** *Light Frigate*  
-[9][7 Hull][1 Crew][2 Upgrades]  
-> [Energy 3]  
-> Passive: WIP  
-> [A] Pay %% - deal # twice to I.  
-
 **C-250H "Vagabond"** *Heavy Corvette*  
 [7][6 Hull][1 Crew][2 Upgrades]  
 > [Energy 2]  
@@ -222,12 +216,6 @@ Each player's ship deck must include exactly three unique ships.
 > [Energy 4]  
 > When you E here, pay % - gain $.  
 > [A] WIP
-
-**B-690 "Berserker"** *Battleship*  
-[11][8 Hull][2 Crew][3 Upgrades]  
-> [Energy 6]  
-> Passive: WIP  
-> [A] Pay %%% - deal ##.   
 
 **"Explorer"**  
 [6][5 Hull][1 Crew][2 Upgrades]  
@@ -264,53 +252,65 @@ Each player's ship deck must include exactly three unique ships.
 > Passive: WIP  
 > [A] Pay $ - gain %%.  
 
-**"Control"**  
-[7][7 Hull][1 Crew][3 Upgrades]
-> [Cycle] Gain % [Energy 3]  
-> If you control this, your opponent cannot exploit here.  
-> [A] Use % - deal # to infrastructure.
-
 **"Miner"**  
 [6][6 Hull][1 Crew][3 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
 > [Cycle] Use % - gain $.  
 > [A] Use % - if you control this location, resolve [E] here.  
 
-**"Battleship"**  
-[7][6 Hull][1 Crew][3 Upgrades]  
-> [Cycle] Gain % [Energy 3]  
-> Passive: WIP  
-> [A] Use %%% - deal ##  
-
-**"Battleship B"**  
-[7][6 Hull][1 Crew][3 Upgrades]
-> [Cycle] Gain % [Energy 3]  
-> Passive: WIP  
-> [A] use %%% - deal # twice  
-
-**"Sniper"**  
-[7][6 Hull][1 Crew][3 Upgrades]  
-> [Cycle] Gain % [Energy 3]  
-> Passive: WIP  
-> [A] use %% - deal #(P)  
-
-**"Sucker"**  
-[7][6 Hull][1 Crew][3 Upgrades]  
-> [Cycle] Gain % [Energy 3]  
-> Passive: WIP  
-> [A] choose a ship and use %% - remove %% from that ship.  
-
-**"Interdictor"**  
-[7][6 Hull][1 Crew][3 Upgrades]
-> [Cycle] Gain % [Energy 3]  
-> As an additional cost to [M] from this location, your opponent must discard a card.  
-> [A] WIP  
-
 **"Carrier"**  
 [7][6 Hull][1 Crew][3 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
 > When you purchase a ship, you may put it into play here.  
 > [A] WIP  
+
+**F-500L "Homewrecker"** *Light Frigate* (offensive)  
+[9][7 Hull][1 Crew][2 Upgrades]  
+> [Energy 3]  
+> Passive: WIP  
+> [A] Pay %% - deal # twice to I.  
+
+**B-690 "Berserker"** *Battleship* (offensive)  
+[11][8 Hull][2 Crew][3 Upgrades]  
+> [Energy 6]  
+> Passive: WIP  
+> [A] Pay %%% - deal ##.   
+
+**"Control"** (offensive)  
+[7][7 Hull][1 Crew][3 Upgrades]
+> [Cycle] Gain % [Energy 3]  
+> If you control this, your opponent cannot exploit here.  
+> [A] Use % - deal # to infrastructure.
+
+**"Battleship"** (offensive)  
+[7][6 Hull][1 Crew][3 Upgrades]  
+> [Cycle] Gain % [Energy 3]  
+> Passive: WIP  
+> [A] Use %%% - deal ##  
+
+**"Battleship B"** (offensive)  
+[7][6 Hull][1 Crew][3 Upgrades]
+> [Cycle] Gain % [Energy 3]  
+> Passive: WIP  
+> [A] use %%% - deal # twice  
+
+**"Sniper"** (offensive)  
+[7][6 Hull][1 Crew][3 Upgrades]  
+> [Cycle] Gain % [Energy 3]  
+> Passive: WIP  
+> [A] use %% - deal #(P)  
+
+**"Interdictor"** (offensive)  
+[7][6 Hull][1 Crew][3 Upgrades]
+> [Cycle] Gain % [Energy 3]  
+> As an additional cost to [M] from this location, your opponent must discard a card.  
+> [A] WIP  
+
+**"Sucker"** (offensive)  
+[7][6 Hull][1 Crew][3 Upgrades]  
+> [Cycle] Gain % [Energy 3]  
+> Passive: WIP  
+> [A] choose a ship and use %% - remove %% from that ship.  
 
 ### Location Cards
 * SMALL: High threshold, low total, +$$
