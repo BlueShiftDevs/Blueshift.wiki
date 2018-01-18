@@ -96,18 +96,18 @@ At the beginning of the game, there will be two face down ships in each dock. Th
 
 
 ### Action Resolution
-When resolving an action, the active player may choose not to resolve the action and gain $ instead.
-> #### Activate 
-> Choose one Activate ability on a card you control and can afford, then pay all costs - resolve all text following the cost  
+When resolving an action, the active player may choose not to resolve the action and gain [$] instead.
+> #### [A]Activate 
+> Choose one [A] ability on a card you control or on a location you have a ship or control - resolve the ability.
 
-> #### Construct
-> Choose one location where you have a ship or control and that has an open infrastructure slot - place one infrastructure token on your side of the chosen location  
+> #### [C]Construct
+> Choose one location where you have a ship or control and that has an open [C]Infrastructure slot - place one [C] token on your side of the chosen location.  
 
-> #### Exploit
-> Choose one Exploit effect on a location where you have a ship or control, then pay all costs - resolve all text following the cost  
+> #### [E]Exploit
+> Choose one [E] ability on a card you control or on a location where you have a ship or control - resolve the ability.  
 
-> #### Maneuver
-> Choose one ship you control and one location orthogonally adjacent to that ship - move the ship's token to your side of the chosen location, then if the location is unexplored, explore it
+> #### [M]Maneuver
+> Choose one ship you control and one location adjacent to that ship - move the ship's token to your side of the chosen location, then if the location is unexplored, explore it.
 
 
 ### Exploring
@@ -428,7 +428,6 @@ Each player's ship deck must include exactly three unique ships.
 **Telltale Signatures**    
 [-/-][ANOMALY]  
 *Radiation Anomaly*  
-> Abilities on this are usable by any player.  
 > [A] Pay % - gain [RESEARCH] [RESEARCH 5].  
 > [E] Remove [RESEARCH][RESEARCH][RESEARCH][RESEARCH][RESEARCH] - a ship here gains ☆.  
 
@@ -454,7 +453,6 @@ Each player's ship deck must include exactly three unique ships.
 **Neutron Star**    
 [2/5][ANOMALY]  
 *Radiation Anomaly*  
-> Abilities on this are usable by any player.  
 > When any amount of [%] is used here, this gains [%] [ENERGY 5].  
 > [A] This loses all [%]. If at least [%][%][%] was lost, if you control this, a ship here gains [☆].  
 
