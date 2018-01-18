@@ -268,43 +268,43 @@ Each player's ship deck must include exactly three unique ships.
 [9][7 Hull][1 Crew][2 Upgrades]  
 > [Energy 3]  
 > Passive: WIP  
-> [A] Pay %% - deal # twice to I.  
+> [A] Use %% - deal # twice to I.  
 
 **B-690 "Berserker"** *Battleship* (offensive)  
 [11][8 Hull][2 Crew][3 Upgrades]  
 > [Energy 6]  
 > Passive: WIP  
-> [A] Pay %%% - deal ##.   
+> [A] Use %%% - deal ##.   
 
 **"Control"** (offensive)  
 [7][7 Hull][1 Crew][3 Upgrades]
 > [Cycle] Gain % [Energy 3]  
 > If you control this, your opponent cannot exploit here.  
-> [A] Use % - deal # to infrastructure.
+> [A] Use % - deal # to I.
 
 **"Battleship"** (offensive)  
 [7][6 Hull][1 Crew][3 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
 > Passive: WIP  
-> [A] Use %%% - deal ##  
+> [A] Use %%% - deal ##.  
 
 **"Battleship B"** (offensive)  
 [7][6 Hull][1 Crew][3 Upgrades]
 > [Cycle] Gain % [Energy 3]  
 > Passive: WIP  
-> [A] use %%% - deal # twice  
+> [A] Use %%% - deal # twice.  
 
 **"Sniper"** (offensive)  
 [7][6 Hull][1 Crew][3 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
 > Passive: WIP  
-> [A] use %% - deal #(P)  
+> [A] Use %% - deal #(A).  
 
 **"Interdictor"** (offensive)  
 [7][6 Hull][1 Crew][3 Upgrades]
 > [Cycle] Gain % [Energy 3]  
 > As an additional cost to [M] from this location, your opponent must discard a card.  
-> [A] WIP  
+> [A] Pay $$ - deal #.  
 
 **"Sucker"** (offensive)  
 [7][6 Hull][1 Crew][3 Upgrades]  
