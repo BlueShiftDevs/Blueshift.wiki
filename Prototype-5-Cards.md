@@ -397,6 +397,13 @@ Each player's ship deck must include exactly three unique ships.
 *Jungle Planet*  
 > [E] Gain $%, then if you control this, draw 1 and discard 1.  
 
+**Volcanic Planet**  
+[3/5][Medium]  
+*Terrestrial Planet*  
+> When you explore this,  gain % and draw 1.  
+> [E] Pay $ - place [I][I] here.  
+> [E] Remove [I] here - discard at random and draw 2.  
+
 **Deuterium Ocean**  
 [5/6][LARGE]  
 *Gas Giant*  
