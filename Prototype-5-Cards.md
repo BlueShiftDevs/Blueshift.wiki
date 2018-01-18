@@ -42,10 +42,10 @@
 ### Cycle Structure
 1. [DRAW PHASE] Players draw 5 cards from their decks simultaneously.
 2. [TURN PHASE] Players alternate taking turns, starting with the first player, and continuing until both players have passed.
-3. [CONTROL PHASE] The player controlling the most locations gains ☆ equal to the difference between the number of locations he controls and the number of locations his opponent controls.
-4. [CYCLE ENDS] Cycle effects resolve, then turn all OFF cards ON. The player with the first player token passes it. Return to 1.
+3. [CONTROL PHASE] The player controlling the most locations gains [☆] equal to the difference between the number of locations he controls and the number of locations his opponent controls.
+4. [CYCLE ENDS] Cycle effects resolve, then turn all [⏚]OFF cards ON. The player with the first player token passes it. Return to 1.
 
-### Game End and ☆Prestige
+### Game End and [☆]Prestige
 * The game ends immediately when one player achieves 10 prestige, or when a player has no presence at any location.
 * Players have prestige equal to all prestige in their prestige cube pool as well as all prestige on all cards they control. 
 * When a player destroys an opponent's ship, he places one prestige on a ship he controls at that location. 
@@ -69,12 +69,12 @@ Once an option is chosen and fully resolved, it becomes the inactive player's tu
 > * Resolve the actions on the card one at a time, in any order 
 
 > #### Buying a card
-> Pay $ equal to the card's cost - discard the bought card, then draw the top card of your fleet and add it to your dock.  
+> Pay [$] equal to the card's cost - discard the bought card, then draw the top card of your fleet and add it to your dock.  
 
 At the beginning of the game, there will be two face down ships in each dock. These can be bought as normal, but until bought, remain face down. The owner may look at his face down ships whenever he likes, but to all other players they are hidden information until bought.
 
 > #### Wiping your dock
-> Pay $$ - place all non-ship cards in your dock on the bottom of your fleet, then draw that number of cards from your fleet and add them to your dock. Shuffle your fleet
+> Pay [$][$] - place all non-ship cards in your dock on the bottom of your fleet, then draw that number of cards from your fleet and add them to your dock. Shuffle your fleet
 
 > #### Passing
 > You cannot take any more turns for the rest of the cycle.  
@@ -134,7 +134,7 @@ When a player moves a ship token to a location card for the first time, he flips
 > #### Piercing Damage
 > When you are assigning piercing damage, you may not use any abilities or effects that allow you to prevent damage, other than armored. 
 >  
-> **Example**: `Deal # (piercing)` When assigning this damage, you may not use any ability that prevents damage, such as `Prevent ## - OFF this`.
+> **Example**: `Deal [#] (piercing)` When assigning this damage, you may not use any ability that prevents damage, such as `Prevent [#][#] - [⏚] this`.
 
 > #### Devastating Damage
 > When you are assigning devastating damage, if you choose to assign it to a card attached to the ship and the damage would exceed the hull strength of the card, the damage is assigned as normal to the upgrade and then remainder of the damage is immediately placed on the ship. 
@@ -441,15 +441,15 @@ Each player's ship deck must include exactly three unique ships.
 **White Hole**  
 [4/4][ANOMALY]  
 *Gravity Anomaly*  
-> [E] If you fully control this, a ship here gains ☆, then must [M].  
+> [E] If you fully control this, a ship here gains [☆], then must [M].  
 > [Cycle] Each ship here must [M].  
 
 **Neutron Star**    
 [2/5][ANOMALY]  
 *Radiation Anomaly*  
-> As an additional cost to [M] from here, use [%].   
-> When [%] is used here, this gains [%] [ENERGY 5].  
-> [CYCLE] This loses all [%]. If at least [%][%][%] was lost, if you control this, a ship here gains ☆.  
+> Abilities on this are usable by any player.  
+> When any amount of [%] is used here, this gains [%] [ENERGY 5].  
+> [A] This loses all [%]. If at least [%][%][%] was lost, if you control this, a ship here gains [☆].  
 
 ### Fleet Cards
 These cards make up the fleet deck, and include crew, events and upgrades. A player can include up to two copies of a given event or upgrade card, and 1 copy of a given crew card. Crew cards are also unique (only one crew with the same name can be in play in a single player's play area - for when there are different titled versions of a crew).
@@ -629,7 +629,7 @@ Effect to add to some events that are niche, after their main resolution:
 [4][A][C][2 Hull]  
 *Upgrade: Energy Weapon*  
 > [ENERGY 2]  
-> [A] Pay [%][%] - deal [#][#][#], then [OFF] this.
+> [A] Pay [%][%] - deal [#][#][#], then [⏚] this.
 
 **Laser Array**  
 [4][A][C][3 Hull]  
@@ -646,20 +646,20 @@ Effect to add to some events that are niche, after their main resolution:
 **EMP Blaster**  
 [4][E][*][2 Hull]  
 *Upgrade: Energy Weapon*  
-> [A] Use [%][%] and choose an opponent's **weapon** or **shield** upgrade - [OFF] it, then [OFF] this.  
+> [A] Use [%][%] and choose an opponent's **weapon** or **shield** upgrade - [⏚] it, then [⏚] this.  
 
 **Ambient Hardlight Projector**  
 [1][A]  
 *Upgrade: Shield*  
 > As an additional cost to [ON] this, pay [%][%]. 
 > While this is [ON], this ship gains **armored**.  
-> [CYCLE] OFF this.
+> [CYCLE] [⏚] this.
 
 **Tessellation Field**  
 [5][E *]  
 *Upgrade: Shield*  
 > As an additional cost to [ON] this, pay [%][%].  
-> [#] [OFF] this - prevent up to [#][#][#].
+> [#] [⏚] this - prevent up to [#][#][#].
 
 **Reinforced Bulkhead**  
 [2][C][Hull 3]  
@@ -723,14 +723,14 @@ Effect to add to some events that are niche, after their main resolution:
 **Damage**  
 * Damage is linear: % = #
 * Adding a negative modifier can reduce % or increase #
-  * OFF after use
+  * ⏚ after use
 * Adding a positive modifier can increase % or decrease #
   * Damage modifier (piercing, accurate, devastating)
 
 **Damage Prevention**  
 * Damage prevention is linear with a +1 offset: %% = #, %%% = ##, %%%% = ###
 * Adding a negative modifier can reduce % or increase #
-  * OFF after use/cost to ON
+  * ⏚ after use/cost to ON
   * Only blocks specific damage types (kinetic, energy, explosive)
   * Less powerful against specific damage types
 * Adding a positive modifier can increase % or decrease #
