@@ -263,6 +263,18 @@ Each player's ship deck must include exactly three unique ships.
 > When you purchase a ship, you may put it into play here.  
 > [A] WIP  
 
+**"Water Bear"**  
+[6][8 Hull][1 Crew][2 Upgrades]  
+> [Energy 5]  
+> [#] Use % - prevent # from this location.  
+> [A] Take # - gain %%.
+
+**"Hephaestus"**  
+[6][7 Hull][1 Crew][3 Upgrades]  
+> [Cycle] Gain % [Energy 3]  
+> Passive: When you [E], if this location is giant, gain $.  
+> [A] Buy a weapon upgrade and add it to the top of your deck.
+
 **F-500L "Homewrecker"** *Light Frigate* (offensive)  
 [9][7 Hull][1 Crew][2 Upgrades]  
 > [Energy 3]  
