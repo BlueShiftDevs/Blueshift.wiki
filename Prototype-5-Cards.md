@@ -78,7 +78,7 @@ At the beginning of the game, there will be two face down ships in each dock. Th
 
 > #### Passing
 > You cannot take any more turns for the rest of the cycle.  
-> Discard any cards remaining in your hand.  
+> Discard any cards remaining in your hand, then if you were the first player to pass this cycle, gain $ for each card you discarded.    
 
 ### Card Type Resolution
 > #### Crew
@@ -95,8 +95,7 @@ At the beginning of the game, there will be two face down ships in each dock. Th
 > Choose a ship you control - discard upgrades from it until the ship has enough upgrade capacity to accommodate the upgrade card you are resolving, then attach the upgrade card to the chosen ship face up
 
 
-### Action Resolution
-When resolving an action, the active player may choose not to resolve the action and gain [$] instead.
+### Action Resolution  
 > #### [A]Activate 
 > Choose one [A] ability on a card you control or on a location you have a ship or control - resolve the ability.
 
