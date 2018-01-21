@@ -14,8 +14,8 @@
 ## Rules
 
 ### Components
-* The System: A network of locations in the center of the table, constructed by the players at the start of the game. Players interact with the system by maneuvering ships, constructing infrastructure, and exploiting the resources at each location.
-* Locations: The cards that comprise the system. They begin play face down and are explored as players maneuver ships to them for the first time. Locations can host both ships and infrastructure, and typically provide players with natural resources that can be harvested through exploit abilities. They can also be controlled by a given player, possibly earning them a victory point at the end of each cycle.
+* The System: A network of locations in the center of the table, constructed by the players at the start of the game. Players interact with the system by shifting ships, constructing infrastructure, and exploiting the resources at each location.
+* Locations: The cards that comprise the system. They begin play face down and are explored as players shift ships to them for the first time. Locations can host both ships and infrastructure, and typically provide players with natural resources that can be harvested through exploit abilities. They can also be controlled by a given player, possibly earning them a victory point at the end of each cycle.
 * Ships: Each player has access to three ships: one that is placed at game start, and two that are shuffled into the fleet deck. Players interact with their own ships by resolving actions, installing upgrades, and deploying crew. Ships are represented in two ways: by their ship card in front of their owner, which describes their various abilities and statistics, and by their token, which is placed on the location the ship is currently occupying. Ship cards can host upgrade and crew cards up to the listed amount on each ship.
 * Fleets: Each player owns a fleet deck, which represents their fleet as it is arriving in the system. The fleet is comprised of 30 cards that are a mix of upgrades, crew, and events. Players will refill their dock from the top of their fleet each time they purchase a card from their dock. 
 * Docks: Each player owns a dock of cards (typically 5). These cards can be purchased during the cycle and added to a player's discard pile, and then draw the top card of their fleet and add it to their dock. Players can also pay $$ to wipe their dock if they desire a fresh set of options.
@@ -105,7 +105,7 @@ At the beginning of the game, there will be two face down ships in each dock. Th
 > #### [E]Exploit
 > Choose one [E] ability on a card you control or on a location where you have a ship or control - resolve the ability.  
 
-> #### [M]Maneuver
+> #### [S]Shift
 > Choose one ship you control and one location adjacent to that ship - move the ship's token to your side of the chosen location, then if the location is unexplored, explore it.
 
 
@@ -192,7 +192,7 @@ Each player's starting deck is built from ten of these (max 4 per card)
 *Event: Basic*  
 
 **Survey**  
-[M]  
+[S]  
 *Event: Basic*  
 
 ### Ship Cards
@@ -220,7 +220,7 @@ Each player's ship deck must include exactly three unique ships.
 [6][5 Hull][1 Crew][2 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
 > When this explores a location, draw 1 and discard 1.  
-> [A] Use % - resolve [M] choosing this ship.
+> [A] Use % - resolve [S] choosing this ship.
 
 **"Guardian"**  
 [7][6 Hull][1 Crew][3 Upgrades]  
@@ -238,7 +238,7 @@ Each player's ship deck must include exactly three unique ships.
 [7][6 Hull][1 Crew][3 Upgrades]
 > [Cycle] Gain % [Energy 3]  
 > Passive: WIP  
-> [A] Use %% - resolve [M M].  
+> [A] Use %% - resolve [S S].  
 
 **"Hopper"** // No longer needed with hex locations?  
 [7][6 Hull][1 Crew][3 Upgrades]  
@@ -314,7 +314,7 @@ Each player's ship deck must include exactly three unique ships.
 **"Interdictor"** (offensive)  
 [7][6 Hull][1 Crew][3 Upgrades]
 > [Cycle] Gain % [Energy 3]  
-> As an additional cost to [M] from this location, your opponent must discard a card.  
+> As an additional cost to [S] from this location, your opponent must discard a card.  
 > [A] Pay $$ - deal #.  
 
 **"Sucker"** (offensive)  
@@ -421,8 +421,8 @@ Each player's ship deck must include exactly three unique ships.
 **White Hole**  
 [4/4][ANOMALY]  
 *Gravity Anomaly*  
-> [E] If you fully control this, a ship here gains [☆], then must [M].  
-> [Cycle] Each ship here must [M].  
+> [E] If you fully control this, a ship here gains [☆], then must [S].  
+> [Cycle] Each ship here must [S].  
 
 **Neutron Star**    
 [2/5][ANOMALY]  
@@ -441,7 +441,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Text Box
 
 **Admiral Olar Magnusson**  
-[5][A][M][M]  
+[5][A][S][S]  
 *Crew: Military*  
 > [4 ☆]   
 > When you destroy a ship, gain [☆][☆].  
@@ -462,7 +462,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > ["The Oligarchist"] You have one additional [I] here.  
 
 **Susie Orbit**  
-[3][M][M]  
+[3][S][S]  
 *Crew: Civilian*  
 > [2 ☆]  
 > When you **explore**, pay [$] - gain [☆].  
@@ -507,7 +507,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Eject from your hand or discard - buy, reducing the cost by the cost of the ejected card.  
 
 **Galactic Designs**  
-[4][*][M]  
+[4][*][S]  
 *Event: Draw*  
 > Draw 2.    
 
@@ -528,7 +528,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Destroy an upgrade - gain [$][$][$].    
 
 **QE-guided Spacefold**  
-[3][M][M]  
+[3][S][S]  
 *Event: Move*  
 > Choose two ships you control - swap their tokens.
 
@@ -538,7 +538,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Use [%] - move the ship that used [%] to a location you fully control.  
 
 **Distress Signal**  
-[2][M]  
+[2][S]  
 *Event: Move*  
 > [CONDITION] One of your [I] was destroyed this [CYCLE].  
 > Use [%] - move the ship that used [%] to location your [I] was destroyed.  
@@ -569,7 +569,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Pay X[$] - for each [$] paid, **repair** once.  
 
 **Economy of Scale**  
-[5][A][E][M]  
+[5][A][E][S]  
 *Event: Construct*  
 > Choose a location - place [I] up to your [I] there.  
 
@@ -588,7 +588,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Choose a location - destroy all [I] you control there, then destroy [I] your opponent controls there up to the [I] you lost.  
 
 **Reconfigure**  
-[1][M]  
+[1][S]  
 > Choose a location where you have at least two ships - redistribute any amount of crew, upgrades, and energy between the ships you control at the chosen location, respecting crew, upgrade, and energy capacities.  
 
 **Target Lock**  
@@ -617,7 +617,7 @@ Effect to add to some events that are niche, after their main resolution:
 > [A] Use [%] - deal [#].
 
 **Swarmer Rockets**  
-[5][A][A][M][1 Hull]  
+[5][A][A][S][1 Hull]  
 *Upgrade: Explosive Weapon*  
 > [INSTALL] Pay [$][$][$] - fill [AMMO 6]  
 > [A] Use up to [AMMO][AMMO][AMMO] - for each [AMMO] used, deal [#].  
@@ -645,24 +645,24 @@ Effect to add to some events that are niche, after their main resolution:
 *Upgrade: Armor*   
 
 **Energized Plating**  
-[3][A][M][Hull 2]  
+[3][A][S][Hull 2]  
 *Upgrade: Armor*  
 > [#] Use % - prevent up to [#] from **energy weapons**.
 
 **CFP Reactor**  
-[2][M][M]  
+[2][S][S]  
 *Upgrade: Reactor*  
 > [CYCLE] Gain [%]. [ENERGY 3]  
 
 **ZPE Exciter**  
-[6][A][E][M]  
+[6][A][E][S]  
 *Upgrade: Reactor*  
 > [CYCLE] Gain [%]. [ENERGY 6]  
 
 **VI Nav Unit** (please kill me I am suck)  
-[1][M]  
+[1][S]  
 *Upgrade: Computer*  
-> Before you maneuver this ship, you may look at one adjacent unexplored location.
+> Before you [S] this ship, you may look at one adjacent unexplored location.
 
 **Density Probe**  
 [2][E]  
