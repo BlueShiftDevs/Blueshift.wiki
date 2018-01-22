@@ -612,7 +612,7 @@ Effect to add to some events that are niche, after their main resolution:
 > [A] Pay [%][%] - deal [#][#][#], then [⏚] this.
 
 **Laser Array**  
-[4][A][C][3 Hull]  
+[4][A][C][2 Hull]  
 *Upgrade: Energy Weapon*  
 > [ENERGY 2]  
 > [A] Use [%] - deal [#].
