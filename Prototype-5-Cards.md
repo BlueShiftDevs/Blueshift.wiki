@@ -343,33 +343,34 @@ Each player's ship deck must include exactly three unique ships.
 **Palladium-rich Satellites**  
 [3/3][SMALL]  
 *Asteroid Cluster*  
-> [E] Gain $ per your I.
+> [E] Gain [$] for each [I].
 
 **Protoplanet Core**  
 [2/2][SMALL]  
 *Asteroid*  
-> [E] Pay % - gain $$ per your I.
+> [E] Pay [$] - gain [$][$] for each [I].  
+> [E] Pay [$] - gain [%][%].
 
 **Shattered Minerals**  
 [-/-][SMALL]  
 *Field*  
-> [E] Gain $$, repair 1.
+> [E] Gain [$][$], repair 1.
 
 **Hazardous Debris**  
 [2/4][SMALL]  
 **  
-> [E] Take # - gain $$$.  
-> [E] Gain %.
+> [E] Take [#][#] - gain [$][$][$].  
+> [E] Gain [%].
 
 **Blasted Regolith**  
 [2/6][MEDIUM]  
 *Moon*  
-> [E] Remove [I] - gain $$%%.  
+> [E] Remove [I] - gain [$][$][%][%].  
 
 **Retrograde Terrarium**  
 [2/5][MEDIUM]  
 *Jungle Planet*  
-> [E] Gain $%, then if you control this, draw 1 and discard 1.  
+> [E] Gain [$][%], then if you control this, draw 1 and discard 1.  
 
 **Volcanic Planet**  
 [3/5][Medium]  
@@ -381,42 +382,42 @@ Each player's ship deck must include exactly three unique ships.
 **Deuterium Ocean**  
 [5/6][LARGE]  
 *Gas Giant*  
-> [E] Use % - gain %%, then if you control this, gain %%.  
+> [E] Use [%] - gain [%][%], then if you control this, gain [%][%].  
 
 **Anticyclonic Storm**  
 [5/7][LARGE]  
 *Gas Giant*  
-> [E] Gain %%, then if you control this, gain %.  
+> [E] Gain [%][%], then if you control this, gain [%].  
 
 **Lucrative Ring System**  
 [6/7][LARGE]  
 *Ringed Giant*  
-> [E] Gain %%.  
-> [E] Use %% - if you control this, gain $$$$.  
+> [E] Gain [%][%].  
+> [E] Use [%][%] - if you control this, gain $$$$.  
 
 **Tritium Furnace**  
 [6/6][LARGE]  
 *Gas Giant*  
-> [E] Gain %$$$. If you do not control this, take ##.  
+> [E] Gain [%][$][$][$]. If you do not control this, take [#][#].  
 
 **Telltale Signatures**    
 [-/-][ANOMALY]  
 *Radiation Anomaly*  
-> [A] Pay % - gain [RESEARCH] [RESEARCH 5].  
-> [E] Remove [RESEARCH][RESEARCH][RESEARCH][RESEARCH][RESEARCH] - a ship here gains ☆.  
+> [A] Pay [%] - gain [RESEARCH] [RESEARCH 5].  
+> [E] Remove [RESEARCH][RESEARCH][RESEARCH][RESEARCH][RESEARCH] - a ship here gains [☆].  
 
 **Plasma Storm**  
 [3/3][ANOMALY]  
 *Energy Anomaly*  
-> [E] If you control this, a ship here gains ☆.  
-> [Cycle] Destroy all I here.  
+> [E] If you control this, a ship here gains [☆].  
+> [Cycle] Destroy all [I] here.  
 
 **Exotic Cloud**  
 [-/-][ANOMALY]  
 *Natural Anomaly*  
 > Abilities on this are only usable by players who control a ship that began the cycle here.  
-> [E] Use %%% - that ship gains ☆.  
-> [Cycle] Each ship here takes ###.  
+> [E] Use [%][%][%] - that ship gains [☆].  
+> [Cycle] Each ship here takes [#][#][#].  
 
 **White Hole**  
 [4/4][ANOMALY]  
