@@ -519,9 +519,8 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 
 **Barrage**  
 [3][A]  
-*Event: Barrage*  
-> [CONDITION] You have at least 2 cards in hand.   
-> Discard your hand - resolve [A][A][A]. Use these [A] only on **weapon** abilities.    
+*Event: Barrage*     
+> Discard 2 - resolve [A][A][A]. Use these [A] only on **weapon** abilities.    
 
 **Repurpose**  
 [2][E]  
