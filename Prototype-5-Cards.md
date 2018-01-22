@@ -265,9 +265,9 @@ Each player's ship deck must include exactly three unique ships.
 
 **"Water Bear"**  
 [6][8 Hull][1 Crew][2 Upgrades]  
-> [Energy 5]  
-> [#] Use % - prevent # from this location.  
-> [A] Take # - gain %%.
+> [Cycle] Gain [%]. [ENERGY 3]  
+> [#] Use [%] - prevent [#] from this location.  
+> [A] Use [%][%] - repair 1.
 
 **"Hephaestus"**  
 [6][7 Hull][1 Crew][3 Upgrades]  
