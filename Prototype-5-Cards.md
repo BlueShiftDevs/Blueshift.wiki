@@ -213,13 +213,13 @@ Each player's ship deck must include exactly three unique ships.
 **"Star Canary"** *Heavy Corvette*  
 [8][6 Hull][3 Crew][1 Upgrades]  
 > [Energy 4]  
-> When you E here, pay % - gain $.  
+> When you E, pay % - gain $.  
 > [A] WIP
 
 **"Explorer"**  
 [6][5 Hull][1 Crew][2 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
-> When this explores a location, draw 1 and discard 1.  
+> When the first [I] is placed, draw 1 and discard 1.  
 > [A] Use % - resolve [S] choosing this ship.
 
 **"Guardian"**  
@@ -231,14 +231,14 @@ Each player's ship deck must include exactly three unique ships.
 **"Construction"**  
 [8][8 Hull][2 Crew][2 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
-> The first time you [C] each [CYCLE], if there are no [I] here, resolve [C] here.  
-> [A] Use %: resolve [C] here.  
+> The first time you [C] each [CYCLE], if there are no [I], [C] here.  
+> [A] Use %: [C] here.  
 
 **"Scoot"**  
 [7][6 Hull][1 Crew][3 Upgrades]
 > [Cycle] Gain % [Energy 3]  
 > Passive: WIP  
-> [A] Use %% - resolve [S S].  
+> [A] Use %% - [S][S].  
 
 **"Hopper"** // No longer needed with hex locations?  
 [7][6 Hull][1 Crew][3 Upgrades]  
@@ -290,8 +290,8 @@ Each player's ship deck must include exactly three unique ships.
 **"Control"** (offensive)  
 [7][7 Hull][1 Crew][3 Upgrades]
 > [Cycle] Gain % [Energy 3]  
-> If you control this, your opponent cannot exploit here.  
-> [A] Use % - deal # to I.
+> If you control this location, your opponent cannot [E].  
+> [A] Use [%] - deal [#] to [I].
 
 **"Battleship"** (offensive)  
 [7][6 Hull][1 Crew][3 Upgrades]  
@@ -459,14 +459,14 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 [5][*][E]  
 *Crew: Noble*  
 > [3 ☆]  
-> When the last enemy [I] is destroyed here, gain [☆].  
+> When your opponent's last [I] is destroyed, gain [☆].  
 > ["The Oligarchist"] You have one additional [I] here.  
 
 **Susie Orbit**  
 [3][S][S]  
 *Crew: Civilian*  
 > [2 ☆]  
-> When you **explore**, pay [$] - gain [☆].  
+> When the first [I] is placed, pay [$] - gain [☆].  
 > ["Intergalactic Reporter"] When this ship gains any [☆], gain [$][$].  
 
 **Hans R. Fischer**  
@@ -490,7 +490,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 **Remote Fracking HOLY SHIT THIS CARD IS WAY TOO GOOD**  
 [4][E][E]  
 *Event: Remote Exploit*  
-> Choose a **planet** you control - for each [I] there resolve [E] at that location.    
+> Choose a **planet** you control - for each [I] resolve [E] there.    
 
 **Into the Void**  
 [3][*]  
@@ -518,7 +518,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Search your fleet for a crew, buy it, then place it on top of your deck. Eject this.
 
 **Barrage**  
-[3][A]  
+[4][*]  
 *Event: Barrage*     
 > Discard 2 - resolve [A][A][A]. Use these [A] only on **weapon** abilities.    
 
@@ -581,7 +581,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 
 **Assume Control**
 [3][C]  
-> Choose a location you control and that your opponent does not have a ship - take control of one [I] your opponent controls there.
+> Choose a location where you have a ship and your opponent does not - take control of [I] your opponent controls there.
 
 **Mutually Assured Destruction**  
 [5][E][*]  
@@ -665,9 +665,9 @@ Effect to add to some events that are niche, after their main resolution:
 > Before you [S] this ship, you may look at one adjacent unexplored location.
 
 **Density Probe**  
-[2][E]  
+[3][E]  
 *Upgrade: Scanner*  
-> The first time you gain [$] from [E] this cycle, gain [$].
+> The first time you gain [$] from [E] this [CYCLE], gain [$].
 
 **War Room**  
 [2][E]  
@@ -686,7 +686,7 @@ Effect to add to some events that are niche, after their main resolution:
 > [CYCLE] Gain [%].
 
 **Survey Scanner**  
-[3][*]  
+[6][A][*][Hull 1]  
 *Upgrade*  
 > When you exploit and gain $, gain $.
 
