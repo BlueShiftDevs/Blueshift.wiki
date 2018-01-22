@@ -595,6 +595,26 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 [3][*]  
 Resolve [A] on a **weapon** upgrade - any [#] dealt gains **accurate**.
 
+**Simulation Analysis**  
+[3][A]  
+Event  
+> Choose a card in your discard - add it to your hand.  
+
+**Industrial Sabotage**  
+[7][E][E][S]  
+Event  
+> Choose a location controlled by your opponent - destroy their [I] there until they lose control.  
+
+**Strength in Numbers**  
+[5][C][*]  
+Event  
+> Choose a location you control - destroy all [I] controlled by your opponent there.  
+
+**Bombing Run**  
+[2][C]  
+Event  
+> Choose a location where you have a ship - destroy [I] controlled by your opponent there.  
+
 Effect to add to some events that are niche, after their main resolution:  
 > Pay [$] - place this on top of your deck.
 
@@ -694,6 +714,11 @@ Effect to add to some events that are niche, after their main resolution:
 [4][E][*]  
 *Upgrade*  
 > When you exploit and gain %, gain %.
+
+**Deep Copy Archives**  
+[4][S][S][Hull 1][Slots 2]    
+Upgrade  
+> After you buy a card, use [%] and [OFF] this - place the card on top of your deck.  
 
 ### Action Chart
 
