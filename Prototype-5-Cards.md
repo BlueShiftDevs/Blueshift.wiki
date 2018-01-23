@@ -636,6 +636,12 @@ Effect to add to some events that are niche, after their main resolution:
 > [ENERGY 2]  
 > [A] Use [%] - deal [#].
 
+**Heavy Repeater**  
+[][][ Hull]  
+*Upgrade: Kinetic Weapon*  
+> [CYCLE] Pay [$][$] - fill [AMMO 4]  
+> [A] Use [AMMO] - deal [#].
+
 **Swarmer Rockets**  
 [5][A][A][S][1 Hull]  
 *Upgrade: Explosive Weapon*  
