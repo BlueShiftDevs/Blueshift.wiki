@@ -103,7 +103,7 @@ At the beginning of the game, there will be two face down ships in each dock. Th
 > Choose one location where you have a ship or control and that has an open [C]Infrastructure slot - place one [C] token on your side of the chosen location.  
 
 > #### [E]Exploit
-> Choose one [E] ability on a card you control or on a location where you have a ship or control - resolve the ability.  
+> Choose one [E] ability on a card you control or on a location where you have a ship or full control - resolve the ability.  
 
 > #### [S]Shift
 > Choose one ship you control and one location adjacent to that ship - move the ship's token to your side of the chosen location, then if the location is unexplored, explore it.
