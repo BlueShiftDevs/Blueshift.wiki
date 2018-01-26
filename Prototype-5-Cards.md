@@ -653,7 +653,7 @@ Effect to add to some events that are niche, after their main resolution:
 *Upgrade: Explosive Weapon*  
 > [INSTALL] Pay [$][$][$] - fill [AMMO 3].  
 > [A] Use [AMMO] - deal [#][#].  
-> After the [A] ability on this resolves, use [%][%] - resolve it again.
+> After you [A] this, use [%][%] - [A] this.
 
 **Flak Guns**  
 [2][E][1 Hull]  
@@ -666,7 +666,8 @@ Effect to add to some events that are niche, after their main resolution:
 [2][C][ Hull]  
 *Upgrade: Explosive Weapon*  
 > [INSTALL] Pay [$] - fill [AMMO 2].  
-> [A] Use [AMMO] - deal [#]. You may pay [$] to place [AMMO].
+> [A] Use [AMMO] - deal [#].
+> After you [A] this, pay [$] - place [AMMO].
 
 **Spinal Railcannon**  
 [7][*][*][3 Hull][Slots 2]  
