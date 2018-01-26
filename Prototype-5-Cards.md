@@ -637,16 +637,48 @@ Effect to add to some events that are niche, after their main resolution:
 > [A] Use [%] - deal [#].
 
 **Heavy Repeater**  
-[][][ Hull]  
+[4][A][S][ Hull]  
 *Upgrade: Kinetic Weapon*  
 > [CYCLE] Pay [$][$] - fill [AMMO 4]  
 > [A] Use [AMMO] - deal [#].
 
-**Swarmer Rockets**  
+**Swarmer Missiles**  
 [5][A][A][S][1 Hull]  
 *Upgrade: Explosive Weapon*  
 > [INSTALL] Pay [$][$][$] - fill [AMMO 6]  
 > [A] Use up to [AMMO][AMMO][AMMO] - for each [AMMO] used, deal [#].  
+
+**Rotary Launcher**  
+[5][C][*][2 Hull]  
+*Upgrade: Explosive Weapon*  
+> [INSTALL] Pay [$][$][$] - fill [AMMO 3].  
+> [A] Use [AMMO] - deal [#][#].  
+> After the [A] ability on this resolves, use [%][%] - resolve it again.
+
+**Flak Guns**  
+[2][E][1 Hull]  
+*Upgrade: Kinetic Weapon*  
+> [CYCLE] Pay [$] - fill [AMMO 4].  
+> [#] Use [AMMO] - prevent [#][#] from **explosive weapons**.  
+> [A] Use [AMMO][AMMO] - deal [#].
+
+**Mag-fed Rockets**  
+[2][C][ Hull]  
+*Upgrade: Explosive Weapon*  
+> [INSTALL] Pay [$] - fill [AMMO 2].  
+> [A] Use [AMMO] - deal [#]. You may pay [$] to place [AMMO].
+
+**Spinal Railcannon**  
+[7][*][*][3 Hull][Slots 2]  
+Upgrade: Kinetic Weapon    
+> [A] Pay [$], use [%], [OFF] - deal [#][#][#][#] **devastating**.
+
+**Mjolnir**  
+[][][][][ Hull]  
+Upgrade: Kinetic Weapon  
+> [CYCLE] [INSTALL] Pay $$$$ - fill [AMMO 1].  
+> [A] Use [AMMO] - deal [#] to [I] five times.  
+> Before this is destroyed, use [AMMO] - deal [#] to [I] twice.
 
 **EMP Blaster**  
 [4][E][*][2 Hull]  
