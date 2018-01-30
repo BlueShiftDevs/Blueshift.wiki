@@ -519,8 +519,14 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 
 **Barrage**  
 [4][*]  
-*Event: Barrage*     
-> Discard 2 - resolve [A][A][A]. Use these [A] only on **weapon** abilities.    
+*Event: Barrage*  
+> Discard 2 - [A][A][A]. Use these [A] only on **weapon** abilities.    
+
+**Captain's Resolve**  
+[4][*]  
+*Event: Barrage*  
+> You can only play this card if one of your ships has 3 or less [hull].  
+> [A][A][A]. Use these [A] only on **weapon** abilities.    
 
 **Repurpose**  
 [2][E]  
