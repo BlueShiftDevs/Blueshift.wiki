@@ -614,7 +614,7 @@ Resolve [A] on a **weapon** upgrade - any [#] dealt gains **accurate**.
 **Simulation Analysis**  
 [3][A]  
 Event  
-> Choose a card in your discard - add it to your hand.  
+> Choose a card in your discard - place it on top of your deck.  
 
 **Industrial Sabotage**  
 [7][E][E][S]  
