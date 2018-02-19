@@ -579,6 +579,11 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 *Event: Construct*  
 > Choose a location - place [I] up to your [I] there.  
 
+**Colonization**  
+[5][S][S]  
+*Event: Construct*  
+> Place [I][I] at each location you have a ship.  
+
 **Disrupt Logistics**  
 [3][*]  
 *Event: Advantage*  
