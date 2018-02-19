@@ -841,43 +841,43 @@ Baron Magnus x1   	   (5)
 
 Construction Decklist:
 
-14
-Assume Control
-Assume Control
-Simulation Analysis
-Simulation Analysis
+14  
+Assume Control  
+Assume Control  
+Simulation Analysis  
+Simulation Analysis  
 
-Hans
-Susie Orbit
+Hans  
+Susie Orbit  
 
-Research Grant
-Research Grant
-Into the Void
-Into the Void
-Distress Signal
-Distress Signal
+Research Grant  
+Research Grant  
+Into the Void  
+Into the Void  
+Distress Signal  
+Distress Signal  
 
-Density Probe
-Survey Scanner
+Density Probe  
+Survey Scanner  
 
-10
-Strength in Numbers
-Bombing Run
-Bombing Run
-Colonization
-Colonization
+10  
+Strength in Numbers  
+Bombing Run  
+Bombing Run  
+Colonization  
+Colonization  
 
-Spare No Expense
-Spare No Expense
+Spare No Expense  
+Spare No Expense  
 
-EMP Blaster
-EMP Blaster
-CFP Reactor
+EMP Blaster  
+EMP Blaster  
+CFP Reactor  
 
-6
-Liquidation
-Liquidation
-Economy of Scale
-Economy of Scale
-Reconstruction Contract
-Reconstruction Contract
+6  
+Liquidation  
+Liquidation  
+Economy of Scale  
+Economy of Scale  
+Reconstruction Contract  
+Reconstruction Contract  
