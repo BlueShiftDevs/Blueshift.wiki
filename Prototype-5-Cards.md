@@ -617,11 +617,12 @@ Event
 > Choose a location you control - destroy all [I] controlled by your opponent there.  
 
 **Bombing Run**  
-[2][C]  
+[5][A][S]  
 Event  
-> Choose a location where you have a ship - destroy [I] controlled by your opponent there.  
+> Choose a location where you have a ship - destroy [I][I] controlled by your opponent there.  
+> Pay [$] - place this on top of your deck.  
 
-Effect to add to some events that are niche, after their main resolution:  
+*Effect to add to some events that are niche, after their main resolution:*  
 > Pay [$] - place this on top of your deck.
 
 #### Upgrade Cards
