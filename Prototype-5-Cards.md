@@ -676,7 +676,7 @@ Effect to add to some events that are niche, after their main resolution:
 > After you [A] this, pay [$] - place [AMMO].
 
 **Spinal Railcannon**  
-[7][*][*][3 Hull][Slots 2]  
+[7][\*][\*][3 Hull][Slots 2]  
 Upgrade: Kinetic Weapon    
 > [A] Pay [$], use [%], [OFF] - deal [#][#][#][#] **devastating**.
 
