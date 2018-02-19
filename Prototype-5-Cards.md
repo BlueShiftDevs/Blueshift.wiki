@@ -574,6 +574,11 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 *Event: Repair*  
 > Pay X[$] - for each [$] paid, **repair** once.  
 
+**Reconstruction Contract**  
+[6][C][C][E]  
+*Event: Repair*  
+> Choose a ship in your discard pile - place it in your hand.  
+
 **Economy of Scale**  
 [5][A][E][S]  
 *Event: Construct*  
