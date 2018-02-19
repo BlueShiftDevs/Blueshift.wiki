@@ -850,12 +850,12 @@ Simulation Analysis
 Hans  
 Susie Orbit  
 
-Research Grant  
-Research Grant  
 Into the Void  
 Into the Void  
 Distress Signal  
 Distress Signal  
+Home Beacon
+Home Beacon
 
 Density Probe  
 Survey Scanner  
