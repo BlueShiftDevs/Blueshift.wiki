@@ -220,7 +220,7 @@ Each player's ship deck must include exactly three unique ships.
 [6][5 Hull][1 Crew][2 Upgrades]  
 > [Cycle] Gain % [Energy 3]  
 > When the first [I] is placed, draw 1 and discard 1.  
-> [A] Use % - resolve [S] choosing this ship.
+> [A] Use % - [S].  
 
 **"Guardian"**  
 [7][6 Hull][1 Crew][3 Upgrades]  
