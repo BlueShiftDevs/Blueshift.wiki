@@ -838,3 +838,46 @@ Hans R. Fischer x1         (2)
 Susie Orbit x1    	   (3)  
 Baron Magnus x1   	   (5)  
 
+
+Construction Decklist:
+
+14
+Assume Control
+Assume Control
+Simulation Analysis
+Simulation Analysis
+
+Hans
+Susie Orbit
+
+Research Grant
+Research Grant
+Into the Void
+Into the Void
+Distress Signal
+Distress Signal
+
+Density Probe
+Survey Scanner
+
+10
+Strength in Numbers
+Bombing Run
+Bombing Run
+Colonization
+Colonization
+
+Spare No Expense
+Spare No Expense
+
+EMP Blaster
+EMP Blaster
+CFP Reactor
+
+6
+Liquidation
+Liquidation
+Economy of Scale
+Economy of Scale
+Reconstruction Contract
+Reconstruction Contract
