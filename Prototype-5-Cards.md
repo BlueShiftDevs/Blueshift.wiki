@@ -483,7 +483,7 @@ These cards make up the fleet deck, and include crew, events and upgrades. A pla
 > Text Box
 
 **Research Grant**  
-[4][A]  
+[4][A][S]  
 *Event: Subsidy*  
 > Choose a card in your dock with a cost of 3 or less - add the card to your hand.  
 
